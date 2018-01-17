@@ -1,14 +1,14 @@
-Project Description
+## Project Description
 Team members are Jesse Alexander, Kyung Kook Son, Anushervon Faridunovich Rakhmatov, and Tha’er Shakhshir.
 The four main modules of this project are HTML5/JavaScript Interface, HTML5/JavaScript Level Editor, JavaScript Game Engine, and Databases.
 
-Product Perspective
+## Product Perspective
 2.1. User Interface between the user and the system contains: New Game, Load Game, Launch Level Editor???, Options (with Audio, Controls, Difficulty), Quit Game. Within Audio there will be options to turn off music and sound effects. Within Controls there will be the option to change input controls (for example, the player wants to use WASD for movement instead). In the Difficulty menu there will be the option to choose from 3 different difficulties: Easy, Medium, Hard. 
 	2.2. Keyboard, mouse
 	2.3. Any OS that can run a web browser(Chrome, Safari, Firefox, etc.).
 	2.4. This project supports most web browsers.
 	2.5.Half of the available RAM space (at least 1 GB)
-Use Cases
+##Use Cases
 Title: User Login(Create account)
 Description : A player wants to create a new account.
 Actor(s): Non-registered player, Registration System(Database)
