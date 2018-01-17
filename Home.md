@@ -8,8 +8,8 @@ The four main modules of this project are HTML5/JavaScript Interface, HTML5/Java
 	2.3. Any OS that can run a web browser(Chrome, Safari, Firefox, etc.).
 	2.4. This project supports most web browsers.
 	2.5.Half of the available RAM space (at least 1 GB)
-##Use Cases
-Title: User Login(Create account)
+#### Use Cases
+### Title: User Login(Create account)
 Description : A player wants to create a new account.
 Actor(s): Non-registered player, Registration System(Database)
 Triggers: The player indicates that he/she wants to create/register an account.
@@ -22,7 +22,7 @@ The system validates the entered email address and password and logs the playerâ
 Alternative Flow: Invalid Email address / Password 
 The player enters an invalid email and/or password, the system displays an error message. The actor can choose to either return to the beginning of the Normal Flow or cancel the login, at which point the use case ends.
 	
-Title: User Login(Login)
+### Title: User Login(Login)
 Description: A player wants to login into the system.
 Actor(s): Registered player, Registration System(Database)
 Triggers: The player indicates that he/she wants to login.
@@ -41,7 +41,8 @@ Preconditions:
 Postconditions:
 Normal Flow:
 Alternative Flow:
-Title: User Login(Offline/Guest mode)
+
+### Title: User Login(Offline/Guest mode)
 Description:
 Actor(s): Non-registered player, Registration System(Database)
 Triggers:
@@ -60,7 +61,7 @@ The player will indicate that he wants to start a new game.
 The system will load the default Level.   
 The player starts controlling his character and progress through the level.
 Alternative Flow: NONE
-Title: User game menu(options)
+ ### Title: User game menu(options)
 Description: The user decides to change the in-game settings using OPTIONS. The user moves the cursor over the OPTIONS and clicks it. The system will display 4 options: Sound, Difficulty Level, Controls, Go Back. The user then selects one of the four options. 
 Actor(s): Registered Player, Non-Registered Player, Game System.
 Triggers: 
