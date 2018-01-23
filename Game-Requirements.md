@@ -1,16 +1,16 @@
-## 1. Game Concept / Genre
+## **1.** Game Concept / Genre
 
-1.1. 2D platforming shooter set in an apocalyptic world overrun by the undead.
+**1.1.** 2D platforming shooter set in an apocalyptic world overrun by the undead.
 
-1.2. The game progresses through the player completing each level within the game. At the end of each level there is a specific boss enemy to be defeated. Upon defeating the boss, the player is gifted a new weapon and is sent back to the level-select menu, where they can decide which level to tackle next.
+**1.2.** The game progresses through the player completing each level within the game. At the end of each level there is a specific boss enemy to be defeated. Upon defeating the boss, the player is gifted a new weapon and is sent back to the level-select menu, where they can decide which level to tackle next.
 
-1.3. The style of the game is 8-bit pixel horror-survival.
+**1.3.** The style of the game is 8-bit pixel horror-survival.
  
 ## 2. Gameplay and Mechanics
 
 ### 2.1. Gameplay
 
-2.1.1. 	Similar to Mega Maker, must login to server to access the game.(Or click Offline mode button to play offline(without accessing the database)).
+**2.1.1.** 	Similar to Mega Maker, must login to server to access the game.(Or click Offline mode button to play offline(without accessing the database)).
 
 Different Mechanics:
 
@@ -19,50 +19,50 @@ Different type of platforms(spikes, holes, moving platforms, slippery tiles )) <
 More features (time limit, getting a higher score by killing more enemy) <br />
 In-game objects: Health pack, projectile-modifying pack, pushing box <br />
 
-2.1.2. Game progression is the player working through each level in the level select screen, defeating each boss and collecting new weapons until they have completed all of the levels. Once each of the main levels are completed, the player gains access to a final level where the final boss resides. After defeating the final boss, the player will have completed the game’s story.
+**2.1.2.** Game progression is the player working through each level in the level select screen, defeating each boss and collecting new weapons until they have completed all of the levels. Once each of the main levels are completed, the player gains access to a final level where the final boss resides. After defeating the final boss, the player will have completed the game’s story.
 
-2.1.3. Each level has unique style and different mechanics. The cave level for instance, 
+**2.1.3.** Each level has unique style and different mechanics. The cave level for instance, 
 has falling stalagmites, and stalactites protruding from the floor which acts as spikes which kill the player. The basic challenge of the game is making it to the end of the level, progressing from left to right, avoiding death from enemies and the environment, then defeating the level boss.
 
-2.1.4. There may be blocks the player has to push off of ledges in order to make a bridge, or a floor button the player must step on to open a door in the level.
+**2.1.4.** There may be blocks the player has to push off of ledges in order to make a bridge, or a floor button the player must step on to open a door in the level.
 
-2.1.5. Objective of the game is to make it through each level, defeating each boss. Once each level is completed, the player will find the antidote to save humanity.
+**2.1.5.** Objective of the game is to make it through each level, defeating each boss. Once each level is completed, the player will find the antidote to save humanity.
 
-2.1.6. The player will pick a level from the main screen – player will progress through the level, shooting and dodging enemies, collecting pickups. At the end of the level there will be a final boss which the player must defeat. After the boss is defeated, the player will be rewarded with a new weapon and will be taken back to the level select menu. 
+**2.1.6.** The player will pick a level from the main screen – player will progress through the level, shooting and dodging enemies, collecting pickups. At the end of the level there will be a final boss which the player must defeat. After the boss is defeated, the player will be rewarded with a new weapon and will be taken back to the level select menu. 
 
-2.1.7. The game will not have checkpoints. The game data will be saved each time a player completes a level. The reason for this is because we want the player to restart levels if they die, pushing them to learn patterns and layouts. The levels will not be lengthy enough to warrant checkpoints.
+**2.1.7.** The game will not have checkpoints. The game data will be saved each time a player completes a level. The reason for this is because we want the player to restart levels if they die, pushing them to learn patterns and layouts. The levels will not be lengthy enough to warrant checkpoints.
 ***
 
 ### 2.2. Mechanics
 
-2.2.1. The physical universe works similar to the real world. Gravity behaves as normal, or close to it. Collisions also work like the real world.
+**2.2.1.** The physical universe works similar to the real world. Gravity behaves as normal, or close to it. Collisions also work like the real world.
 
-2.2.2. Players can move left, right, crouch, jump. They can also use a melee attack and throw grenades. Controls are able to be customized, but by default will be: move left = left arrow, move right = right arrow, crouch = down arrow, jump = up arrow, shoot = c, throw grenade = x, melee attack = right ctrl. Limits on the player's movement would be gravity (can only jump so high off the ground) and the player can only move so fast. 
+**2.2.2.** Players can move left, right, crouch, jump. They can also use a melee attack and throw grenades. Controls are able to be customized, but by default will be: move left = left arrow, move right = right arrow, crouch = down arrow, jump = up arrow, shoot = c, throw grenade = x, melee attack = right ctrl. Limits on the player's movement would be gravity (can only jump so high off the ground) and the player can only move so fast. 
 
-2.2.3. Can move left/right, jump, crouch, shoot currently equipped weapon.
+**2.2.3.** Can move left/right, jump, crouch, shoot currently equipped weapon.
 	
-2.2.4. Different Mechanics for every object:
+**2.2.4.** Different Mechanics for every object:
 
 Health packs - player needs to walk over/jump it.
 Projectile modifying pack: walk over it.
 Pushing box: Push to the left/right
 	
-2.2.5. left(left arrow), right(right arrow), jump(up arrow), shoot(space button), crouch(down arrow)
+**2.2.5.** left(left arrow), right(right arrow), jump(up arrow), shoot(space button), crouch(down arrow)
 
-2.2.6. Shoot enemies. Upon taking damage, player will have several ‘invincibility frames’ and not take damage during them.
+**2.2.6.** Shoot enemies. Upon taking damage, player will have several ‘invincibility frames’ and not take damage during them.
 
-2.2.7. Beating the boss gives the player a new weapon.
+**2.2.7.** Beating the boss gives the player a new weapon.
 
-2.2.8. The Screen smoothly moves along with character. 	
+**2.2.8.** The Screen smoothly moves along with character. 	
 ***
 
-2.3. In the options menu, player can change the key buttons, and difficulty, on/off music. In the Difficulty menu, there will be an option to choose from 3 different difficulties: Easy, Medium, Hard. 
+**2.3.** In the options menu, player can change the key buttons, and difficulty, on/off music. In the Difficulty menu, there will be an option to choose from 3 different difficulties: Easy, Medium, Hard. 
 ***
 
-2.4. Within Controls, there will be an option to re-map keyboard keys(for example, a player wants to use WASD for movement instead)
+**2.4.** Within Controls, there will be an option to re-map keyboard keys(for example, a player wants to use WASD for movement instead)
 ***
 
-2.5. Invincibility frames
+**2.5.** Invincibility frames
 ***
 
 
@@ -70,59 +70,59 @@ Pushing box: Push to the left/right
 
 ### 3.1. Story
 
-3.1. The world has been turned upside-down by a zombie outbreak. Our player has heard of a possible antidote located in a mysterious lab on the other side of the city. Now he must make his way through the ravaged lands to find the antidote and rescue humanity before it is too late. 
+**3.1.** The world has been turned upside-down by a zombie outbreak. Our player has heard of a possible antidote located in a mysterious lab on the other side of the city. Now he must make his way through the ravaged lands to find the antidote and rescue humanity before it is too late. 
 ***
 
 ### 3.2. Setting and Character(Game World)
 
-3.2.1. Post-apocalyptic theme/ravaged city, etc.
+**3.2.1.** Post-apocalyptic theme/ravaged city, etc.
 
-3.2.2. There will be a street level(will lead to forest), forest level(will lead to underground), underground(will lead to lab), lab level.
+**3.2.2.** There will be a street level(will lead to forest), forest level(will lead to underground), underground(will lead to lab), lab level.
 
-3.2.3. Characters will include: the player character, bosses of each level, Dr. Pandemic(the final boss), minions
+**3.2.3.** Characters will include: the player character, bosses of each level, Dr. Pandemic(the final boss), minions
 ***
 
 ## 4. Levels
 
-4.1. Levels are accessed through level menu. They are completed by the player reaching the end of the level and defeating the boss.
+**4.1.** Levels are accessed through level menu. They are completed by the player reaching the end of the level and defeating the boss.
 
-4.2. As an example, the street level will have abandoned cars along the sidewalks, street lamps shining down, and zombies roaming the streets. Buildings will be behind the player and at some points rooftops may used by the player to gain higher ground away from the enemies on the street. 
+**4.2.** As an example, the street level will have abandoned cars along the sidewalks, street lamps shining down, and zombies roaming the streets. Buildings will be behind the player and at some points rooftops may used by the player to gain higher ground away from the enemies on the street. 
 
 ## 5. Interfaces
 
-5.1. The HUD will contain a _health bar, the currently-equipped weapon_. The camera will move along with the player until the player reaches a certain point of the level (at this point there may be a transition).
+**5.1.** The HUD will contain a _health bar, the currently-equipped weapon_. The camera will move along with the player until the player reaches a certain point of the level (at this point there may be a transition).
 
-5.2. Player controls the game with the keyboard. The arrows will be used for menu movement and in-game movement (up arrow = jump, left arrow = left, right arrow = right, down arrow = crouch, spacebar = shoot, enter = select, esc = previous menu).
+**5.2.** Player controls the game with the keyboard. The arrows will be used for menu movement and in-game movement (up arrow = jump, left arrow = left, right arrow = right, down arrow = crouch, spacebar = shoot, enter = select, esc = previous menu).
 
-5.3. music plays when : game starts, main menu, the levels-related music, shooting, death, taking damages, jumping, picking items, the boss shows up, boss death, level completed.
+**5.3.** music plays when : game starts, main menu, the levels-related music, shooting, death, taking damages, jumping, picking items, the boss shows up, boss death, level completed.
 
 ## 6. Artificial Intelligence
 
-6.1. Enemies move toward and away from the player, shoot at the player, shoot in one direction.(Each boss will have a unique pattern and movements(jump, move toward and away from player, unique attacks and patterns). Some basic zombies move in a structured pattern (left to right). More advanced enemies will chase the player, or shoot at the player. Some enemies (parasites) will attempt to leap onto the player and take control of his actions.
+**6.1.** Enemies move toward and away from the player, shoot at the player, shoot in one direction.(Each boss will have a unique pattern and movements(jump, move toward and away from player, unique attacks and patterns). Some basic zombies move in a structured pattern (left to right). More advanced enemies will chase the player, or shoot at the player. Some enemies (parasites) will attempt to leap onto the player and take control of his actions.
 
 ## 7. Game Art
 
-7.1. Character will be in 2D 8-bit style, developed with a pixel art program (aseprite). Free assets will also be implemented. The style will be abandoned and destroyed objects and landscape, looted areas, corpses, etc.
+**7.1.** Character will be in 2D 8-bit style, developed with a pixel art program (aseprite). Free assets will also be implemented. The style will be abandoned and destroyed objects and landscape, looted areas, corpses, etc.
 
 ## 8. Level Editor
 
-8.1. Changing boss, minions, obstacles and structures.
+**8.1.** Changing boss, minions, obstacles and structures.
 
-8.2. User can choose objects with mouse clicks, drag and drop.
+**8.2.** User can choose objects with mouse clicks, drag and drop.
 
-8.3. Blank canvas with a default background. The top bar menu contains 6 menu options: backgrounds, structure, characters, minions, game object and bosses. A bottom bar menu with play(test), save, and exit buttons.
+**8.3.** Blank canvas with a default background. The top bar menu contains 6 menu options: backgrounds, structure, characters, minions, game object and bosses. A bottom bar menu with play(test), save, and exit buttons.
 
-8.4. Using the PLAY button on the bottom bar, the game level starts with the changes made in the level editor.
+**8.4.** Using the PLAY button on the bottom bar, the game level starts with the changes made in the level editor.
 
 ## 9. Player Account
 
-9.1. Player will be prompted with login screen/create password and account. It shows profile of the user.
+**9.1.** Player will be prompted with login screen/create password and account. It shows profile of the user.
 
-9.2. Save Points will be used only. The game will be saved upon the completion of a level.
+**9.2.** Save Points will be used only. The game will be saved upon the completion of a level.
 
-9.3. Player’s profile may contain username, High Scores(leader board)/fastest time, unlocked weapons, saved Levels.
+**9.3.** Player’s profile may contain username, High Scores(leader board)/fastest time, unlocked weapons, saved Levels.
 
-9.4. 
+**9.4.** 
 Level achievement(Highest level) 
 Finish the game without a single death
 Finish the game with the starting weapon
