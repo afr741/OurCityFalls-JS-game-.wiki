@@ -61,10 +61,13 @@ Pushing box: Push to the left/right
 
 
 ## 3. Story, Setting and Character
- 
-3.1. The world has been turned upside-down by a zombie outbreak. Our player has heard of a possible antidote located in a mysterious lab on the other side of the city. Now he must make his way through the ravaged lands to find the antidote and rescue humanity before it is too late. 
 
-3.2. Game World
+### 3.1. Story
+
+3.1. The world has been turned upside-down by a zombie outbreak. Our player has heard of a possible antidote located in a mysterious lab on the other side of the city. Now he must make his way through the ravaged lands to find the antidote and rescue humanity before it is too late. 
+***
+
+### 3.2. Setting and Character(Game World)
 
 3.2.1. Post-apocalyptic theme / ravaged city etc
 
@@ -72,6 +75,7 @@ Pushing box: Push to the left/right
 
 3.3. Characters will include: the player character (name?), bosses of each level, 
 Dr. Pandemic (the final boss?), minions,(survivors????)
+***
 
 ## 4. Levels
 
