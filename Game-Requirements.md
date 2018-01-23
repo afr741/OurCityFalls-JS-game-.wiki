@@ -1,8 +1,10 @@
 ## 1. Game Concept / Genre
 
-2D platforming shooter set in an apocalyptic world overrun by the undead.
-The game progresses through the player completing each level within the game. At the end of each level there is a specific boss enemy to be defeated. Upon defeating the boss, the player is gifted a new weapon and is sent back to the level-select menu, where they can decide which level to tackle next.
-The style of the game is 8-bit pixel horror-survival.
+1.1. 2D platforming shooter set in an apocalyptic world overrun by the undead.
+
+1.2. The game progresses through the player completing each level within the game. At the end of each level there is a specific boss enemy to be defeated. Upon defeating the boss, the player is gifted a new weapon and is sent back to the level-select menu, where they can decide which level to tackle next.
+
+1.3. The style of the game is 8-bit pixel horror-survival.
  
 ## 2. Gameplay and Mechanics
 
