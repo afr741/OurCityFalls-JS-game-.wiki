@@ -9,7 +9,7 @@
 
 **1.2.** The four main modules of this project are:
 
-* **Game Engine**: Developing the game engine will be HTML/JavaScript web based, having a Canvas as a standard background for the game as well as all building the game structures within the Canvas. \n
+* **Game Engine**: Developing the game engine will be HTML/JavaScript web based, having a Canvas as a standard background for the game as well as all building the game structures within the Canvas.
 Participants: Anushervon, Tha’er and Shreya.
 
 * **Level Editor**: Since the game will have a variety of levels where each of which is differed by the building structure; therefore, each newly created level or edited existing level will have a unique structure amongst other levels.
@@ -28,8 +28,11 @@ Participants: Shreya and Tha’er
 	2.3. Any OS that can run a web browser(Chrome, Safari, Firefox, etc.).
 	2.4. This project supports most web browsers.
 	2.5.Half of the available RAM space (at least 1 GB)
-#### Use Cases
-### Title: User Login(Create account)
+***
+
+## 3. Use Cases
+#### I. User Login(Create account)
+
 Description : A player wants to create a new account.
 Actor(s): Non-registered player, Registration System(Database)
 Triggers: The player indicates that he/she wants to create/register an account.
@@ -42,7 +45,7 @@ The system validates the entered email address and password and logs the player�
 Alternative Flow: Invalid Email address / Password 
 The player enters an invalid email and/or password, the system displays an error message. The actor can choose to either return to the beginning of the Normal Flow or cancel the login, at which point the use case ends.
 	
-### Title: User Login(Login)
+#### II. User Login(Login)
 Description: A player wants to login into the system.
 Actor(s): Registered player, Registration System(Database)
 Triggers: The player indicates that he/she wants to login.
