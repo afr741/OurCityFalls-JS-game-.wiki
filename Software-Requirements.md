@@ -342,7 +342,7 @@ Alternate Flows:
 3A4. The user enters LOAD GAME and selects correct data this time.
 
 
-#### XXIIV. Select a Level
+#### XXIV. Select a Level
 
 Actors:User.
 
