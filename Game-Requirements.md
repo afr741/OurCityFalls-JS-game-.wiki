@@ -39,7 +39,7 @@ has falling stalagmites, and stalactites protruding from the floor which acts as
 
 **2.2.2.** Players can move left, right, crouch, jump. They can also use a melee attack and throw grenades. Controls are able to be customized, but by default will be: move left = left arrow, move right = right arrow, crouch = down arrow, jump = up arrow, shoot = c, throw grenade = x, melee attack = right ctrl. Limits on the player's movement would be gravity (can only jump so high off the ground) and the player can only move so fast. 
 
-**2.2.3.** Can move left/right, jump, crouch, shoot currently equipped weapon.
+**2.2.3.** The player will pick up objects by walking over them and pressing crouch (down arrow). Some objects (crates/blocks) can be moved by the player by simply walking into them and pushing them. 
 	
 **2.2.4.** Different Mechanics for every object:
 
@@ -47,11 +47,11 @@ Health packs - player needs to walk over/jump it.
 Projectile modifying pack: walk over it.
 Pushing box: Push to the left/right
 	
-**2.2.5.** left(left arrow), right(right arrow), jump(up arrow), shoot(space button), crouch(down arrow)
+**2.2.5.** The player combats the enemy by shooting with their equipped weapon, throwing grenades, or using melee attacks. The combat is in real-time and takes place within the same scene as the rest of the game (player is not taken to another scene to fight enemies). 
 
-**2.2.6.** Shoot enemies. Upon taking damage, player will have several ‘invincibility frames’ and not take damage during them.
+**2.2.6.** There is no economy in the game.
 
-**2.2.7.** Beating the boss gives the player a new weapon.
+**2.2.7.** The game screen moves from left to right with the player. Certain areas will have a full-screen transition (when the player arrives at a boss).
 
 **2.2.8.** The Screen smoothly moves along with character. 	
 ***
