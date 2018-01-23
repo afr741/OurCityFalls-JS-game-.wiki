@@ -18,7 +18,7 @@ Participants: Anushervon, Kyung and Jesse.
 * **User Interface**: This module consists of all interactions that the user needs in order to perform actions in the game, examples of those interactions are menus such as, User Main Menu, Registeration Menu and options menu. 
 Participants: Jesse and Kyung.
 
-* **DataBase**: This module will be created by MongoDB which is a document database with the scalability and flexibility which is needed for querying and indexing. In this game, Database module for this game will be responsible for storing users’ credentials and users’ achievements. 
+* **DataBase**: This module will be created by MongoDB which is a document database with the scalability and flexibility which is needed for querying and indexing. In this game, Database module will be responsible for storing users’ credentials and users’ achievements. 
 Participants: Shreya and Tha’er  
 ***
 
