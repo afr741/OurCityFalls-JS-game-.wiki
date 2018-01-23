@@ -1,5 +1,5 @@
 ## 1. Project Description
-1.1. Team members:
+**1.1.** Team members:
 * **Jesse Alexander**
 * **Kyung Kook Son**
 * **Anushervon Faridunovich Rakhmatov**
@@ -7,7 +7,7 @@
 * **Shreya Biswa**
 ***
 
-1.2. The four main modules of this project are:
+**1.2.** The four main modules of this project are:
 
 * **Game Engine**: Developing the game engine will be HTML/JavaScript web based, having a Canvas as a standard background for the game as well as all building the game structures within the Canvas. 
 Participants: Anushervon, Tha’er and Shreya.
@@ -15,7 +15,9 @@ Participants: Anushervon, Tha’er and Shreya.
 * **Level Editor**: Since the game will have a variety of levels where each of which is differed by the building structure; therefore, each newly created level or edited existing level will have a unique structure amongst other levels.
 Participants: Anushervon, Kyung and Jesse.
 
-* **User Interface**: This module consists of all interactions that the user needs in order to perform actions in the game, examples of those interactions are menus such as, User Main Menu, Registeration Menu and options menu. Members working on this module are Jesse and Kyung.
+* **User Interface**: This module consists of all interactions that the user needs in order to perform actions in the game, examples of those interactions are menus such as, User Main Menu, Registeration Menu and options menu. 
+Participants: Jesse and Kyung.
+
 * **DataBase**: This module will be created by MongoDB which is a document database with the scalability and flexibility which is needed for querying and indexing. In this game, Database module for this game will be responsible for storing users’ credentials and users’ achievements. 
 Participants: Shreya and Tha’er  
 ***
