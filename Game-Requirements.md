@@ -53,10 +53,7 @@ Pushing box: Push to the left/right
 
 **2.2.7.** The game screen moves from left to right with the player. Certain areas will have a full-screen transition (when the player arrives at a boss).
 
-**2.2.8.** The Screen smoothly moves along with character. 	
-***
-
-**2.3.** In the options menu, player can change the key buttons, and difficulty, on/off music. In the Difficulty menu, there will be an option to choose from 3 different difficulties: Easy, Medium, Hard. 
+**2.3.** In the options menu, player can change the keyboard controls, difficulty, turn music and sound effects off and on. In the Difficulty menu, there will be an option to choose from 3 different difficulties: Easy, Normal, Hard. These options modify the health of the enemies (easy = less health, normal = regular health, hard = increased health).
 ***
 
 **2.4.** Within Controls, there will be an option to re-map keyboard keys(for example, a player wants to use WASD for movement instead)
