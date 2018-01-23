@@ -8,12 +8,12 @@ The game progresses through the player completing each level within the game. At
 
 ### 2.1. Gameplay
 
-2.1.1. 	Similar to Mega Maker, must login to server to access the game.(Or click on offline mode button to play offline(without accessing the database)).
-Different Mechanics:
-Different type of Weapons(each Level will have different starting weapon)
-Different type of platforms(spikes, holes, moving platforms, slippery tiles ))
-More features (time limit, getting a higher score by killing more enemy)
-In-game objects: Health pack, projectile-modifying pack, pushing box
+2.1.1. 	Similar to Mega Maker, must login to server to access the game.(Or click on offline mode button to play offline(without accessing the database)). <br />
+Different Mechanics: <br />
+Different type of Weapons(each Level will have different starting weapon) <br />
+Different type of platforms(spikes, holes, moving platforms, slippery tiles )) <br />
+More features (time limit, getting a higher score by killing more enemy) <br />
+In-game objects: Health pack, projectile-modifying pack, pushing box <br />
 
 2.1.2. Game progression is the player working through each level in the level select screen, defeating each boss and collecting new weapons until they have completed all of the levels. Once each of the main levels are completed, the player gains access to a final level where the final boss resides. After defeating the final boss, the player will have completed the game’s story.
 
