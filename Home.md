@@ -1,4 +1,6 @@
-## Project Description
+# Software Requirements
+
+## 1. Project Description
 Team members are Jesse Alexander, Kyung Kook Son, Anushervon Faridunovich Rakhmatov, and Tha’er Shakhshir.
 The four main modules of this project are HTML5/JavaScript Interface, HTML5/JavaScript Level Editor, JavaScript Game Engine, and Databases.
 
