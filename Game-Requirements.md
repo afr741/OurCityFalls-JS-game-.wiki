@@ -8,8 +8,10 @@ The game progresses through the player completing each level within the game. At
 
 ### 2.1. Gameplay
 
-2.1.1. 	Similar to Mega Maker, must login to server to access the game.(Or click on offline mode button to play offline(without accessing the database)). <br />
-Different Mechanics: <br />
+2.1.1. 	Similar to Mega Maker, must login to server to access the game.(Or click Offline mode button to play offline(without accessing the database)).
+
+Different Mechanics:
+
 Different type of Weapons(each Level will have different starting weapon) <br />
 Different type of platforms(spikes, holes, moving platforms, slippery tiles )) <br />
 More features (time limit, getting a higher score by killing more enemy) <br />
