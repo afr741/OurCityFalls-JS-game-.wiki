@@ -56,10 +56,8 @@ Pushing box: Push to the left/right
 **2.3.** In the options menu, player can change the keyboard controls, difficulty, turn music and sound effects off and on. In the Difficulty menu, there will be an option to choose from 3 different difficulties: Easy, Normal, Hard. These options modify the health of the enemies (easy = less health, normal = regular health, hard = increased health).
 ***
 
-**2.4.** Within Controls, there will be an option to re-map keyboard keys(for example, a player wants to use WASD for movement instead)
-***
+**2.4.** As for cheats, there will be an invincibility option available to players who complete the game. This option will be available in the Options menu. This cheat prevents the player from taking any damage (but falling out of the level will still result in death).
 
-**2.5.** Invincibility frames
 ***
 
 
@@ -67,12 +65,12 @@ Pushing box: Push to the left/right
 
 ### 3.1. Story
 
-**3.1.** The world has been turned upside-down by a zombie outbreak. Our player has heard of a possible antidote located in a mysterious lab on the other side of the city. Now he must make his way through the ravaged lands to find the antidote and rescue humanity before it is too late. 
+**3.1.** The world has been turned upside-down by a zombie outbreak. Our player has heard of a possible antidote located in a mysterious lab on the other side of the city. Now he must make his way through the ravaged lands to find the antidote and rescue humanity before it is too late. Behind this outbreak is none other than Dr. Pandemic, a raving lunatic of a scientist. Does Dr. Pandemic have a true motive behind his actions, or is he simply mad? 
 ***
 
 ### 3.2. Setting and Character(Game World)
 
-**3.2.1.** Post-apocalyptic theme/ravaged city, etc.
+**3.2.1.** The world is in disarray. Cities are burning and broken, and the streets are empty except for the corpses of those who have fallen and remain fallen, as well as those who got back up. Individual levels vary in style, such as the forest which is filled with trees and rocks, as opposed to Purity City which is littered with wrecked cars, broken windows, and buildings. 
 
 **3.2.2.** There will be a street level(will lead to forest), forest level(will lead to underground), underground(will lead to lab), lab level.
 
