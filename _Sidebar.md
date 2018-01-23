@@ -1,4 +1,4 @@
-[Game Requirements](https://github.com/afr741/CS4770/wiki/Game-Requirements)
+* [Game Requirements](https://github.com/afr741/CS4770/wiki/Game-Requirements)
 
 &nbsp;&nbsp;&nbsp;[1. Game Concept/Genre](https://github.com/afr741/CS4770/wiki/Game-Requirements#1-game-concept--genre) <br />
 &nbsp;&nbsp;&nbsp;[2. Gameplay and Mechanics](https://github.com/afr741/CS4770/wiki/Game-Requirements#2-gameplay-and-mechanics) <br />
@@ -12,7 +12,7 @@
 &nbsp;&nbsp;&nbsp;[8. Level Editor](https://github.com/afr741/CS4770/wiki/Game-Requirements#8-level-editor) <br />
 &nbsp;&nbsp;&nbsp;[9. Player Account](https://github.com/afr741/CS4770/wiki/Game-Requirements#9-player-account) <br />
 
-[Software Requirements](https://github.com/afr741/CS4770/wiki/Software-Requirements)
+* [Software Requirements](https://github.com/afr741/CS4770/wiki/Software-Requirements)
 
 &nbsp;&nbsp;&nbsp;[1. Project Description](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description) <br />
 &nbsp;&nbsp;&nbsp;[2. Product Perspective](https://github.com/afr741/CS4770/wiki/Software-Requirements#2-product-perspective) <br />
