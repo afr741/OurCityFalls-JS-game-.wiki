@@ -6,6 +6,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[2.2. Mechanics](https://github.com/afr741/CS4770/wiki/Game-Requirements#22-mechanics) <br />
 &nbsp;&nbsp;&nbsp;[3. Story, Setting and Character](https://github.com/afr741/CS4770/wiki/Game-Requirements#3-story-setting-and-character) <br />
 &nbsp;&nbsp;&nbsp;[4. Levels](https://github.com/afr741/CS4770/wiki/Game-Requirements#4-levels) <br />
+&nbsp;&nbsp;&nbsp;[5. Interfaces](https://github.com/afr741/CS4770/wiki/Game-Requirements#5-interfaces) <br />
+&nbsp;&nbsp;&nbsp;[6. Artificial Intelligence](https://github.com/afr741/CS4770/wiki/Game-Requirements#6-artificial-intelligence) <br />
+&nbsp;&nbsp;&nbsp;[7. Game Art](https://github.com/afr741/CS4770/wiki/Game-Requirements#7-game-art) <br />
+&nbsp;&nbsp;&nbsp;[8. Level Editor](https://github.com/afr741/CS4770/wiki/Game-Requirements#8-level-editor) <br />
+&nbsp;&nbsp;&nbsp;[9. Player Account](https://github.com/afr741/CS4770/wiki/Game-Requirements#9-player-account) <br />
 
 [Software Requirements](https://github.com/afr741/CS4770/wiki/Software-Requirements)
 
