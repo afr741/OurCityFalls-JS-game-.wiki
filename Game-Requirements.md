@@ -35,9 +35,9 @@ has falling stalagmites, and stalactites protruding from the floor which acts as
 
 ### 2.2. Mechanics
 
-2.2.1. Standard 2D platformer physics. The player can jump, shoot, move left and right. 
+2.2.1. The physical universe works similar to the real world. Gravity behaves as normal, or close to it. Collisions also work like the real world.
 
-2.2.2. Player falls due to gravity until hitting solid ground, and stands on it. Player cannot move through walls.
+2.2.2. Players can move left, right, crouch, jump. They can also use a melee attack and throw grenades. Controls are able to be customized, but by default will be: move left = left arrow, move right = right arrow, crouch = down arrow, jump = up arrow, shoot = c, throw grenade = x, melee attack = right ctrl. Limits on the player's movement would be gravity (can only jump so high off the ground) and the player can only move so fast. 
 
 2.2.3. Can move left/right, jump, crouch, shoot currently equipped weapon.
 	
