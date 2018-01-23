@@ -1,8 +1,19 @@
 ## 1. Project Description
-Team members are Jesse Alexander, Kyung Kook Son, Anushervon Faridunovich Rakhmatov, and Tha’er Shakhshir.
+1.1. Team members are Jesse Alexander, Kyung Kook Son, Anushervon Faridunovich Rakhmatov, and Tha’er Shakhshir.
 The four main modules of this project are HTML5/JavaScript Interface, HTML5/JavaScript Level Editor, JavaScript Game Engine, and Databases.
+***
 
-## Product Perspective
+1.2. The four main modules of this project are:
+
+* Game Engine: Developing the game engine will be HTML/JavaScript web based, having a Canvas as a standard background for the game as well as all building the game structures within the Canvas. Members working on this module are Anush, Tha’er and Shreya.
+
+* Level Editor: Since the game will have a variety of levels where each of which is differed by the building structure; therefore, each newly created level or edited existing level will have a unique structure amongst other levels.Members working on this module are Anush, Kyung and Jesse.
+
+* User Interface: This module consists of all interactions that the user needs in order to perform actions in the game, examples of those interactions are menus such as, User Main Menu, Registeration Menu and options menu. Members working on this module are Jesse and Kyung.
+* DataBase: This module will be created by MongoDB which is a document database with the scalability and flexibility which is needed for querying and indexing. In this game, Database module for this game will be responsible for storing users’ credentials and users’ achievements. Members working on this module are Shreya and Tha’er  
+***
+
+## 2. Product Perspective
 2.1. User Interface between the user and the system contains: New Game, Load Game, Launch Level Editor???, Options (with Audio, Controls, Difficulty), Quit Game. Within Audio there will be options to turn off music and sound effects. Within Controls there will be the option to change input controls (for example, the player wants to use WASD for movement instead). In the Difficulty menu there will be the option to choose from 3 different difficulties: Easy, Medium, Hard. 
 	2.2. Keyboard, mouse
 	2.3. Any OS that can run a web browser(Chrome, Safari, Firefox, etc.).
