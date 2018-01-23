@@ -55,10 +55,13 @@ Pushing box: Push to the left/right
 2.2.8. The Screen smoothly moves along with character. 	
 ***
 
-2.3 In the options menu, player can change the key buttons, and difficulty, on/off music
+2.3. In the options menu, player can change the key buttons, and difficulty, on/off music. In the Difficulty menu, there will be an option to choose from 3 different difficulties: Easy, Medium, Hard. 
 ***
 
-2.4 Invincibility
+2.4. Within Controls, there will be an option to re-map keyboard keys(for example, a player wants to use WASD for movement instead)
+***
+
+2.5. Invincibility frames
 ***
 
 
@@ -71,7 +74,7 @@ Pushing box: Push to the left/right
 
 ### 3.2. Setting and Character(Game World)
 
-3.2.1. Post-apocalyptic theme/ravaged city etc
+3.2.1. Post-apocalyptic theme/ravaged city, etc.
 
 3.2.2. There will be a street level(will lead to forest), forest level(will lead to underground), underground(will lead to lab), lab level.
 
