@@ -24,8 +24,7 @@
 
 ## 2. Product Perspective
 
-**2.1.** User Interface between the user and the system contains: New Game, Load Game, Level Editor, Options (with Audio, Controls, Difficulty), Quit Game. Within Audio there will be options to turn off music and sound effects. Within Controls there will be the option to change input controls (for example, the player wants to use WASD for movement instead). In the Difficulty menu there will be the option to choose from 3 different difficulties: Easy, Medium, Hard. <br />
-Screen resolution: 1366x768 (since it is the most common resolution of a computer screen)
+**2.1.** Screen resolution: 1366x768 (since it is the most common resolution of a computer screen)
 ***
 
 **2.2.** Keyboard and mouse
