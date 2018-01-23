@@ -87,7 +87,7 @@ Dr. Pandemic (the final boss?), minions,(survivors????)
 
 7.1. Character will be in 2D 8-bit style, developed with a pixel art program (aseprite). Free assets will also be implemented. The style will be abandoned and destroyed objects and landscape, looted areas, corpses, etc.
 
-## 8. Level Editor (Backgrounds, Level Objects(blocks and moving platforms, traps, pits, spikes), Enemies, Bosses)(Player’s character, Type of Weapon)
+## 8. Level Editor
 
 8.1. Changing boss, minions, obstacles and structures.
 
