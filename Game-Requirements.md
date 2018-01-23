@@ -72,7 +72,7 @@ Pushing box: Push to the left/right
 
 **3.2.1.** The world is in disarray. Cities are burning and broken, and the streets are empty except for the corpses of those who have fallen and remain fallen, as well as those who got back up. Individual levels vary in style, such as the forest which is filled with trees and rocks, as opposed to Purity City which is littered with wrecked cars, broken windows, and buildings. 
 
-**3.2.2.** There will be a street level(will lead to forest), forest level(will lead to underground), underground(will lead to lab), lab level.
+**3.2.2.** The game will begin with the player arriving at Purity City. The city is filled with the dead, littered with wreckage, and full of fire. The player must make their way through the city to reach Ravenbeak Forest which hides a cave rumored to contain Dr. Pandemic's secret lab. Ravenbeak Forest is filled with trees and rocks, and zombie wildlife. The player must reach the end and enter the next level (The Cave). The Cave has many environmental hazards like falling stalagmites and sharp stalactites, not to mention the zombies and bottomless pits. The player must make it through and uncover the hidden lab of Dr. Pandemic. The lab is the final level and where the player will face off against Dr. Pandemic, hopefully uncovering the antidote to save humanity in the process.
 
 **3.2.3.** Characters will include: the player character, bosses of each level, Dr. Pandemic(the final boss), minions
 ***
