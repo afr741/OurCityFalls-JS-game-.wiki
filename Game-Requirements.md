@@ -2,7 +2,7 @@
 
 2D platforming shooter set in an apocalyptic world overrun by the undead.
 The game progresses through the player completing each level within the game. At the end of each level there is a specific boss enemy to be defeated. Upon defeating the boss, the player is gifted a new weapon and is sent back to the level-select menu, where they can decide which level to tackle next.
-8-bit pixel horror-survival.
+The style of the game is 8-bit pixel horror-survival.
  
 ## 2. Gameplay and Mechanics
 
@@ -20,8 +20,7 @@ In-game objects: Health pack, projectile-modifying pack, pushing box <br />
 2.1.2. Game progression is the player working through each level in the level select screen, defeating each boss and collecting new weapons until they have completed all of the levels. Once each of the main levels are completed, the player gains access to a final level where the final boss resides. After defeating the final boss, the player will have completed the game’s story.
 
 2.1.3. Each level has unique style and different mechanics. The cave level for instance, 
-has falling stalagmites, and stalactites protruding from the floor. The basic challenge of 
-the game is making it to the end of the level, progressing from left to right.
+has falling stalagmites, and stalactites protruding from the floor which acts as spikes which kill the player. The basic challenge of the game is making it to the end of the level, progressing from left to right, avoiding death from enemies and the environment, then defeating the level boss.
 
 2.1.4. There may be blocks the player has to push off of ledges in order to make a bridge, or a floor button the player must step on to open a door in the level.
 
