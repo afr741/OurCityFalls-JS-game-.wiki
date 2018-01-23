@@ -3,8 +3,11 @@
 2D platforming shooter set in an apocalyptic world overrun by the undead.
 The game progresses through the player completing each level within the game. At the end of each level there is a specific boss enemy to be defeated. Upon defeating the boss, the player is gifted a new weapon and is sent back to the level-select menu, where they can decide which level to tackle next.
 8-bit pixel horror-survival.
+***
  
 ## 2. Gameplay and Mechanics
+
+### 2.1. Gameplay
 
 2.1.1. 	Similar to Mega Maker, must login to server to access the game.(Or click on offline mode button to play offline(without accessing the database)).
 Different Mechanics:
@@ -26,30 +29,36 @@ the game is making it to the end of the level, progressing from left to right.
 2.1.6. The player will pick a level from the main screen – player will progress through the level, shooting and dodging enemies, collecting pickups. At the end of the level there will be a final boss which the player must defeat. After the boss is defeated, the player will be rewarded with a new weapon and will be taken back to the level select menu. 
 
 2.1.7. The game will not have checkpoints. The game data will be saved each time a player completes a level. The reason for this is because we want the player to restart levels if they die, pushing them to learn patterns and layouts. The levels will not be lengthy enough to warrant checkpoints.
+***
 
-2.2. Standard 2D platformer physics. The player can jump, shoot, move left and right. 
+### 2.2. Mechanics
 
-2.2.1. Player falls due to gravity until hitting solid ground, and stands on it. Player cannot move through walls.
+2.2.1. Standard 2D platformer physics. The player can jump, shoot, move left and right. 
 
-2.2.2. Can move left/right, jump, crouch, shoot currently equipped weapon 
+2.2.2. Player falls due to gravity until hitting solid ground, and stands on it. Player cannot move through walls.
+
+2.2.3. Can move left/right, jump, crouch, shoot currently equipped weapon.
 	
-2.2.3. Different Mechanics for every object:
+2.2.4. Different Mechanics for every object:
 
 Health packs - player needs to walk over/jump it.
 Projectile modifying pack: walk over it.
 Pushing box: Push to the left/right
 	
-2.2.4. left(left arrow), right(right arrow), jump(up arrow), shoot(space button), crouch(down arrow)
+2.2.5. left(left arrow), right(right arrow), jump(up arrow), shoot(space button), crouch(down arrow)
 
-2.2.5. Shoot enemies. Upon taking damage, player will  have several ‘invincibility frames’ and not take damage during them
+2.2.6. Shoot enemies. Upon taking damage, player will  have several ‘invincibility frames’ and not take damage during them.
 
-2.2.6. Beating the boss gives the player a new weapon.
+2.2.7. Beating the boss gives the player a new weapon.
 
-2.2.7. The Screen smoothly moves along with character. 	
+2.2.8. The Screen smoothly moves along with character. 	
+***
 
 2.3 In the options menu, player can change the key buttons, and difficulty, on/off music
+***
 
 2.4 Invincibility
+***
 
 
 ## 3. Story, Setting and Character
