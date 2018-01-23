@@ -46,7 +46,7 @@ Pushing box: Push to the left/right
 	
 2.2.5. left(left arrow), right(right arrow), jump(up arrow), shoot(space button), crouch(down arrow)
 
-2.2.6. Shoot enemies. Upon taking damage, player will  have several ‘invincibility frames’ and not take damage during them.
+2.2.6. Shoot enemies. Upon taking damage, player will have several ‘invincibility frames’ and not take damage during them.
 
 2.2.7. Beating the boss gives the player a new weapon.
 
@@ -69,12 +69,11 @@ Pushing box: Push to the left/right
 
 ### 3.2. Setting and Character(Game World)
 
-3.2.1. Post-apocalyptic theme / ravaged city etc
+3.2.1. Post-apocalyptic theme/ravaged city etc
 
 3.2.2. There will be a street level(will lead to forest), forest level(will lead to underground), underground(will lead to lab), lab level.
 
-3.3. Characters will include: the player character (name?), bosses of each level, 
-Dr. Pandemic (the final boss?), minions,(survivors????)
+3.2.3. Characters will include: the player character, bosses of each level, Dr. Pandemic(the final boss), minions
 ***
 
 ## 4. Levels
@@ -85,7 +84,7 @@ Dr. Pandemic (the final boss?), minions,(survivors????)
 
 ## 5. Interfaces
 
-5.1. The HUD will contain a health bar, the currently-equipped weapon, ammo bar(maybe). The camera will move along with the player until the player reaches a certain point of the level (at this point there may be a transition).
+5.1. The HUD will contain a _health bar, the currently-equipped weapon_. The camera will move along with the player until the player reaches a certain point of the level (at this point there may be a transition).
 
 5.2. Player controls the game with the keyboard. The arrows will be used for menu movement and in-game movement (up arrow = jump, left arrow = left, right arrow = right, down arrow = crouch, spacebar = shoot, enter = select, esc = previous menu).
 
