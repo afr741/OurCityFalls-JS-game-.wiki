@@ -41,51 +41,73 @@ Screen resolution: 1366x768 (since it is the most common resolution of a compute
 ***
 
 ## 3. Use Cases
-#### I. User Login(Create account)
 
+#### I. User Login(Create account)
 Description : A player wants to create a new account.
 Actor(s): Non-registered player, Registration System(Database)
 Triggers: The player indicates that he/she wants to create/register an account.
 Preconditions: Player has selected the menu to create an account.
-Postconditions: The player is now able to log into the system. Log in screen will be shown to prompt to the player.
+Post-conditions: The player is now able to log into the system. Log in screen will be shown to prompt to the player.
 Normal Flow: This use case starts when a player wishes to log into the game.
-The player enters an email address and click the validate button whether to check the email address can be used.
+
+The player enters an email address and click the validate button whether to check the email address exists in the database.
 The player enters a password.
 The system validates the entered email address and password and logs the player’s into the system.
+
 Alternative Flow: Invalid Email address / Password 
-The player enters an invalid email and/or password, the system displays an error message. The actor can choose to either return to the beginning of the Normal Flow or cancel the login, at which point the use case ends.
-	
+The player enters an invalid email and/or password, the system displays an error message. The actor can choose to either return to the beginning of the Normal Flow or cancel the registration, at which point the use case ends.
+
 #### II. User Login(Login)
+
 Description: A player wants to login into the system.
 Actor(s): Registered player, Registration System(Database)
 Triggers: The player indicates that he/she wants to login.
-Preconditions: Player
-Postconditions: 
+Preconditions: The player has clicked the login button to enter the username.
+Post-conditions: The player will be able to play a new game and save/load a game.
 Normal Flow: 
-Assd
-Asd
+The player enters an user name(email address) into the user name field.
+The player enters a password into the password field.
+The player clicks the login button.
 
-Alternative Flow: 
-Title: User Login(Forgot password)
+Alternative Flow: Invalid Email address / Password
+The player enters an invalid email and/or password, the system displays an error message. The player can choose to either return to the login screen(OK button) or go onto forgot password option.
+
+
+#### III. User Login(Forgot password)
+
 Description: A player wants to login, but cannot remember password and wants to find out.
 Actor(s): Registered player, Registration System(Database)
-Triggers:
-Preconditions:
-Postconditions:
-Normal Flow:
-Alternative Flow:
+Triggers: The player indicates that he/she wants to reset password that he/she can’t remember.
+Preconditions: The player has forgotten password for login and has clicked the forgot password button to find out.
+Postconditions: The player has now reset the password and is now able to login.
+Normal Flow: 
+The player enters email that he/she used to register.
+If the email is verified/correct, the player enters a new password to reset.
+The player enters the new password again to confirm if they match.
+The player clicks the OK button.
 
-### Title: User Login(Offline/Guest mode)
-Description:
-Actor(s): Non-registered player, Registration System(Database)
-Triggers:
-Preconditions:
-Postconditions:
-Normal Flow:
 Alternative Flow:
-Title: User game menu(Start a new game)
+The player may forget the email used to register.
+The player enters wrong password to match.
+
+
+#### IV. User Login(Offline/Guest mode)
+
+Description: A player can play/try a game without login/registration
+Actor(s): Non-registered player
+Triggers: The player indicates that he/she wants to play/try the game without registration.
+Preconditions: The player has selected offline/guest mode to play/try the game.
+Postconditions: The player would be able to play/try the game just like a registered player does.
+Normal Flow: 
+The player clicks offline/guest mode on the login screen.
+The player can either choose to play a new game or level editor.
+
+Alternative Flow: The player can register and play the game if the player prefers to save/load games from his/her profile.
+
+
+#### V. User game menu(Start a new game)
 Description: A player moves the cursor of the “starts a new game” and clicks it.The system displays the progress loading bar indicating that it is loading the initial Level.
-Actor(s): Registered Player, Non-registered Player, Game system
+Actor(s): Registered Player, Non-registered Player, Game system.
 Triggers: The player wants to start a new game.
 Preconditions: The player has either logged in online or offline mode.
 Postconditions: The progress loading bar appears.Game system loads the initial Level. Player starts playing from the initial Level. 
@@ -94,7 +116,51 @@ The player will indicate that he wants to start a new game.
 The system will load the default Level.   
 The player starts controlling his character and progress through the level.
 Alternative Flow: NONE
- ### Title: User game menu(options)
+
+
+#### VI. User Playing a Level
+Description: The player controls a game character using the keyboard keys. The player will have to move character to the left or right to progress through the level.
+Actor(s): Registered Players, Non-registered Players, Game system
+Triggers: The user intends to progress through the level.
+Preconditions: The user knows how to control the game character.
+Postconditions: none
+Normal Flow: A player will begin with a standard weapon. The player will progress through the level by moving to the right. The player will encounter some obstacles that he will overcome(jump over), as well as enemies trying to prevent him from progressing. The player will pick up items throughout the level, providing him with extra utility. The player will shoot all the enemy units and the Level Boss, eventually they will be destroyed. After killing the Level Boss the player will be taken to Level selection menu where he can either proceed to another Level or exit the game.
+Alternative Flow: 
+The player dies.
+ The system reboots the Level.
+The player starts from the beginning of the Level.
+
+
+#### VII. User killing enemy units
+#### IIX. User picking up the items.
+#### IX. User overcoming obstacles.
+#### X. User switching guns.
+#### XI. User killing the Level boss.
+
+#### XII. User Beating a Level 
+Description: The system saves the game progress when the player beats the Level boss. 
+Actor(s): Game system, The Registered Player
+Triggers: The Player beats the boss.
+Preconditions: The player managed to beat the boss. 
+Postconditions: Once the player inflicts enough damage to the Boss, the Boss will explode, this will indicate that The player managed to beat a Level. The player will have an option to exit or continue to the next Level. 
+Normal Flow:
+-  The player encounters a final boss of the current level. 
+- The player kills the final boss.
+- The system displays a notification box, which “Level completed” message.
+The Player plays a different level. 
+Alternative Flow: none.
+
+#### XIII. User moving to the next Level
+Description: Displays a screen that allows the player to choose another level. 
+Actor(s): Registered player, Non-registered player, Game system.
+Triggers: The Player beats the boss/ Player decides to play a different level
+Preconditions: The Players managed to beat the boss
+Postconditions: The Game lets the user play the selected level.
+Normal Flow:The player starts controlling his character and progress through the level.
+Alternative Flow: User goes to the main Menu.
+
+
+#### XIV. User game menu(options)
 Description: The user decides to change the in-game settings using OPTIONS. The user moves the cursor over the OPTIONS and clicks it. The system will display 4 options: Sound, Difficulty Level, Controls, Go Back. The user then selects one of the four options. 
 Actor(s): Registered Player, Non-Registered Player, Game System.
 Triggers: 
@@ -109,13 +175,15 @@ The user will move cursor over the OPTIONS and click it.
 The system will load OPTIONS menu containing 4 options: Sounds, Difficulty, Controls, Back.
 The user will select one of four options.
 System loads additional menu based on what option user selected.a
-Alternative Flow:none????.
-Title: User game menu(options) > Sound
+Alternative Flow:none.
+
+
+#### XV. User game menu(options) > Sound
 Description: User decides to mute or unmute the game. Clicking on SOUND prompts system to open another menu where user can toggle in-game music and sound effects.
 Actor(s): Registered player, Non-registered player, Game system.
 Triggers: The user indicates that he/she wants to change the sound settings.
 Preconditions: none.
- Postconditions: The user will toggle one of the sound menu options.
+Postconditions: The user will toggle one of the sound menu options.
 Normal Flow:
  The user will indicate that he/she wants to change the sound settings by clicking the SOUNDS. 
 The system will present the toggle button.
@@ -124,12 +192,13 @@ The system will apply the changes.
 The user will click on BACK button
 The system will exit the current menu.
 Alternative Flow: none
-Title: User game menu(options) > Difficulty
-Description: User decides to change the difficulty level of the game. Clicking on the DIFFICULTY prompts system to open another menu where user can choose the difficulty level by clicking on one of the items on the menu list.
+
+#### XVI. User game menu(options) > Difficulty
+Description: User decides to change the difficulty level of the game. Clicking on the DIFFICULTY prompts the system to open another menu where user can choose the difficulty level by clicking on one of the items on the menu list.
 Actor(s):Registered player, Non-registered player, Game system.
 Triggers: The user indicates that he/she intends to change the difficulty.
 Preconditions: none
- Postconditions: 
+Postconditions: 
  The system will highlight chosen level of difficulty. 
 The system will apply changes to the Levels. 
 The system will increase health and damage value of Level minions and bosses will be increased.
@@ -140,13 +209,14 @@ The user will choose the difficulty level and click on it.
 The system will apply changes to the Levels.
 The user will click on BACK button.
 System will exit the current menu.
-Alternative Flow: none
-Title: User game menu(options) > Controls
+Alternative Flow: none
+
+#### XVII. User game menu(options) > Controls
 Description: User decides to change the Control buttons. Clicking on the CONTROLS prompts system to open another menu where user will adjust the Control Buttons by mouse-clicking on one of the default buttons and clicking on the prefered keyboard key.
 Actor(s): Registered player, Non-registered player, Game system.
 Triggers: The user indicates that he/she wants to change/view the Control Buttons.
 Preconditions: none
- Postconditions:
+Postconditions:
 The system will apply changes the game.
 The system will present a keyboard key name assigned to each control button.
 Normal Flow:  
@@ -160,7 +230,9 @@ The system will present the input as a new control button.
 Alternative Flow: 
 The user selects a wrong keyboard key.
 The user follows the iterates through the steps in the Normal Flow until the desired keyboard key is selected
-Title: User game menu(options) > Back
+
+
+#### XVIII. User game menu(options) > Back
 Description: The user selects the BACK to return to the previous menu.
 Actor(s): Registered player, Non-registered player, Game system.
 Triggers: The user indicates that he/s he intends to return the previous menu.
@@ -172,77 +244,131 @@ Normal Flow:
 The user will click on BACK.
 The system will present the MAIN MENU.
 Alternative Flow: none
-Level Editor Menu
-Title: Launch Level Editor Menu
+
+
+#### XIX. Title: Level Editor Menu
 Use case Description: 
-Level editor use case is to permit the player to modify the level by adding obstacles, replacing enemy, adding more enemy , replacing a player, and it is all done in the customized mode.
-Actor(s): 
-		Registered player will be able to make modifications to the level by clicking on 
-		Level Editor.
-Triggers: Based on the player decision whether if he wants to edit the level or not. If so, then the player should start by deciding what the should look so that the player’s level satisfactions are met.
+Level editor use case is to allow registered player to be able to edit an existing level, create a new level or play a level. In particular, editing or modifying a level can be accomplished by adding obstacles, replacing enemy, adding more enemy, replacing a character.
+Actor(s): Registered player will be able to make modifications to the level.
+Triggers: There are options left to the registered player to choose editing an	 existing level or creating a new level.
 Preconditions:	
-The player should know how to play the game as well as play the existing game levels in order to identify each character's role in the game.
+The player must have an existing account in order to enter the level editor main menu.
 Postconditions:
-Creating a new level has been accomplished, now the player is ready to play in the new created level.
+Creating a new level has been accomplished, now the player is ready to play in the new created level or the new edited level.
 Normal Flow (when nothing goes wrong):
-The player will be able to edit the requested level by adding and replacing a new and existing characters.
+Once the player is logged into his/her account,then level editor will be accessible for the user without any issue. 
 Alternative Flow:
-The player may not be interested in editing levels, so he may play existing game levels.
-		
-User Playing a Level
-Description: User 
-(English description of the events in the use case)
-Actor(s)
-Triggers
-(action which causes system change in this case)
-Preconditions & Postconditions
-(system state before and after use case)
-Normal Flow (when nothing goes wrong)
-Alternative Flow
-Use Case Name: Load Game
-Actors:
-User (with a previously saved game state to be loaded).
+The player may not be interested in editing levels, so he may want to play existing game levels.
+
+
+#### XX. Level Editor Menu(Create a level)
+Use case Description: 
+Create a level use case is to permit the registered player to be able to create a new level, and that includes adding obstacles, replacing enemy, adding more enemy , replacing a character. 
+Actor(s): Registered player will be able to edit a level.
+Triggers: Creating a new game option should be viewed once the user clicks on level editor option from the main menu.  
+Preconditions:	
+The player must have an existing account in order to enter the level editor main menu. 
+      2.   The player must be able to identify the level characters in order to be familiar with each of the character's role in the game for creating a new level.   
+Postconditions:
+Creating a new level has been accomplished, now the player is ready to click on start play button to start playing the new created level.
+Normal Flow:
+Once the registered player clicks on Create a new level ,then the player is able to start the process of creating a new level without any problems. 
+Alternative Flow:
+The player may not be interested in creating levels, so he may want to edit an  existing game level.
+
+#### XXI. Level Editor Menu(Edit an existing level)
+Use case Description: 
+Edit an existing level use case is to permit the registered player to be able to edit an existing level, and that includes adding obstacles, replacing enemy, adding more enemy , replacing a character. 
+Actor(s): Registered player will be able to edit a level.
+Triggers: Editing an existing level game option should be viewed once the user clicks on level editor option from the main menu.  
+Preconditions:	
+1. The player must have an existing account in order to enter the level editor main menu. 
+            2. The player must be able to identify the level characters in order to be familiar         
+with each of the character's role in the game for editing a level.   
+Postconditions:
+Editing an existing level has been accomplished, now the player is ready to click on play level button to start playing the new edited level.
+Normal Flow (when nothing goes wrong):
+Once the registered player clicks on edit a level ,then the player is able to start the process of editing an existing level without any problems. 
+Alternative Flow:
+The player may not be interested in editing levels, so he may want to create a new game level from the scratch.
+
+#### XXII. Level Editor Menu(Play Created/ Edited level)
+Use case Description: 
+Play Created/ Edited level use case is to permit the registered player to be able to play edited or created level, in other words, After creating a new level or editing an existing level by the registered user, registered user can start the new modified level by clicking Play Created/ Edited level.
+Actor(s): Registered player will be able to edit and create a new level, so only registered user will be able to play a modified level game.
+Triggers: playing a new created or edited level  game option should be viewed once the user clicks on level editor option from the main menu.  
+Preconditions:	
+1. The player must have an existing account in order to enter the level editor main menu. 
+2. The player must edit an existing level or create a new level for the game in order to play the edited level.
+3. The player must be able to identify the level characters to be familiar         
+with each of the character's role while playing the game.    
+Postconditions:
+Registered user is in the mode of playing the preferred level.
+Normal Flow (when nothing goes wrong):
+Once the registered player clicks on play a level ,then the player will be able to start playing the preferred level that has been created.
+Alternative Flow:
+The player may not be interested in playing modified or created new levels, so he may want to play an existing level game.
+
+
+#### XXIII. Load Game
+Actors: User (with a previously saved game state to be loaded).
+
 Use Case Description: After the user has loaded up the game in their browser, they will go through the opening screens and then arrive at the main menu. In the main menu, the user will decides to load his previous progress so that he can continue from his last point played. The user uses the arrow keys to bring the cursor over the LOAD GAME option, then presses enter to select the option. The user will now see a list of previously saved game states. The user will use the arrow and enter keys to select their preferred save. Once the save is selected, the progress will load and the user will be taken to the level-select menu to continue progressing through the story. 
+
 Alternatively, the user may choose to load the wrong save. In this case, the user will either realize their mistake and exit to the main menu, or keep playing anyway. Another alternate path is if the user accidentally deletes their saved progress in the LOAD GAME menu. 
+
 Triggers: 
 The user selects the LOAD GAME option within the main menu.
+
+
 Preconditions:
 There is previously saved data to be loaded. Otherwise, the LOAD GAME menu will be empty. 
+
 Post-conditions: 
 The selected save data will be correctly loaded.
 The user will be taken to the correct level-select screen with the appropriate amount of progress still remaining from the last playthrough.
+
 Normal Flow: 
 The user will use the arrow and enter keys to select LOAD GAME option within the main menu.
 The system will present the LOAD GAME menu, containing a list of previous save data with time and percentage of completion.
 The user will select the preferred data and press enter.
 The system will take the user to the level-select screen pertaining to the selected data.
 The user will pick up where they left off and continue the game progression. 
+
 Alternate Flows: 
 3A1. The user selects the wrong data.
 3A2. The system presents the user with the level-select screen with the incorrect progress.
 3A3. The user exits to the main menu,
 3A4. The user enters LOAD GAME and selects correct data this time.
-Use Case Name: Select Level
-Actors:
-User.
-Use Case Description: After the user has loaded up the game in their browser, they will go through the opening screens and then arrive at the main menu. In the main menu, the user will decides to load his previous progress or begin a new game. The system will then present the user with the level-select screen, where the user must choose a level and progress through it. Once a level is completed, that level becomes unselectable in the level-select menu and the user must choose from the remaining levels. 
+
+
+#### XXIIV. Select a Level
+
+Actors:User.
+
+Description: After the user has loaded up the game in their browser, they will go through the opening screens and then arrive at the main menu. In the main menu, the user will decides to load his previous progress or begin a new game. The system will then present the user with the level-select screen, where the user must choose a level and progress through it. Once a level is completed, that level becomes unselectable in the level-select menu and the user must choose from the remaining levels. 
+
 Alternatively, the user may choose a level and decide they do not want to play it. Or, the user will attempt to select a previously beaten level. 
+
 Triggers: 
 The user selects the NEW GAME or loads a previous save.
+
 Preconditions:
 Saved data is loaded, or a new game is initiated. 
+
 Post-conditions: 
 The selected level will load correctly.
 The system will take the user to the level and the gameplay will begin. 
+
 Normal Flow: 
 The user will use the arrow and enter keys to select the desired level within the level-select menu.
 The system will load into the appropriate level.
 The user will begin playing through the level normally.
 The user completes the level.
 The system marks the level as completed in the level-select menu, rendering it unselectable to the user. . 
+
 Alternate Flows: 
 1A1. The user selects the wrong level.
 1A2. The system presents the chosen level..
 1A3. The user exits to the level-select menu,
 1A4. The user chooses the correct level and begins gameplay.
-   	
