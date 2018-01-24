@@ -202,79 +202,6 @@ The player can register and play the game if the player prefers to save/load gam
 4. The game over message box appears.
 5. The game system restarts the current Level.
 ***
- 
-#### User overcomes spikes.
-
-**Description:** Each Level contains tiles with spikes. The player will have to jump over these tiles. If the player falls on them or collides with them, the damage will be taken, and the player's Health Points will decrease. <br />
-**Actor(s):** The Game system, The player  <br />
-**Triggers:** The player presses "jump" button and either "move left" or " move right" button. <br />
-**Preconditions:** 
-
-1. The player is at a certain distance from the tile with spikes.
-2. the player  clicks 'jump" and "move left/right" button in a sequence or at the same time.
-
-**Post conditions:** The player lands on the next tile. <br />
-**Normal Flow:**
-
-1. The player moves closer to the tile with spikes. 
-2. The player presses The player presses "jump" button and either "move left" or " move right" button.
-3. The player lands on the tile next to spikes.
-4. The player moves to the next event.
-
-**Alternative Flow:**
-1. The player walks over the tile with spikes.
-2. The player stands on a tile with spikes.
-3. The player takes damage until his Health Points reach zero.
-4. The player dies.
-5. The game over message box appears.
-6. The game system restarts the current Level.
-***
-
-####  User overcomes the moving platforms.
-**Description:** Some of the Levels contain moving platforms. These platforms are used for transporting a player over wide holes. The player will jump from one moving platform to another. If the player falls into a gap between these platforms, the level restarts. <br />
-**Actor(s):** The Game System, The player. <br />
-**Triggers:** The player presses "jump" button and either "move left" or " move right" button. <br />
-**Preconditions:** 
-
-1. The player is at a certain distance from the tile with spikes.
-2. the player  clicks 'jump" and "move left/right" button in a sequence or at the same time.
-
-**Postconditions:** The player lands on the next moving platform or the edge of the closest tile.
-
-**Normal Flow:**
-
-1. The player moves closer to the edge of the tile closest to the moving platform.
-2. The player presses The player presses "jump" button and either "move left" or " move right" button.
-3. The player lands on the moving platform.
-4. The player presses The player presses "jump" button and either "move left" or " move right" button.
-5. The player lands on the other side of the gap.
-6. The player moves to the next event.
-
-**Alternative Flow:**
-1. The player falls into the gap between the moving platforms.
-2. The Game systems shows the Game Over message box.
-3. The Game system restarts the current Level.
-***
-
-#### User overcomes slippery tiles. 
-
-**Description:** Some of the Level contain slippery tiles. When the player steps on them, he gains some extra movement speed. The player needs to move to opposite direction in order to slow down. <br />
-**Actor(s):** The game system, The Player. <br />
-**Triggers:** The player presses on "move left" button. <br />
-**Preconditions:** The player moves to the opposite direction. <br />
-**Post conditions:** The player slows down. <br />
-**Normal Flow:**
-
-1. The player steps on slippery tiles and moves in a right direction.
-2. The game system increases player's movement speed.
-3. The player presses on "move left" button.
-4. The game system decreases player's movement speed.
-
-**Alternative Flow:** 
-
-1. The player dies.
-2. the current Level restarts.
-***
 
 #### X. User switching guns.
 
@@ -296,7 +223,7 @@ The player can register and play the game if the player prefers to save/load gam
 1. The player has not defeated Level 1 Boss.
 ***
 
-#### User killing the enemy units
+#### XI. User killing the enemy units
 **Description:** Using a default "Shoot" a player will shoot using a currently equiped weapon. The weapon will shoot projectiles which will deal a certain amount of damage, which is based on what type of weapon is equiped. After dealing a certain amount of damaged to the enemy unit, the enemy unit will explode/fade away, which means that it has been killed. <br />
 **Actor(s):** The game system, Enemy AI, The Registered Player <br />
 **Triggers:** The Enemy unit shows up. <br />
@@ -584,4 +511,77 @@ Alternatively, the user may choose a level and decide they do not want to play i
 2. The system presents the chosen level..
 3. The user exits to the level-select menu,
 4. The user chooses the correct level and begins gameplay.
+***
+
+#### User overcomes spikes.
+
+**Description:** Each Level contains tiles with spikes. The player will have to jump over these tiles. If the player falls on them or collides with them, the damage will be taken, and the player's Health Points will decrease. <br />
+**Actor(s):** The Game system, The player  <br />
+**Triggers:** The player presses "jump" button and either "move left" or " move right" button. <br />
+**Preconditions:** 
+
+1. The player is at a certain distance from the tile with spikes.
+2. the player  clicks 'jump" and "move left/right" button in a sequence or at the same time.
+
+**Post conditions:** The player lands on the next tile. <br />
+**Normal Flow:**
+
+1. The player moves closer to the tile with spikes. 
+2. The player presses The player presses "jump" button and either "move left" or " move right" button.
+3. The player lands on the tile next to spikes.
+4. The player moves to the next event.
+
+**Alternative Flow:**
+1. The player walks over the tile with spikes.
+2. The player stands on a tile with spikes.
+3. The player takes damage until his Health Points reach zero.
+4. The player dies.
+5. The game over message box appears.
+6. The game system restarts the current Level.
+***
+
+####  User overcomes the moving platforms.
+**Description:** Some of the Levels contain moving platforms. These platforms are used for transporting a player over wide holes. The player will jump from one moving platform to another. If the player falls into a gap between these platforms, the level restarts. <br />
+**Actor(s):** The Game System, The player. <br />
+**Triggers:** The player presses "jump" button and either "move left" or " move right" button. <br />
+**Preconditions:** 
+
+1. The player is at a certain distance from the tile with spikes.
+2. the player  clicks 'jump" and "move left/right" button in a sequence or at the same time.
+
+**Postconditions:** The player lands on the next moving platform or the edge of the closest tile.
+
+**Normal Flow:**
+
+1. The player moves closer to the edge of the tile closest to the moving platform.
+2. The player presses The player presses "jump" button and either "move left" or " move right" button.
+3. The player lands on the moving platform.
+4. The player presses The player presses "jump" button and either "move left" or " move right" button.
+5. The player lands on the other side of the gap.
+6. The player moves to the next event.
+
+**Alternative Flow:**
+1. The player falls into the gap between the moving platforms.
+2. The Game systems shows the Game Over message box.
+3. The Game system restarts the current Level.
+***
+
+#### User overcomes slippery tiles. 
+
+**Description:** Some of the Level contain slippery tiles. When the player steps on them, he gains some extra movement speed. The player needs to move to opposite direction in order to slow down. <br />
+**Actor(s):** The game system, The Player. <br />
+**Triggers:** The player presses on "move left" button. <br />
+**Preconditions:** The player moves to the opposite direction. <br />
+**Post conditions:** The player slows down. <br />
+**Normal Flow:**
+
+1. The player steps on slippery tiles and moves in a right direction.
+2. The game system increases player's movement speed.
+3. The player presses on "move left" button.
+4. The game system decreases player's movement speed.
+
+**Alternative Flow:** 
+
+1. The player dies.
+2. the current Level restarts.
 ***
