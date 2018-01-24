@@ -93,11 +93,11 @@ Pushing box: Push to the left/right
 
 ## 6. Artificial Intelligence
 
-**6.1.** Enemies move toward and away from the player, shoot at the player, shoot in one direction.(Each boss will have a unique pattern and movements(jump, move toward and away from player, unique attacks and patterns). Some basic zombies move in a structured pattern (left to right). More advanced enemies will chase the player, or shoot at the player. Some enemies (parasites) will attempt to leap onto the player and take control of his actions. 
+**6.1.** Enemies move toward and away from the player, shoot at the player, shoot in one direction.(Each boss will have a unique pattern and movements(jump, move toward and away from player, unique attacks and patterns). Some basic zombies move in a structured pattern (left to right). More advanced enemies will chase the player, or shoot at the player. Some enemies (parasites) will attempt to leap onto the player and take control of his actions. One example of a boss is the zombie bear. This enemy will charge back and forth across the screen as one action, and attempt to grab the player with another attack. It will charge toward the player to the other side of the screen, and then back again, and then it will charge and try to grab the player, but the number of charges before grabbing will not be the same each time so that there is some level of unpredictability. 
 
 ## 7. Game Art
 
-**7.1.** Character will be in 2D 8-bit style, developed with a pixel art program (Aseprite). Free assets will also be implemented. The style will be abandoned and destroyed objects and landscape, looted areas, corpses, etc.
+**7.1.** Character will be in 2D 8-bit style, developed with a pixel art program (Aseprite). Free assets will also be implemented. The style will be abandoned and destroyed objects and landscape, looted areas, corpses, etc. Overall, the style will be dark and gloomy, in color, but washed out and faded looking.
 
 ## 8. Level Editor
 
