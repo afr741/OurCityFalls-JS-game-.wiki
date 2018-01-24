@@ -200,7 +200,7 @@ The player can register and play the game if the player prefers to save/load gam
 2. The player will jump over the item and move away from it.
 ***
 
-#### IX. Overcomes the holes.
+#### IX. Overcoming the holes.
 
 **Description:** In each level, there will be some gaps between the tiles.The player jumps over these holes. If the player falls into them, the game restarts the Level. <br />
 **Actor(s):** The game system, The Player. <br />
