@@ -115,10 +115,9 @@ Pushing box: Push to the left/right
 
 **9.2.** Save Points will be used only. The game will be saved upon the completion of a level.
 
-**9.3.** Player’s profile may contain username, High Scores(leader board)/fastest time, unlocked weapons, saved Levels.
+**9.3.** High scores and fastest times will be saved for each level. 
 
 **9.4.** 
 Level achievement(Highest level) 
-Finish the game without a single death
-Finish the game with the starting weapon
+Achievements will include: finishing the game without a single death, finishing the game only using the starting weapon, killing 100 enemies, finishing the game entirely, and also some score-based achievements such as reaching 1000 points in the first level.
 
