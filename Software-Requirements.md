@@ -192,7 +192,7 @@ A player will begin with a standard weapon. The player will progress through the
 5. The game system restarts the current Level.
 ***
  
-####  User overcomes spikes.
+#### User overcomes spikes.
 
 **Description:** Each Level contains tiles with spikes. The player will have to jump over these tiles. If the player falls on them or collides with them, the damage will be taken, and the player's Health Points will decrease. <br />
 **Actor(s):** The Game system, The player  <br />
