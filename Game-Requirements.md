@@ -101,13 +101,13 @@ Pushing box: Push to the left/right
 
 ## 8. Level Editor
 
-**8.1.** Changing boss, minions, obstacles and structures.
+**8.1.** The level editor will allow users to choose from a selection of all available objects, enemies, weapons, and pickups in an inventory interface. The user will click, drag, and drop these assets onto the canvas background and begin building a level, filling it with objects and enemies. There will not be any restraints, as we want the user to be able to be as creative as they wish and really test the engine.
 
 **8.2.** User can choose objects with mouse clicks, drag and drop.
 
 **8.3.** Blank canvas with a default background. The top bar menu contains 6 menu options: backgrounds, structure, characters, minions, game object and bosses. A bottom bar menu with play(test), save, and exit buttons.
 
-**8.4.** Using the PLAY button on the bottom bar, the game level starts with the changes made in the level editor.
+**8.4.** The level editor will contain a TEST option. While a user is creating or editing a level, they may choose to test the current state of the level by clicking the TEST button. This will begin the level (and save its progress) in its current state with the most recent changes.
 
 ## 9. Player Account
 
