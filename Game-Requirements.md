@@ -85,7 +85,7 @@ Pushing box: Push to the left/right
 
 ## 5. Interfaces
 
-**5.1.** The HUD will contain a health bar, the currently-equipped weapon, and a grenade visual for how many grenades the player still has available. The camera will move along with the player until the player reaches a certain point of the level (at this point there may be a transition).
+**5.1.** The HUD will contain a health bar, the currently-equipped weapon, and a grenade visual for how many grenades the player still has available. There will also be a score and time interface keeping track of the current score and time in the level. The camera will move along with the player until the player reaches a certain point of the level (at this point there may be a transition).
 
 **5.2.** Player controls the game with the keyboard. The arrows will be used for menu movement and in-game movement (up arrow = jump, left arrow = left, right arrow = right, down arrow = crouch, c = shoot, x = throw grenade, right ctrl = melee strike, enter = select, esc = previous menu).
 
