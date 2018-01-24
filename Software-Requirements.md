@@ -134,7 +134,7 @@ The player can register and play the game if the player prefers to save/load gam
 **Actor(s):** Registered Players, Non-registered Players, Game system <br />
 **Triggers:** The user intends to progress through the level. <br />
 **Preconditions:** The user knows how to control the game character. <br />
-**Postconditions:** none <br />
+**Post conditions:** none <br />
 **Normal Flow:**
 
 A player will begin with a standard weapon. The player will progress through the level by moving to the right. The player will encounter some obstacles that he will overcome(jump over), as well as enemies trying to prevent him from progressing. The player will pick up items throughout the level, providing him with extra utility. The player will shoot all the enemy units and the Level Boss, eventually they will be destroyed. After killing the Level Boss the player will be taken to Level selection menu where he can either proceed to another Level or exit the game.
@@ -155,14 +155,20 @@ A player will begin with a standard weapon. The player will progress through the
 1. The player detects an item. 
 2. The player collides with an item.
 
-**Postconditions:**
+**Post conditions:**
 
 1. The system removes the item.
 2. Depending on what item has been picked up, the player's stats will change.
 
+**Normal Flow:**
+1. The player detects the item.
+2. The player collides with an item.
+3. The game system changes player's stats based on what item is picked.
+4. The player moves to the next event.
+
 **Alternative Flow:**
 
-1. The player deoes not collide with an item.
+1. The player does not collide with an item.
 2. The player will jump over the item and move away from it.
 ***
 
