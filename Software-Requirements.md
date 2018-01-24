@@ -144,10 +144,53 @@ Alternative Flow:
 - The player deoes not collide with an item.
 - The player will jump over the item and move away from it.
 
-#### IX. User overcomes holes.
+#### IX. User overcomes the holes.
+Description: In each level, there will be some gaps between the tiles.The player jumps over these holes. If the player falls into them, the game restarts the Level. 
+Actor(s): The game system, The Player.
+Triggers: The player presses "jump" button and either "move left" or " move right" button.
+Preconditions: 
+- The player is at a certain distance to the hole.
+- the player  clicks 'jump" and "move left/right" button consequently.
+Postconditions:
+- The player lands on the other side of the gap between the tiles.
+Normal Flow:
+- The player moves closer to the hole. 
+- The player presses The player presses "jump" button and either "move left" or " move right" button.
+- The player lands on the other side of the gap.
+- The player moves to the next event.
+Alternative Flow: 
+- The player is too far from the hole.
+- The player falls into the hole.
+- The player dies.
+- The game over message box appears.
+- The game system restarts the current Level.
+ 
 ####  User overcomes spikes.
+Description: 
+Actor(s): 
+Triggers: 
+Preconditions: none.
+Postconditions: 
+Normal Flow:
+Alternative Flow: none
+
 ####  User overcomes moving platforms.
+Description: 
+Actor(s): 
+Triggers: 
+Preconditions: none.
+Postconditions: 
+Normal Flow:
+Alternative Flow: none
+
 #### User overcomes slippery tiles.
+Description: 
+Actor(s): 
+Triggers: 
+Preconditions: none.
+Postconditions: 
+Normal Flow:
+Alternative Flow: none
 Description: 
 Actor(s): Game system, The Registered Player
 Triggers: The Player beats the boss.
