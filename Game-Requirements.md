@@ -74,7 +74,7 @@ Pushing box: Push to the left/right
 
 **3.2.2.** The game will begin with the player arriving at Purity City. The city is filled with the dead, littered with wreckage, and full of fire. The player must make their way through the city to reach Ravenbeak Forest which hides a cave rumored to contain Dr. Pandemic's secret lab. Ravenbeak Forest is filled with trees and rocks, and zombie wildlife. The player must reach the end and enter the next level (The Cave). The Cave has many environmental hazards like falling stalagmites and sharp stalactites, not to mention the zombies and bottomless pits. The player must make it through and uncover the hidden lab of Dr. Pandemic. The lab is the final level and where the player will face off against Dr. Pandemic, hopefully uncovering the antidote to save humanity in the process.
 
-**3.2.3.** Characters will include: the player character, bosses of each level, Dr. Pandemic(the final boss), minions
+**3.2.3.** Characters will include: the player character, unique bosses for each level, Dr. Pandemic(the final boss). The player character and Dr. Pandemic are the main characters that the game is based around.
 ***
 
 ## 4. Levels
@@ -85,19 +85,19 @@ Pushing box: Push to the left/right
 
 ## 5. Interfaces
 
-**5.1.** The HUD will contain a _health bar, the currently-equipped weapon_. The camera will move along with the player until the player reaches a certain point of the level (at this point there may be a transition).
+**5.1.** The HUD will contain a health bar, the currently-equipped weapon, and a grenade visual for how many grenades the player still has available. The camera will move along with the player until the player reaches a certain point of the level (at this point there may be a transition).
 
-**5.2.** Player controls the game with the keyboard. The arrows will be used for menu movement and in-game movement (up arrow = jump, left arrow = left, right arrow = right, down arrow = crouch, spacebar = shoot, enter = select, esc = previous menu).
+**5.2.** Player controls the game with the keyboard. The arrows will be used for menu movement and in-game movement (up arrow = jump, left arrow = left, right arrow = right, down arrow = crouch, c = shoot, x = throw grenade, right ctrl = melee strike, enter = select, esc = previous menu).
 
 **5.3.** music plays when : game starts, main menu, the levels-related music, shooting, death, taking damages, jumping, picking items, the boss shows up, boss death, level completed.
 
 ## 6. Artificial Intelligence
 
-**6.1.** Enemies move toward and away from the player, shoot at the player, shoot in one direction.(Each boss will have a unique pattern and movements(jump, move toward and away from player, unique attacks and patterns). Some basic zombies move in a structured pattern (left to right). More advanced enemies will chase the player, or shoot at the player. Some enemies (parasites) will attempt to leap onto the player and take control of his actions.
+**6.1.** Enemies move toward and away from the player, shoot at the player, shoot in one direction.(Each boss will have a unique pattern and movements(jump, move toward and away from player, unique attacks and patterns). Some basic zombies move in a structured pattern (left to right). More advanced enemies will chase the player, or shoot at the player. Some enemies (parasites) will attempt to leap onto the player and take control of his actions. 
 
 ## 7. Game Art
 
-**7.1.** Character will be in 2D 8-bit style, developed with a pixel art program (aseprite). Free assets will also be implemented. The style will be abandoned and destroyed objects and landscape, looted areas, corpses, etc.
+**7.1.** Character will be in 2D 8-bit style, developed with a pixel art program (Aseprite). Free assets will also be implemented. The style will be abandoned and destroyed objects and landscape, looted areas, corpses, etc.
 
 ## 8. Level Editor
 
