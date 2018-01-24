@@ -149,10 +149,10 @@ Description: In each level, there will be some gaps between the tiles.The player
 Actor(s): The game system, The Player.
 Triggers: The player presses "jump" button and either "move left" or " move right" button.
 Preconditions: 
-- The player is at a certain distance to the hole.
-- the player  clicks 'jump" and "move left/right" button consequently.
+- The player is at a certain distance from the hole.
+- the player  clicks 'jump" and "move left/right" button in a sequence or at the same time.
 Postconditions:
-- The player lands on the other side of the gap between the tiles.
+- The player lands on the next tile.
 Normal Flow:
 - The player moves closer to the hole. 
 - The player presses The player presses "jump" button and either "move left" or " move right" button.
@@ -166,22 +166,46 @@ Alternative Flow:
 - The game system restarts the current Level.
  
 ####  User overcomes spikes.
-Description: 
-Actor(s): 
-Triggers: 
-Preconditions: none.
-Postconditions: 
+Description: Each Level contains tiles with spikes. The player will have to jump over these tiles. If the player falls on them or collides with them, the damage will be taken, and the player's Health Points will decrease.
+Actor(s): The Game system, The player 
+Triggers: The player presses "jump" button and either "move left" or " move right" button.
+Preconditions: 
+- The player is at a certain distance from the tile with spikes.
+- the player  clicks 'jump" and "move left/right" button in a sequence or at the same time.
+Post conditions: The player lands on the next tile.
 Normal Flow:
-Alternative Flow: none
+- The player moves closer to the tile with spikes. 
+- The player presses The player presses "jump" button and either "move left" or " move right" button.
+- The player lands on the tile next to spikes.
+- The player moves to the next event.
+Alternative Flow: 
+- The player walks over the tile with spikes.
+- The player stands on a tile with spikes.
+- The player takes damage until his Health Points reach zero.
+- The player dies.
+- The game over message box appears.
+- The game system restarts the current Level.
 
-####  User overcomes moving platforms.
-Description: 
-Actor(s): 
-Triggers: 
-Preconditions: none.
+####  User overcomes the moving platforms.
+Description: Some of the Levels contain moving platforms. These platforms are used for transporting a player over wide holes. The player will jump from one moving platform to another. If the player falls into a gap between these platforms, the level restarts.
+Actor(s): The Game System, The player.
+Triggers: The player presses "jump" button and either "move left" or " move right" button.
+Preconditions: 
+- The player is at a certain distance from the tile with spikes.
+- the player  clicks 'jump" and "move left/right" button in a sequence or at the same time.
 Postconditions: 
+-The player lands on the next moving platform or the edge of the closest tile.
 Normal Flow:
-Alternative Flow: none
+- The player moves closer to the edge of the tile closest to the moving platform.
+- The player presses The player presses "jump" button and either "move left" or " move right" button.
+- The player lands on the moving platform.
+- The player presses The player presses "jump" button and either "move left" or " move right" button.
+- The player lands on the other side of the gap.
+- The player moves to the next event.
+Alternative Flow: 
+- The player falls into the gap between the moving platforms.
+- The Game systems shows the Game Over message box.
+- The Game system restarts the current Level.
 
 #### User overcomes slippery tiles.
 Description: 
