@@ -7,6 +7,7 @@
 * **Shreya Biswas**
 ***
 test
+another test
 **1.2.** The four main modules of this project are:
 
 * **Game Engine**: Developing the game engine will be HTML/JavaScript web based, having a Canvas as a standard background for the game as well as all building the game structures within the Canvas. <br />
