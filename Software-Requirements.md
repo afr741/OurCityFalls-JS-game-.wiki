@@ -130,8 +130,40 @@ The player dies.
 The player starts from the beginning of the Level.
 
 
-#### VII. User killing enemy units
+#### VII. User killing the enemy units
+Description: Using a default "Shoot" a player will shoot using a currently equiped weapon. The weapon will shoot projectiles which will deal a certain amount of damage, which is based on what type of weapon is equiped. After dealing a certain amount of damaged to the enemy unit, the enemy unit will explode/fade away, which means that it has been killed. 
+Actor(s): , The game system, Enemy AI, The Registered Player
+Triggers: The Enemy unit shows up.
+Preconditions: The Enemy unit needs to be in a visible area. The user needs to deal a certain amount of damage by shooting the currently equiped weapon. The player should stay alive.
+Postconditions: The Enemy unit fades away/explodes. The player moves forward.
+Normal Flow:
+-  The player detects the enemy unit. 
+- The player starts shooting projectiles using the default "shoot" button.
+- The projectiles collide with enemy unit, each projectile deal a certain amount of damage value.
+- The player deals the damage equal to the amount of Enemy unit's Health Points.
+- The Enemy unit fades away/explodes.
+- The player moves forward to the next event.
+Alternative Flow:
+- The enemy AI deals damage to the player.
+- The player's Health Points reach 0 before the Enemy AI's HP.
+- The system displays the game over message box appears.
+- The system reboots the The Level.
+- The player starts playing from the beginning of the current level. 
+
 #### IIX. User picking up the items.
+Description: The player is able to pick up certain objects(items) in the game. Every object has a unique property(healing, extra weapon). The player needs to collide with these objects in order to use their properties.
+Actor(s): Game system, The Registered Player
+Triggers: The player collides with a certain item.
+Preconditions: 
+- The player detects an item. 
+- The player collides with an item.
+Postconditions: Once the player inflicts enough damage to the Boss, the Boss will explode, this will indicate that The player managed to beat a Level. The player will have an option to exit or continue to the next Level. 
+Normal Flow:
+-  The player encounters a final boss of the current level. 
+- The player kills the final boss.
+- The system displays a notification box, which “Level completed” message.
+The Player plays a different level. 
+Alternative Flow: none.
 #### IX. User overcoming obstacles.
 #### X. User switching guns.
 #### XI. User killing the Level boss.
