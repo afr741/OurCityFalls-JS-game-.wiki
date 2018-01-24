@@ -79,9 +79,9 @@ Pushing box: Push to the left/right
 
 ## 4. Levels
 
-**4.1.** Levels are accessed through level menu. They are completed by the player reaching the end of the level and defeating the boss.
+**4.1.** Levels are accessed through level menu. They are completed by the player reaching the end of the level and defeating the boss. The idea is to have a menu where the user can select which level to play in whatever order they wish, barring the final level. This may change in order to sculpt a more streamlined story.
 
-**4.2.** As an example, the street level will have abandoned cars along the sidewalks, street lamps shining down, and zombies roaming the streets. Buildings will be behind the player and at some points rooftops may used by the player to gain higher ground away from the enemies on the street. 
+**4.2.** As an example of a level, The Cave level will have the player jumping over seemingly bottomless pits, jumping over spikes, and dodging falling stalactites. This level will be challenging mostly because of the sheer number of objects to look out for. It will incorporate more platforming than the other levels, and will be a ramp up in difficulty as it will lead to the final level where Dr. Pandemic is residing. The boss at the end of The Cave will involve platforming mechanics in the fight (platforms, pits, etc.). The Cave will also 
 
 ## 5. Interfaces
 
