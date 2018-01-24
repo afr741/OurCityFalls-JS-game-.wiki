@@ -111,9 +111,9 @@ Pushing box: Push to the left/right
 
 ## 9. Player Account
 
-**9.1.** Player will be prompted with login screen/create password and account. It shows profile of the user.
+**9.1.** The player profile will show achievements, number of levels completed, weapons unlocked, high scores, and fastest times.
 
-**9.2.** Save Points will be used only. The game will be saved upon the completion of a level.
+**9.2.** Save Points will be used. The game will be saved upon the completion of a level.
 
 **9.3.** High scores and fastest times will be saved for each level. 
 
