@@ -129,29 +129,35 @@ The player can register and play the game if the player prefers to save/load gam
 ***
 
 #### VI. User Playing a Level
-Description: The player controls a game character using the keyboard keys. The player will have to move character to the left or right to progress through the level.
-Actor(s): Registered Players, Non-registered Players, Game system
-Triggers: The user intends to progress through the level.
-Preconditions: The user knows how to control the game character.
-Postconditions: none
-Normal Flow: A player will begin with a standard weapon. The player will progress through the level by moving to the right. The player will encounter some obstacles that he will overcome(jump over), as well as enemies trying to prevent him from progressing. The player will pick up items throughout the level, providing him with extra utility. The player will shoot all the enemy units and the Level Boss, eventually they will be destroyed. After killing the Level Boss the player will be taken to Level selection menu where he can either proceed to another Level or exit the game.
-Alternative Flow: 
-The player dies.
- The system reboots the Level.
-The player starts from the beginning of the Level.
 
+**Description:** The player controls a game character using the keyboard keys. The player will have to move character to the left or right to progress through the level. <br />
+**Actor(s):** Registered Players, Non-registered Players, Game system <br />
+**Triggers:** The user intends to progress through the level. <br />
+**Preconditions:** The user knows how to control the game character. <br />
+**Postconditions:** none <br />
+**Normal Flow:**
+
+A player will begin with a standard weapon. The player will progress through the level by moving to the right. The player will encounter some obstacles that he will overcome(jump over), as well as enemies trying to prevent him from progressing. The player will pick up items throughout the level, providing him with extra utility. The player will shoot all the enemy units and the Level Boss, eventually they will be destroyed. After killing the Level Boss the player will be taken to Level selection menu where he can either proceed to another Level or exit the game.
+
+**Alternative Flow:**
+1. The player dies.
+2. The system reboots the Level.
+3. The player starts from the beginning of the Level.
+***
 
 #### IIX. User picking up the items.
-Description: The player is able to pick up certain objects(items) in the game. Every object has a unique property(healing, extra weapon). The player needs to collide with these objects in order to use their properties.
-Actor(s): Game system, The Registered Player
-Triggers: The player collides with a certain item.
-Preconditions: 
+
+**Description:** The player is able to pick up certain objects(items) in the game. Every object has a unique property(healing, extra weapon). The player needs to collide with these objects in order to use their properties. <br />
+**Actor(s):** Game system, The Registered Player <br />
+**Triggers:** The player collides with a certain item. <br />
+**Preconditions:** <br />
 - The player detects an item. 
 - The player collides with an item.
-Postconditions: 
+**Postconditions:** <br />
 - The system removes the item.
 - Depending on what item has been picked up, the player's stats will change.
-Alternative Flow: 
+**Alternative Flow:**
+
 - The player deoes not collide with an item.
 - The player will jump over the item and move away from it.
 
