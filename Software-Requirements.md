@@ -42,10 +42,10 @@
 ## 3. Use Cases
 
 #### I. User Login(Create account)
-Description : A player wants to create a new account.
-Actor(s): Non-registered player, Registration System(Database)
-Triggers: The player indicates that he/she wants to create/register an account.
-Preconditions: Player has selected the menu to create an account.
+Description : A player wants to create a new account. <br />
+Actor(s): Non-registered player, Registration System(Database) <br />
+Triggers: The player indicates that he/she wants to create/register an account. <br />
+Preconditions: Player has selected the menu to create an account. <br />
 Post-conditions: The player is now able to log into the system. Log in screen will be shown to prompt to the player.
 Normal Flow: This use case starts when a player wishes to log into the game.
 
