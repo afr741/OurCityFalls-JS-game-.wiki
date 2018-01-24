@@ -137,7 +137,12 @@ The player can register and play the game if the player prefers to save/load gam
 **Post conditions:** none <br />
 **Normal Flow:**
 
-A player will begin with a standard weapon. The player will progress through the level by moving to the right. The player will encounter some obstacles that he will overcome(jump over), as well as enemies trying to prevent him from progressing. The player will pick up items throughout the level, providing him with extra utility. The player will shoot all the enemy units and the Level Boss, eventually they will be destroyed. After killing the Level Boss the player will be taken to Level selection menu where he can either proceed to another Level or exit the game.
+1. A player will begin with a standard weapon.
+2. The player will progress through the level by moving to the right.
+3. The player will encounter some obstacles that he will overcome(jump over), as well as enemies trying to prevent him from progressing.
+4. The player will pick up items throughout the level, providing him with extra utility.
+5. The player will shoot all the enemy units and the Level Boss, eventually they will be destroyed.
+6. After killing the Level Boss the player will be taken to Level selection menu where he can either proceed to another Level or exit the game.
 
 **Alternative Flow:**
 1. The player dies.
@@ -355,7 +360,7 @@ A player will begin with a standard weapon. The player will progress through the
 
 **Preconditions:** The user must be in the game menu first. <br />
 **Postconditions:** The system will display 4 items in the OPTIONS menu. <br />
-**Normal Flow:** 
+**Normal Flow:**
 
 1. The user will move cursor over the OPTIONS and click it.
 2. The system will load OPTIONS menu containing 4 options: Sounds, Difficulty, Controls, Back.
