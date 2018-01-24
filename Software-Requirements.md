@@ -53,69 +53,80 @@
 2. The player enters a password. <br />
 3. The system validates the entered email address and password and logs the player’s into the system. <br />
 
-Alternative Flow: Invalid Email address / Password 
+**Alternative Flow:** Invalid Email address / Password 
+
 The player enters an invalid email and/or password, the system displays an error message. The actor can choose to either return to the beginning of the Normal Flow or cancel the registration, at which point the use case ends.
+***
 
 #### II. User Login(Login)
 
-Description: A player wants to login into the system.
-Actor(s): Registered player, Registration System(Database)
-Triggers: The player indicates that he/she wants to login.
-Preconditions: The player has clicked the login button to enter the username.
-Post-conditions: The player will be able to play a new game and save/load a game.
-Normal Flow: 
-The player enters an user name(email address) into the user name field.
-The player enters a password into the password field.
-The player clicks the login button.
+**Description:** A player wants to login into the system. <br />
+**Actor(s):** Registered player, Registration System(Database) <br />
+**Triggers:** The player indicates that he/she wants to login. <br />
+**Preconditions:** The player has clicked the login button to enter the username. <br />
+**Post-conditions:** The player will be able to play a new game and save/load a game. <br />
+**Normal Flow:** 
 
-Alternative Flow: Invalid Email address / Password
+1. The player enters an user name(email address) into the user name field. <br />
+2. The player enters a password into the password field. <br />
+3. The player clicks the login button. <br />
+
+**Alternative Flow:** Invalid Email address / Password
+
 The player enters an invalid email and/or password, the system displays an error message. The player can choose to either return to the login screen(OK button) or go onto forgot password option.
-
+***
 
 #### III. User Login(Forgot password)
 
-Description: A player wants to login, but cannot remember password and wants to find out.
-Actor(s): Registered player, Registration System(Database)
-Triggers: The player indicates that he/she wants to reset password that he/she can’t remember.
-Preconditions: The player has forgotten password for login and has clicked the forgot password button to find out.
-Postconditions: The player has now reset the password and is now able to login.
-Normal Flow: 
-The player enters email that he/she used to register.
-If the email is verified/correct, the player enters a new password to reset.
-The player enters the new password again to confirm if they match.
-The player clicks the OK button.
+**Description:** A player wants to login, but cannot remember password and wants to find out. <br />
+**Actor(s):** Registered player, Registration System(Database) <br />
+**Triggers:** The player indicates that he/she wants to reset password that he/she can’t remember. <br />
+**Preconditions:** The player has forgotten password for login and has clicked the forgot password button to find out. <br />
+**Postconditions:** The player has now reset the password and is now able to login. <br />
+**Normal Flow:**
 
-Alternative Flow:
-The player may forget the email used to register.
-The player enters wrong password to match.
+1. The player enters email that he/she used to register.
+2. If the email is verified/correct, the player enters a new password to reset.
+3. The player enters the new password again to confirm if they match.
+4. The player clicks the OK button.
 
+**Alternative Flow:**
+
+1. The player may forget the email used to register.
+2. The player enters wrong password to match.
+***
 
 #### IV. User Login(Offline/Guest mode)
 
-Description: A player can play/try a game without login/registration
-Actor(s): Non-registered player
-Triggers: The player indicates that he/she wants to play/try the game without registration.
-Preconditions: The player has selected offline/guest mode to play/try the game.
-Postconditions: The player would be able to play/try the game just like a registered player does.
-Normal Flow: 
-The player clicks offline/guest mode on the login screen.
-The player can either choose to play a new game or level editor.
+**Description:** A player can play/try a game without login/registration <br />
+**Actor(s):** Non-registered player <br />
+**Triggers:** The player indicates that he/she wants to play/try the game without registration. <br />
+**Preconditions:** The player has selected offline/guest mode to play/try the game. <br />
+**Postconditions:** The player would be able to play/try the game just like a registered player does. <br />
+**Normal Flow:**
 
-Alternative Flow: The player can register and play the game if the player prefers to save/load games from his/her profile.
+1. The player clicks offline/guest mode on the login screen.
+2. The player can either choose to play a new game or level editor.
 
+**Alternative Flow:** 
+
+The player can register and play the game if the player prefers to save/load games from his/her profile.
+***
 
 #### V. User game menu(Start a new game)
-Description: A player moves the cursor of the “starts a new game” and clicks it.The system displays the progress loading bar indicating that it is loading the initial Level.
-Actor(s): Registered Player, Non-registered Player, Game system.
-Triggers: The player wants to start a new game.
-Preconditions: The player has either logged in online or offline mode.
-Postconditions: The progress loading bar appears.Game system loads the initial Level. Player starts playing from the initial Level. 
-Normal Flow: 
-The player will indicate that he wants to start a new game. 
-The system will load the default Level.   
-The player starts controlling his character and progress through the level.
-Alternative Flow: NONE
+**Description:** A player moves the cursor of the “starts a new game” and clicks it.The system displays the progress loading bar indicating that it is loading the initial Level. <br />
+**Actor(s):** Registered Player, Non-registered Player, Game system. <br />
+**Triggers:** The player wants to start a new game. <br />
+**Preconditions:** The player has either logged in online or offline mode. <br />
+**Postconditions:** The progress loading bar appears.Game system loads the initial Level. Player starts playing from the initial Level. <br />
+**Normal Flow:**
 
+1. The player will indicate that he wants to start a new game. 
+2. The system will load the default Level.   
+3. The player starts controlling his character and progress through the level.
+
+**Alternative Flow:** NONE
+***
 
 #### VI. User Playing a Level
 Description: The player controls a game character using the keyboard keys. The player will have to move character to the left or right to progress through the level.
