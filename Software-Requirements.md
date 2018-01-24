@@ -49,9 +49,9 @@
 **Post-conditions:** The player is now able to log into the system. Log in screen will be shown to prompt to the player. <br />
 **Normal Flow:** This use case starts when a player wishes to log into the game. 
 
-The player enters an email address and click the validate button whether to check the email address exists in the database.
-The player enters a password.
-The system validates the entered email address and password and logs the player’s into the system.
+1. The player enters an email address and click the validate button whether to check the email address exists in the database. <br />
+2. The player enters a password. <br />
+3. The system validates the entered email address and password and logs the player’s into the system. <br />
 
 Alternative Flow: Invalid Email address / Password 
 The player enters an invalid email and/or password, the system displays an error message. The actor can choose to either return to the beginning of the Normal Flow or cancel the registration, at which point the use case ends.
