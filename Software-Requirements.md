@@ -157,6 +157,18 @@ Triggers: The player collides with a certain item.
 Preconditions: 
 - The player detects an item. 
 - The player collides with an item.
+Postconditions: 
+- The system removes the item.
+- Depending on what item has been picked up, the player's stats will change.
+Alternative Flow: 
+- The player deoes not collide with an item.
+- The player will jump over the item and move away from it.
+
+#### IX. User overcoming obstacles.
+Description: The system saves the game progress when the player beats the Level boss. 
+Actor(s): Game system, The Registered Player
+Triggers: The Player beats the boss.
+Preconditions: The player managed to beat the boss. 
 Postconditions: Once the player inflicts enough damage to the Boss, the Boss will explode, this will indicate that The player managed to beat a Level. The player will have an option to exit or continue to the next Level. 
 Normal Flow:
 -  The player encounters a final boss of the current level. 
@@ -164,7 +176,6 @@ Normal Flow:
 - The system displays a notification box, which “Level completed” message.
 The Player plays a different level. 
 Alternative Flow: none.
-#### IX. User overcoming obstacles.
 #### X. User switching guns.
 #### XI. User killing the Level boss.
 
