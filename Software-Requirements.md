@@ -41,7 +41,7 @@
 
 ## 3. Use Cases
 
-#### I. User Login(Create account)
+#### I. Login(Create account)
 **Description:** A player wants to create a new account. <br />
 **Actor(s):** Non-registered player, Registration System(Database) <br />
 **Triggers:** The player indicates that he/she wants to create/register an account. <br />
@@ -58,7 +58,7 @@
 The player enters an invalid email and/or password, the system displays an error message. The actor can choose to either return to the beginning of the Normal Flow or cancel the registration, at which point the use case ends.
 ***
 
-#### II. User Login(Login)
+#### II. Login(Login)
 
 **Description:** A player wants to login into the system. <br />
 **Actor(s):** Registered player, Registration System(Database) <br />
@@ -76,7 +76,7 @@ The player enters an invalid email and/or password, the system displays an error
 The player enters an invalid email and/or password, the system displays an error message. The player can choose to either return to the login screen(OK button) or go onto forgot password option.
 ***
 
-#### III. User Login(Forgot password)
+#### III. Login(Forgot password)
 
 **Description:** A player wants to login, but cannot remember password and wants to find out. <br />
 **Actor(s):** Registered player, Registration System(Database) <br />
@@ -96,7 +96,7 @@ The player enters an invalid email and/or password, the system displays an error
 2. The player enters wrong password to match.
 ***
 
-#### IV. User Login(Offline/Guest mode)
+#### IV. Login(Offline/Guest mode)
 
 **Description:** A player can play/try a game without login/registration <br />
 **Actor(s):** Non-registered player <br />
@@ -113,7 +113,7 @@ The player enters an invalid email and/or password, the system displays an error
 The player can register and play the game if the player prefers to save/load games from his/her profile.
 ***
 
-#### V. User game menu(Start a new game)
+#### V. Game menu(Start a new game)
 **Description:** A player moves the cursor of the “starts a new game” and clicks it.The system displays the progress loading bar indicating that it is loading the initial Level. <br />
 **Actor(s):** Registered Player, Non-registered Player, Game system. <br />
 **Triggers:** The player wants to start a new game. <br />
@@ -128,7 +128,7 @@ The player can register and play the game if the player prefers to save/load gam
 **Alternative Flow:** NONE
 ***
 
-#### VI. User Playing a Level
+#### VI. Playing a Level
 
 **Description:** The player controls a game character using the keyboard keys. The player will have to move character to the left or right to progress through the level. <br />
 **Actor(s):** Registered Players, Non-registered Players, Game system <br />
@@ -150,7 +150,7 @@ The player can register and play the game if the player prefers to save/load gam
 3. The player starts from the beginning of the Level.
 ***
 
-#### IIX. User picking up the items.
+#### IIX. Picking up the items.
 
 **Description:** The player is able to pick up certain objects(items) in the game. Every object has a unique property(healing, extra weapon). The player needs to collide with these objects in order to use their properties. <br />
 **Actor(s):** Game system, The Registered Player <br />
@@ -177,7 +177,7 @@ The player can register and play the game if the player prefers to save/load gam
 2. The player will jump over the item and move away from it.
 ***
 
-#### IX. User overcomes the holes.
+#### IX. Overcomes the holes.
 
 **Description:** In each level, there will be some gaps between the tiles.The player jumps over these holes. If the player falls into them, the game restarts the Level. <br />
 **Actor(s):** The game system, The Player. <br />
@@ -203,7 +203,7 @@ The player can register and play the game if the player prefers to save/load gam
 5. The game system restarts the current Level.
 ***
 
-#### X. User switching guns.
+#### X. Switching guns.
 
 **Description:** Using the default button, the player will switch from the Standard Rifle, to another item that was picked up earlier. <br />
 **Triggers:** The player clicks on the assigned keyboard key. <br />
@@ -223,7 +223,7 @@ The player can register and play the game if the player prefers to save/load gam
 1. The player has not defeated Level 1 Boss.
 ***
 
-#### XI. User killing the enemy units
+#### XI. Killing the enemy units
 **Description:** Using a default "Shoot" a player will shoot using a currently equiped weapon. The weapon will shoot projectiles which will deal a certain amount of damage, which is based on what type of weapon is equiped. After dealing a certain amount of damaged to the enemy unit, the enemy unit will explode/fade away, which means that it has been killed. <br />
 **Actor(s):** The game system, Enemy AI, The Registered Player <br />
 **Triggers:** The Enemy unit shows up. <br />
@@ -247,7 +247,7 @@ The player can register and play the game if the player prefers to save/load gam
 5. The player starts playing from the beginning of the current level. 
 ***
 
-#### XII. User Beating a Level 
+#### XII. Beating a Level 
 **Description:** The system saves the game progress when the player beats the Level boss. <br />
 **Actor(s):** Game system, The Registered Player <br />
 **Triggers:** The Player beats the boss. <br />
@@ -263,7 +263,7 @@ The player can register and play the game if the player prefers to save/load gam
 **Alternative Flow:** none.
 ***
 
-#### XIII. User moving to the next Level
+#### XIII. Moving to the next Level
 
 **Description:** Displays a screen that allows the player to choose another level. <br />
 **Actor(s):** Registered player, Non-registered player, Game system. <br />
@@ -274,7 +274,7 @@ The player can register and play the game if the player prefers to save/load gam
 **Alternative Flow:** User goes to the main Menu.
 ***
 
-#### XIV. User game menu(options)
+#### XIV. Game menu(options)
 
 **Description:** The user decides to change the in-game settings using OPTIONS. The user moves the cursor over the OPTIONS and clicks it. The system will display 4 options: Sound, Difficulty Level, Controls, Go Back. The user then selects one of the four options. <br />
 **Actor(s):** Registered Player, Non-Registered Player, Game System. <br />
@@ -297,7 +297,7 @@ The player can register and play the game if the player prefers to save/load gam
 **Alternative Flow:** none
 ***
 
-#### XV. User game menu(options) > Sound
+#### XV. Game menu(options) > Sound
 
 **Description:** User decides to mute or unmute the game. Clicking on SOUND prompts system to open another menu where user can toggle in-game music and sound effects. <br />
 **Actor(s):** Registered player, Non-registered player, Game system. <br />
@@ -316,7 +316,7 @@ The player can register and play the game if the player prefers to save/load gam
 **Alternative Flow:** none
 ***
 
-#### XVI. User game menu(options) > Difficulty
+#### XVI. Game menu(options) > Difficulty
 
 **Description:** User decides to change the difficulty level of the game. Clicking on the DIFFICULTY prompts the system to open another menu where user can choose the difficulty level by clicking on one of the items on the menu list. <br />
 **Actor(s):** Registered player, Non-registered player, Game system. <br />
@@ -340,7 +340,7 @@ Triggers: The user indicates that he/she intends to change the difficulty. <br /
 **Alternative Flow:** none
 ***
 
-#### XVII. User game menu(options) > Controls
+#### XVII. Game menu(options) > Controls
 
 **Description:** User decides to change the Control buttons. Clicking on the CONTROLS prompts system to open another menu where user will adjust the Control Buttons by mouse-clicking on one of the default buttons and clicking on the preferred keyboard key. <br />
 **Actor(s):** Registered player, Non-registered player, Game system. <br />
@@ -367,7 +367,7 @@ Triggers: The user indicates that he/she intends to change the difficulty. <br /
 2. The user follows the iterates through the steps in the Normal Flow until the desired keyboard key is selected
 ***
 
-#### XVIII. User game menu(options) > Back
+#### XVIII. Game menu(options) > Back
 
 **Description:** The user selects the BACK to return to the previous menu. <br />
 **Actor(s):** Registered player, Non-registered player, Game system. <br />
@@ -486,7 +486,7 @@ Alternatively, the user may choose to load the wrong save. In this case, the use
 4. The user enters LOAD GAME and selects correct data this time.
 ***
 
-#### XXIV. Select a Level
+#### XXIV. Selecting a Level
 
 **Description:** <br />
 After the user has loaded up the game in their browser, they will go through the opening screens and then arrive at the main menu. In the main menu, the user will decides to load his previous progress or begin a new game. The system will then present the user with the level-select screen, where the user must choose a level and progress through it. Once a level is completed, that level becomes unselectable in the level-select menu and the user must choose from the remaining levels. <br />
