@@ -28,7 +28,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[IIX. User picking up the items](https://github.com/afr741/CS4770/wiki/Software-Requirements#iix-user-picking-up-the-items) <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[IX. User overcoming obstacles](https://github.com/afr741/CS4770/wiki/Software-Requirements#ix-user-overcoming-obstacles) <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[X. User switching guns](https://github.com/afr741/CS4770/wiki/Software-Requirements#x-user-switching-guns) <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[XI. User killing the Level boss](https://github.com/afr741/CS4770/wiki/Software-Requirements#xi-user-killing-the-level-boss) <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[XI. User killing the enemy units](https://github.com/afr741/CS4770/wiki/Software-Requirements#xi-user-killing-the-enemy-units) <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[XII. User Beating a Level](https://github.com/afr741/CS4770/wiki/Software-Requirements#xii-user-beating-a-level) <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[XIII. User moving to the next Level](https://github.com/afr741/CS4770/wiki/Software-Requirements#xiii-user-moving-to-the-next-level) <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[XIV. User game menu(options)](https://github.com/afr741/CS4770/wiki/Software-Requirements#xiv-user-game-menuoptions) <br />
