@@ -24,13 +24,16 @@
 
 ## 2. Product Perspective
 
-**2.1.** Screen resolution: 1366x768 (since it is the most common resolution of a computer screen)
+**2.1.** <br />
+Input devices: Monitor, Keyboard and Mouse <br />
+Display type: LCD Monitor(External/Internal) <br />
+Screen resolution: 1366x768 (since it is the most common resolution of a computer screen)
 ***
 
-**2.2.** Keyboard and mouse
+**2.2.** Network adapter(to connect internet), ROM/RAM Memory, All input devices.
 ***
 
-**2.3.** Any OS that can run a web browser(Chrome, Safari, Firefox, etc.).
+**2.3.** Any OS that can run a web browser(Chrome, Safari, Firefox, etc.), MongoDB, Any preferred IDEs or editors.
 ***
 
 **2.4.** This project supports most web browsers.
