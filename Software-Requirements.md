@@ -219,13 +219,8 @@ Description:
 Actor(s): Game system, The Registered Player
 Triggers: The Player beats the boss.
 Preconditions: The player managed to beat the boss. 
-Postconditions: Once the player inflicts enough damage to the Boss, the Boss will explode, this will indicate that The player managed to beat a Level. The player will have an option to exit or continue to the next Level. 
-Normal Flow:
--  The player encounters a final boss of the current level. 
-- The player kills the final boss.
-- The system displays a notification box, which “Level completed” message.
-The Player plays a different level. 
-Alternative Flow: none.
+Postconditions: 
+
 #### X. User switching guns.
 Description: Using the default button, the player will switch from the Standard Rifle, to another item that was picked up earlier. 
 Triggers: The player clicks on the assigned keyboard key.
