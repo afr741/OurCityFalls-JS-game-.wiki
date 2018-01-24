@@ -4,7 +4,7 @@
 * **Kyung Kook Son**
 * **Anushervon Faridunovich Rakhmatov**
 * **Tha’er Shakhshir.**
-* **Shreya Biswa**
+* **Shreya Biswas**
 ***
 
 **1.2.** The four main modules of this project are:
