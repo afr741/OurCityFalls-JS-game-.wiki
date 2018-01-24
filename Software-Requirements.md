@@ -130,7 +130,50 @@ The player dies.
 The player starts from the beginning of the Level.
 
 
-#### VII. User killing the enemy units
+#### IIX. User picking up the items.
+Description: The player is able to pick up certain objects(items) in the game. Every object has a unique property(healing, extra weapon). The player needs to collide with these objects in order to use their properties.
+Actor(s): Game system, The Registered Player
+Triggers: The player collides with a certain item.
+Preconditions: 
+- The player detects an item. 
+- The player collides with an item.
+Postconditions: 
+- The system removes the item.
+- Depending on what item has been picked up, the player's stats will change.
+Alternative Flow: 
+- The player deoes not collide with an item.
+- The player will jump over the item and move away from it.
+
+#### IX. User overcomes holes.
+####  User overcomes spikes.
+####  User overcomes moving platforms.
+#### User overcomes slippery tiles.
+Description: 
+Actor(s): Game system, The Registered Player
+Triggers: The Player beats the boss.
+Preconditions: The player managed to beat the boss. 
+Postconditions: Once the player inflicts enough damage to the Boss, the Boss will explode, this will indicate that The player managed to beat a Level. The player will have an option to exit or continue to the next Level. 
+Normal Flow:
+-  The player encounters a final boss of the current level. 
+- The player kills the final boss.
+- The system displays a notification box, which “Level completed” message.
+The Player plays a different level. 
+Alternative Flow: none.
+#### X. User switching guns.
+Description: Using the default button, the player will switch from the Standard Rifle, to another item that was picked up earlier. 
+Triggers: The player clicks on the assigned keyboard key.
+Preconditions: 
+- The player needs to defeat the level 1 Boss.
+- The player needs to pick up the dropped item.
+Postconditions: 
+- The player's inventory indicates what gun is currently in use.
+Normal Flow:
+-  The player clicks in "switch weapon" button.
+- The currently equiped weapon is replaced by another one.
+- The player's inventory indicates what weapon is currently in use.
+Alternative Flow:
+- The player has not defeated Level 1 Boss.
+#### User killing the enemy units
 Description: Using a default "Shoot" a player will shoot using a currently equiped weapon. The weapon will shoot projectiles which will deal a certain amount of damage, which is based on what type of weapon is equiped. After dealing a certain amount of damaged to the enemy unit, the enemy unit will explode/fade away, which means that it has been killed. 
 Actor(s): , The game system, Enemy AI, The Registered Player
 Triggers: The Enemy unit shows up.
@@ -150,35 +193,6 @@ Alternative Flow:
 - The system reboots the The Level.
 - The player starts playing from the beginning of the current level. 
 
-#### IIX. User picking up the items.
-Description: The player is able to pick up certain objects(items) in the game. Every object has a unique property(healing, extra weapon). The player needs to collide with these objects in order to use their properties.
-Actor(s): Game system, The Registered Player
-Triggers: The player collides with a certain item.
-Preconditions: 
-- The player detects an item. 
-- The player collides with an item.
-Postconditions: 
-- The system removes the item.
-- Depending on what item has been picked up, the player's stats will change.
-Alternative Flow: 
-- The player deoes not collide with an item.
-- The player will jump over the item and move away from it.
-
-#### IX. User overcoming obstacles.
-Description: The system saves the game progress when the player beats the Level boss. 
-Actor(s): Game system, The Registered Player
-Triggers: The Player beats the boss.
-Preconditions: The player managed to beat the boss. 
-Postconditions: Once the player inflicts enough damage to the Boss, the Boss will explode, this will indicate that The player managed to beat a Level. The player will have an option to exit or continue to the next Level. 
-Normal Flow:
--  The player encounters a final boss of the current level. 
-- The player kills the final boss.
-- The system displays a notification box, which “Level completed” message.
-The Player plays a different level. 
-Alternative Flow: none.
-#### X. User switching guns.
-#### XI. User killing the Level boss.
-
 #### XII. User Beating a Level 
 Description: The system saves the game progress when the player beats the Level boss. 
 Actor(s): Game system, The Registered Player
@@ -196,7 +210,7 @@ Alternative Flow: none.
 Description: Displays a screen that allows the player to choose another level. 
 Actor(s): Registered player, Non-registered player, Game system.
 Triggers: The Player beats the boss/ Player decides to play a different level
-Preconditions: The Players managed to beat the boss
+Preconditions: The Players managed to beat the boss.
 Postconditions: The Game lets the user play the selected level.
 Normal Flow:The player starts controlling his character and progress through the level.
 Alternative Flow: User goes to the main Menu.
