@@ -150,7 +150,7 @@ The player can register and play the game if the player prefers to save/load gam
 3. The player starts from the beginning of the Level.
 ***
 
-#### VII. Overcoming slippery tiles. 
+#### VII. Overcoming slippery tiles.
 
 **Description:** Some of the Level contain slippery tiles. When the player steps on them, he gains some extra movement speed. The player needs to move to opposite direction in order to slow down. <br />
 **Actor(s):** The game system, The Player. <br />
@@ -533,7 +533,7 @@ Alternatively, the user may choose a level and decide they do not want to play i
 4. The user chooses the correct level and begins gameplay.
 ***
 
-#### Overcoming spikes.
+#### XXV. Overcoming spikes.
 
 **Description:** Each Level contains tiles with spikes. The player will have to jump over these tiles. If the player falls on them or collides with them, the damage will be taken, and the player's Health Points will decrease. <br />
 **Actor(s):** The Game system, The player  <br />
@@ -560,7 +560,7 @@ Alternatively, the user may choose a level and decide they do not want to play i
 6. The game system restarts the current Level.
 ***
 
-####  Overcoming the moving platforms.
+####  XXVI. Overcoming the moving platforms.
 **Description:** Some of the Levels contain moving platforms. These platforms are used for transporting a player over wide holes. The player will jump from one moving platform to another. If the player falls into a gap between these platforms, the level restarts. <br />
 **Actor(s):** The Game System, The player. <br />
 **Triggers:** The player presses "jump" button and either "move left" or " move right" button. <br />
