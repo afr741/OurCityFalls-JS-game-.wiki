@@ -89,7 +89,7 @@ Pushing box: Push to the left/right
 
 **5.2.** Player controls the game with the keyboard. The arrows will be used for menu movement and in-game movement (up arrow = jump, left arrow = left, right arrow = right, down arrow = crouch, c = shoot, x = throw grenade, right ctrl = melee strike, enter = select, esc = previous menu).
 
-**5.3.** music plays when : game starts, main menu, the levels-related music, shooting, death, taking damages, jumping, picking items, the boss shows up, boss death, level completed.
+**5.3.** Music plays when the game starts up in the title screen, in the main menu, in the level select menu, in the options, basically always unless the player turns music off. Sound effects will play for nearly every action, such as shooting, attacking with melee, grenades bouncing and exploding, selecting something in the menu, taking damage, jumping, etc. Individual enemies will also have their own sound effects such as zombies moaning, bosses attacking or grunting. 
 
 ## 6. Artificial Intelligence
 
