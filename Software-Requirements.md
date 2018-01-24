@@ -236,298 +236,347 @@ A player will begin with a standard weapon. The player will progress through the
 
 **Postconditions:** The player lands on the next moving platform or the edge of the closest tile.
 
-Normal Flow:
-- The player moves closer to the edge of the tile closest to the moving platform.
-- The player presses The player presses "jump" button and either "move left" or " move right" button.
-- The player lands on the moving platform.
-- The player presses The player presses "jump" button and either "move left" or " move right" button.
-- The player lands on the other side of the gap.
-- The player moves to the next event.
-Alternative Flow: 
-- The player falls into the gap between the moving platforms.
-- The Game systems shows the Game Over message box.
-- The Game system restarts the current Level.
+**Normal Flow:**
 
-#### User overcomes slippery tiles.
-Description: 
-Actor(s): 
-Triggers: 
-Preconditions: none.
-Postconditions: 
-Normal Flow:
-Alternative Flow: none
-Description: 
-Actor(s): Game system, The Registered Player
-Triggers: The Player beats the boss.
-Preconditions: The player managed to beat the boss. 
-Postconditions: 
+1. The player moves closer to the edge of the tile closest to the moving platform.
+2. The player presses The player presses "jump" button and either "move left" or " move right" button.
+3. The player lands on the moving platform.
+4. The player presses The player presses "jump" button and either "move left" or " move right" button.
+5. The player lands on the other side of the gap.
+6. The player moves to the next event.
+
+**Alternative Flow:**
+1. The player falls into the gap between the moving platforms.
+2. The Game systems shows the Game Over message box.
+3. The Game system restarts the current Level.
+***
+
+#### User overcomes slippery tiles. 
+
+**Description:** Some of the Level contain slippery tiles. When the player steps on them, he gains some extra movement speed. The player needs to move to opposite direction in order to slow down. <br />
+**Actor(s):** The game system, The Player. <br />
+**Triggers:** The player presses on "move left" button. <br />
+**Preconditions:** The player moves to the opposite direction. <br />
+**Post conditions:** The player slows down. <br />
+**Normal Flow:**
+
+1. The player steps on slippery tiles and moves in a right direction.
+2. The game system increases player's movement speed.
+3. The player presses on "move left" button.
+4. The game system decreases player's movement speed.
+
+**Alternative Flow:** 
+
+1. The player dies.
+2. the current Level restarts.
+***
 
 #### X. User switching guns.
-Description: Using the default button, the player will switch from the Standard Rifle, to another item that was picked up earlier. 
-Triggers: The player clicks on the assigned keyboard key.
-Preconditions: 
-- The player needs to defeat the level 1 Boss.
-- The player needs to pick up the dropped item.
-Postconditions: 
-- The player's inventory indicates what gun is currently in use.
-Normal Flow:
--  The player clicks in "switch weapon" button.
-- The currently equiped weapon is replaced by another one.
-- The player's inventory indicates what weapon is currently in use.
-Alternative Flow:
-- The player has not defeated Level 1 Boss.
+
+**Description:** Using the default button, the player will switch from the Standard Rifle, to another item that was picked up earlier. <br />
+**Triggers:** The player clicks on the assigned keyboard key. <br />
+**Preconditions:**
+
+1. The player needs to defeat the level 1 Boss.
+2. The player needs to pick up the dropped item.
+
+**Postconditions:** The player's inventory indicates what gun is currently in use. <br />
+**Normal Flow:**
+
+1. The player clicks in "switch weapon" button.
+2. The currently equiped weapon is replaced by another one.
+3. The player's inventory indicates what weapon is currently in use.
+
+**Alternative Flow:**
+1. The player has not defeated Level 1 Boss.
+***
+
 #### User killing the enemy units
-Description: Using a default "Shoot" a player will shoot using a currently equiped weapon. The weapon will shoot projectiles which will deal a certain amount of damage, which is based on what type of weapon is equiped. After dealing a certain amount of damaged to the enemy unit, the enemy unit will explode/fade away, which means that it has been killed. 
-Actor(s): , The game system, Enemy AI, The Registered Player
-Triggers: The Enemy unit shows up.
-Preconditions: The Enemy unit needs to be in a visible area. The user needs to deal a certain amount of damage by shooting the currently equiped weapon. The player should stay alive.
-Postconditions: The Enemy unit fades away/explodes. The player moves forward.
-Normal Flow:
--  The player detects the enemy unit. 
-- The player starts shooting projectiles using the default "shoot" button.
-- The projectiles collide with enemy unit, each projectile deal a certain amount of damage value.
-- The player deals the damage equal to the amount of Enemy unit's Health Points.
-- The Enemy unit fades away/explodes.
-- The player moves forward to the next event.
-Alternative Flow:
-- The enemy AI deals damage to the player.
-- The player's Health Points reach 0 before the Enemy AI's HP.
-- The system displays the game over message box appears.
-- The system reboots the The Level.
-- The player starts playing from the beginning of the current level. 
+**Description:** Using a default "Shoot" a player will shoot using a currently equiped weapon. The weapon will shoot projectiles which will deal a certain amount of damage, which is based on what type of weapon is equiped. After dealing a certain amount of damaged to the enemy unit, the enemy unit will explode/fade away, which means that it has been killed. <br />
+**Actor(s):** The game system, Enemy AI, The Registered Player <br />
+**Triggers:** The Enemy unit shows up. <br />
+**Preconditions:** The Enemy unit needs to be in a visible area. The user needs to deal a certain amount of damage by shooting the currently equipped weapon. The player should stay alive. <br />
+**Postconditions:** The Enemy unit fades away/explodes. The player moves forward. <br />
+**Normal Flow:**
+
+1. The player detects the enemy unit. 
+2. The player starts shooting projectiles using the default "shoot" button.
+3. The projectiles collide with enemy unit, each projectile deal a certain amount of damage value.
+4. The player deals the damage equal to the amount of Enemy unit's Health Points.
+5. The Enemy unit fades away/explodes.
+6. The player moves forward to the next event.
+
+**Alternative Flow:**
+
+1. The enemy AI deals damage to the player.
+2. The player's Health Points reach 0 before the Enemy AI's HP.
+3. The system displays the game over message box appears.
+4. The system reboots the The Level.
+5. The player starts playing from the beginning of the current level. 
+***
 
 #### XII. User Beating a Level 
-Description: The system saves the game progress when the player beats the Level boss. 
-Actor(s): Game system, The Registered Player
-Triggers: The Player beats the boss.
-Preconditions: The player managed to beat the boss. 
-Postconditions: Once the player inflicts enough damage to the Boss, the Boss will explode, this will indicate that The player managed to beat a Level. The player will have an option to exit or continue to the next Level. 
-Normal Flow:
--  The player encounters a final boss of the current level. 
-- The player kills the final boss.
-- The system displays a notification box, which “Level completed” message.
-The Player plays a different level. 
-Alternative Flow: none.
+**Description:** The system saves the game progress when the player beats the Level boss. <br />
+**Actor(s):** Game system, The Registered Player <br />
+**Triggers:** The Player beats the boss. <br />
+**Preconditions:** The player managed to beat the boss. <br />
+**Postconditions:** Once the player inflicts enough damage to the Boss, the Boss will explode, this will indicate that The player managed to beat a Level. The player will have an option to exit or continue to the next Level. <br />
+**Normal Flow:**
+
+1. The player encounters a final boss of the current level. 
+2. The player kills the final boss.
+3. The system displays a notification box, which “Level completed” message.
+4. The Player plays a different level. 
+
+**Alternative Flow:** none.
+***
 
 #### XIII. User moving to the next Level
-Description: Displays a screen that allows the player to choose another level. 
-Actor(s): Registered player, Non-registered player, Game system.
-Triggers: The Player beats the boss/ Player decides to play a different level
-Preconditions: The Players managed to beat the boss.
-Postconditions: The Game lets the user play the selected level.
-Normal Flow:The player starts controlling his character and progress through the level.
-Alternative Flow: User goes to the main Menu.
 
+**Description:** Displays a screen that allows the player to choose another level. <br />
+**Actor(s):** Registered player, Non-registered player, Game system. <br />
+**Triggers:** The Player beats the boss/ Player decides to play a different level <br />
+**Preconditions:** The Players managed to beat the boss. <br />
+**Postconditions:** The Game lets the user play the selected level. <br />
+**Normal Flow:** The player starts controlling his character and progress through the level. <br />
+**Alternative Flow:** User goes to the main Menu.
+***
 
 #### XIV. User game menu(options)
-Description: The user decides to change the in-game settings using OPTIONS. The user moves the cursor over the OPTIONS and clicks it. The system will display 4 options: Sound, Difficulty Level, Controls, Go Back. The user then selects one of the four options. 
-Actor(s): Registered Player, Non-Registered Player, Game System.
-Triggers: 
-The Player wants to Mute the Audio
-The Player wants to change the controls.
-The Player wants to increase/decrease the difficulty.
-The Player wants to return to the MAIN MENU.
-Preconditions: The user must be in the game menu first.
-Postconditions: The system will display 4 items in the OPTIONS menu. 
-Normal Flow: 
-The user will move cursor over the OPTIONS and click it.
-The system will load OPTIONS menu containing 4 options: Sounds, Difficulty, Controls, Back.
-The user will select one of four options.
-System loads additional menu based on what option user selected.a
-Alternative Flow:none.
 
+**Description:** The user decides to change the in-game settings using OPTIONS. The user moves the cursor over the OPTIONS and clicks it. The system will display 4 options: Sound, Difficulty Level, Controls, Go Back. The user then selects one of the four options. <br />
+**Actor(s):** Registered Player, Non-Registered Player, Game System. <br />
+**Triggers:**
+
+1. The Player wants to Mute the Audio
+2. The Player wants to change the controls.
+3. The Player wants to increase/decrease the difficulty.
+4. The Player wants to return to the MAIN MENU.
+
+**Preconditions:** The user must be in the game menu first. <br />
+**Postconditions:** The system will display 4 items in the OPTIONS menu. <br />
+**Normal Flow:** 
+
+1. The user will move cursor over the OPTIONS and click it.
+2. The system will load OPTIONS menu containing 4 options: Sounds, Difficulty, Controls, Back.
+3. The user will select one of four options.
+4. System loads additional menu based on what option user selected.
+
+**Alternative Flow:** none
+***
 
 #### XV. User game menu(options) > Sound
-Description: User decides to mute or unmute the game. Clicking on SOUND prompts system to open another menu where user can toggle in-game music and sound effects.
-Actor(s): Registered player, Non-registered player, Game system.
-Triggers: The user indicates that he/she wants to change the sound settings.
-Preconditions: none.
-Postconditions: The user will toggle one of the sound menu options.
-Normal Flow:
- The user will indicate that he/she wants to change the sound settings by clicking the SOUNDS. 
-The system will present the toggle button.
-The user will toggle the button the way he/she wants.
-The system will apply the changes.
-The user will click on BACK button
-The system will exit the current menu.
-Alternative Flow: none
+
+**Description:** User decides to mute or unmute the game. Clicking on SOUND prompts system to open another menu where user can toggle in-game music and sound effects. <br />
+**Actor(s):** Registered player, Non-registered player, Game system. <br />
+**Triggers:** The user indicates that he/she wants to change the sound settings. <br />
+**Preconditions:** none <br />
+**Postconditions:** The user will toggle one of the sound menu options. <br />
+**Normal Flow:**
+
+1. The user will indicate that he/she wants to change the sound settings by clicking the SOUNDS. 
+2. The system will present the toggle button.
+3. The user will toggle the button the way he/she wants.
+4. The system will apply the changes.
+5. The user will click on BACK button
+6. The system will exit the current menu.
+
+**Alternative Flow:** none
+***
 
 #### XVI. User game menu(options) > Difficulty
-Description: User decides to change the difficulty level of the game. Clicking on the DIFFICULTY prompts the system to open another menu where user can choose the difficulty level by clicking on one of the items on the menu list.
-Actor(s):Registered player, Non-registered player, Game system.
-Triggers: The user indicates that he/she intends to change the difficulty.
-Preconditions: none
-Postconditions: 
- The system will highlight chosen level of difficulty. 
-The system will apply changes to the Levels. 
-The system will increase health and damage value of Level minions and bosses will be increased.
-Normal Flow: 
-The user will click on the DIFFICULTY button.
-The system will present another menu with options to choose the difficulty level.
-The user will choose the difficulty level and click on it.
-The system will apply changes to the Levels.
-The user will click on BACK button.
-System will exit the current menu.
-Alternative Flow: none
+
+**Description:** User decides to change the difficulty level of the game. Clicking on the DIFFICULTY prompts the system to open another menu where user can choose the difficulty level by clicking on one of the items on the menu list. <br />
+**Actor(s):** Registered player, Non-registered player, Game system. <br />
+Triggers: The user indicates that he/she intends to change the difficulty. <br />
+**Preconditions:** none <br />
+**Postconditions:** 
+
+1. The system will highlight chosen level of difficulty. 
+2. The system will apply changes to the Levels. 
+3. The system will increase health and damage value of Level minions and bosses will be increased.
+
+**Normal Flow:** 
+
+1. The user will click on the DIFFICULTY button.
+2. The system will present another menu with options to choose the difficulty level.
+3. The user will choose the difficulty level and click on it.
+4. The system will apply changes to the Levels.
+5. The user will click on BACK button.
+6. System will exit the current menu.
+
+**Alternative Flow:** none
+***
 
 #### XVII. User game menu(options) > Controls
-Description: User decides to change the Control buttons. Clicking on the CONTROLS prompts system to open another menu where user will adjust the Control Buttons by mouse-clicking on one of the default buttons and clicking on the prefered keyboard key.
-Actor(s): Registered player, Non-registered player, Game system.
-Triggers: The user indicates that he/she wants to change/view the Control Buttons.
-Preconditions: none
-Postconditions:
-The system will apply changes the game.
-The system will present a keyboard key name assigned to each control button.
-Normal Flow:  
-The user will click on Controls. 
-The system will present the default Control buttons.
-The user will click on a default Control button.
-The system will recognize the click and will await an input from the user.
-The user will choose the prefered keyboard key and click on it.
-The system will accept the clicked keyboard key as an input.
-The system will present the input as a new control button.
-Alternative Flow: 
-The user selects a wrong keyboard key.
-The user follows the iterates through the steps in the Normal Flow until the desired keyboard key is selected
 
+**Description:** User decides to change the Control buttons. Clicking on the CONTROLS prompts system to open another menu where user will adjust the Control Buttons by mouse-clicking on one of the default buttons and clicking on the preferred keyboard key. <br />
+**Actor(s):** Registered player, Non-registered player, Game system. <br />
+**Triggers:** The user indicates that he/she wants to change/view the Control Buttons. <br />
+**Preconditions:** none <br />
+**Postconditions:**
+
+1. The system will apply changes the game.
+2. The system will present a keyboard key name assigned to each control button.
+
+**Normal Flow:**  
+
+1. The user will click on Controls. 
+2. The system will present the default Control buttons.
+3. The user will click on a default Control button.
+4. The system will recognize the click and will await an input from the user.
+5. The user will choose the preferred keyboard key and click on it.
+6. The system will accept the clicked keyboard key as an input.
+7. The system will present the input as a new control button.
+
+**Alternative Flow:** 
+
+1. The user selects a wrong keyboard key.
+2. The user follows the iterates through the steps in the Normal Flow until the desired keyboard key is selected
+***
 
 #### XVIII. User game menu(options) > Back
-Description: The user selects the BACK to return to the previous menu.
-Actor(s): Registered player, Non-registered player, Game system.
-Triggers: The user indicates that he/s he intends to return the previous menu.
-Preconditions: 
-The user is in the OPTIONS.
- Postconditions: 
-The system will display the MAIN MENU.
-Normal Flow: 
-The user will click on BACK.
-The system will present the MAIN MENU.
-Alternative Flow: none
 
+**Description:** The user selects the BACK to return to the previous menu. <br />
+**Actor(s):** Registered player, Non-registered player, Game system. <br />
+**Triggers:** The user indicates that he/s he intends to return the previous menu. <br />
+**Preconditions:** The user is in the OPTIONS. <br />
+**Postconditions:** The system will display the MAIN MENU. <br />
+**Normal Flow:** 
 
-#### XIX. Title: Level Editor Menu
-Use case Description: 
-Level editor use case is to allow registered player to be able to edit an existing level, create a new level or play a level. In particular, editing or modifying a level can be accomplished by adding obstacles, replacing enemy, adding more enemy, replacing a character.
-Actor(s): Registered player will be able to make modifications to the level.
-Triggers: There are options left to the registered player to choose editing an	 existing level or creating a new level.
-Preconditions:	
-The player must have an existing account in order to enter the level editor main menu.
-Postconditions:
-Creating a new level has been accomplished, now the player is ready to play in the new created level or the new edited level.
-Normal Flow (when nothing goes wrong):
-Once the player is logged into his/her account,then level editor will be accessible for the user without any issue. 
-Alternative Flow:
+1. The user will click on BACK.
+2. The system will present the MAIN MENU.
+
+**Alternative Flow:** none
+***
+
+#### XIX. Level Editor Menu
+**Description:** Level editor use case is to allow registered player to be able to edit an existing level, create a new level or play a level. In particular, editing or modifying a level can be accomplished by adding obstacles, replacing enemy, adding more enemy, replacing a character. <br />
+**Actor(s):** Registered player will be able to make modifications to the level. <br />
+**Triggers:** There are options left to the registered player to choose editing an existing level or creating a new level. <br />
+**Preconditions: ** The player must have an existing account in order to enter the level editor main menu. <br />
+**Postconditions:** Creating a new level has been accomplished, now the player is ready to play in the new created level or the new edited level. <br />
+**Normal Flow:**
+
+Once the player is logged into his/her account, then level editor will be accessible for the user without any issue.
+
+**Alternative Flow:**
+
 The player may not be interested in editing levels, so he may want to play existing game levels.
-
+***
 
 #### XX. Level Editor Menu(Create a level)
-Use case Description: 
-Create a level use case is to permit the registered player to be able to create a new level, and that includes adding obstacles, replacing enemy, adding more enemy , replacing a character. 
-Actor(s): Registered player will be able to edit a level.
-Triggers: Creating a new game option should be viewed once the user clicks on level editor option from the main menu.  
-Preconditions:	
-The player must have an existing account in order to enter the level editor main menu. 
-      2.   The player must be able to identify the level characters in order to be familiar with each of the character's role in the game for creating a new level.   
-Postconditions:
-Creating a new level has been accomplished, now the player is ready to click on start play button to start playing the new created level.
-Normal Flow:
+**Description:** Create a level use case is to permit the registered player to be able to create a new level, and that includes adding obstacles, replacing enemy, adding more enemy , replacing a character. <br />
+**Actor(s):** Registered player will be able to edit a level. <br />
+**Triggers:** Creating a new game option should be viewed once the user clicks on level editor option from the main menu. <br />
+**Preconditions:**
+	
+1. The player must have an existing account in order to enter the level editor main menu. 
+2. The player must be able to identify the level characters in order to be familiar with each of the character's role in the game for creating a new level.
+ 
+**Postconditions:** Creating a new level has been accomplished, now the player is ready to click on start play button to start playing the new created level. <br />
+
+**Normal Flow:**
+
 Once the registered player clicks on Create a new level ,then the player is able to start the process of creating a new level without any problems. 
-Alternative Flow:
+
+**Alternative Flow:**
+
 The player may not be interested in creating levels, so he may want to edit an  existing game level.
+***
 
 #### XXI. Level Editor Menu(Edit an existing level)
-Use case Description: 
-Edit an existing level use case is to permit the registered player to be able to edit an existing level, and that includes adding obstacles, replacing enemy, adding more enemy , replacing a character. 
-Actor(s): Registered player will be able to edit a level.
-Triggers: Editing an existing level game option should be viewed once the user clicks on level editor option from the main menu.  
-Preconditions:	
+
+**Description:** Edit an existing level use case is to permit the registered player to be able to edit an existing level, and that includes adding obstacles, replacing enemy, adding more enemy, replacing a character. <br /> 
+**Actor(s):** Registered player will be able to edit a level. <br />
+**Triggers:** Editing an existing level game option should be viewed once the user clicks on level editor option from the main menu. <br />
+**Preconditions:**
+
 1. The player must have an existing account in order to enter the level editor main menu. 
-            2. The player must be able to identify the level characters in order to be familiar         
-with each of the character's role in the game for editing a level.   
-Postconditions:
-Editing an existing level has been accomplished, now the player is ready to click on play level button to start playing the new edited level.
-Normal Flow (when nothing goes wrong):
+2. The player must be able to identify the level characters in order to be familiar with each of the character's role in the game for editing a level.
+
+**Postconditions:** Editing an existing level has been accomplished, now the player is ready to click on play level button to start playing the new edited level. <br />
+**Normal Flow:**
+
 Once the registered player clicks on edit a level ,then the player is able to start the process of editing an existing level without any problems. 
-Alternative Flow:
+
+**Alternative Flow:**
+
 The player may not be interested in editing levels, so he may want to create a new game level from the scratch.
+***
 
 #### XXII. Level Editor Menu(Play Created/ Edited level)
-Use case Description: 
-Play Created/ Edited level use case is to permit the registered player to be able to play edited or created level, in other words, After creating a new level or editing an existing level by the registered user, registered user can start the new modified level by clicking Play Created/ Edited level.
-Actor(s): Registered player will be able to edit and create a new level, so only registered user will be able to play a modified level game.
-Triggers: playing a new created or edited level  game option should be viewed once the user clicks on level editor option from the main menu.  
-Preconditions:	
+
+**Description:** Play Created/ Edited level use case is to permit the registered player to be able to play edited or created level, in other words, After creating a new level or editing an existing level by the registered user, registered user can start the new modified level by clicking Play Created/ Edited level. <br />
+**Actor(s):** Registered player will be able to edit and create a new level, so only registered user will be able to play a modified level game. <br />
+**Triggers:** playing a new created or edited level  game option should be viewed once the user clicks on level editor option from the main menu. <br />
+**Preconditions:**	
+
 1. The player must have an existing account in order to enter the level editor main menu. 
 2. The player must edit an existing level or create a new level for the game in order to play the edited level.
-3. The player must be able to identify the level characters to be familiar         
-with each of the character's role while playing the game.    
-Postconditions:
-Registered user is in the mode of playing the preferred level.
-Normal Flow (when nothing goes wrong):
-Once the registered player clicks on play a level ,then the player will be able to start playing the preferred level that has been created.
-Alternative Flow:
-The player may not be interested in playing modified or created new levels, so he may want to play an existing level game.
+3. The player must be able to identify the level characters to be familiar with each of the character's role while playing the game.    
 
+**Postconditions:** Registered user is in the mode of playing the preferred level. <br />
+**Normal Flow:**
+
+Once the registered player clicks on play a level ,then the player will be able to start playing the preferred level that has been created.
+
+**Alternative Flow:**
+
+The player may not be interested in playing modified or created new levels, so he may want to play an existing level game.
+***
 
 #### XXIII. Load Game
-Actors: User (with a previously saved game state to be loaded).
 
-Use Case Description: After the user has loaded up the game in their browser, they will go through the opening screens and then arrive at the main menu. In the main menu, the user will decides to load his previous progress so that he can continue from his last point played. The user uses the arrow keys to bring the cursor over the LOAD GAME option, then presses enter to select the option. The user will now see a list of previously saved game states. The user will use the arrow and enter keys to select their preferred save. Once the save is selected, the progress will load and the user will be taken to the level-select menu to continue progressing through the story. 
+**Description:** <br />
+After the user has loaded up the game in their browser, they will go through the opening screens and then arrive at the main menu. In the main menu, the user will decides to load his previous progress so that he can continue from his last point played. The user uses the arrow keys to bring the cursor over the LOAD GAME option, then presses enter to select the option. The user will now see a list of previously saved game states. The user will use the arrow and enter keys to select their preferred save. Once the save is selected, the progress will load and the user will be taken to the level-select menu to continue progressing through the story. <br />
+Alternatively, the user may choose to load the wrong save. In this case, the user will either realize their mistake and exit to the main menu, or keep playing anyway. Another alternate path is if the user accidentally deletes their saved progress in the LOAD GAME menu. <br />
+**Triggers:** The user selects the LOAD GAME option within the main menu. <br />
+**Preconditions:** There is previously saved data to be loaded. Otherwise, the LOAD GAME menu will be empty. <br /> 
+**Post-conditions:** 
 
-Alternatively, the user may choose to load the wrong save. In this case, the user will either realize their mistake and exit to the main menu, or keep playing anyway. Another alternate path is if the user accidentally deletes their saved progress in the LOAD GAME menu. 
+1. The selected save data will be correctly loaded.
+2. The user will be taken to the correct level-select screen with the appropriate amount of progress still remaining from the last play through.
 
-Triggers: 
-The user selects the LOAD GAME option within the main menu.
+**Normal Flow:** 
 
+1. The user will use the arrow and enter keys to select LOAD GAME option within the main menu.
+2. The system will present the LOAD GAME menu, containing a list of previous save data with time and percentage of completion.
+3. The user will select the preferred data and press enter.
+4. The system will take the user to the level-select screen pertaining to the selected data.
+5. The user will pick up where they left off and continue the game progression. 
 
-Preconditions:
-There is previously saved data to be loaded. Otherwise, the LOAD GAME menu will be empty. 
+**Alternate Flows:**
 
-Post-conditions: 
-The selected save data will be correctly loaded.
-The user will be taken to the correct level-select screen with the appropriate amount of progress still remaining from the last playthrough.
-
-Normal Flow: 
-The user will use the arrow and enter keys to select LOAD GAME option within the main menu.
-The system will present the LOAD GAME menu, containing a list of previous save data with time and percentage of completion.
-The user will select the preferred data and press enter.
-The system will take the user to the level-select screen pertaining to the selected data.
-The user will pick up where they left off and continue the game progression. 
-
-Alternate Flows: 
-3A1. The user selects the wrong data.
-3A2. The system presents the user with the level-select screen with the incorrect progress.
-3A3. The user exits to the main menu,
-3A4. The user enters LOAD GAME and selects correct data this time.
-
+1. The user selects the wrong data.
+2. The system presents the user with the level-select screen with the incorrect progress.
+3. The user exits to the main menu,
+4. The user enters LOAD GAME and selects correct data this time.
+***
 
 #### XXIV. Select a Level
 
-Actors:User.
+**Description:** <br />
+After the user has loaded up the game in their browser, they will go through the opening screens and then arrive at the main menu. In the main menu, the user will decides to load his previous progress or begin a new game. The system will then present the user with the level-select screen, where the user must choose a level and progress through it. Once a level is completed, that level becomes unselectable in the level-select menu and the user must choose from the remaining levels. <br />
+Alternatively, the user may choose a level and decide they do not want to play it. Or, the user will attempt to select a previously beaten level. <br />
+**Triggers:** The user selects the NEW GAME or loads a previous save. <br />
+**Preconditions:** Saved data is loaded, or a new game is initiated. <br />
+**Post-conditions:** 
 
-Description: After the user has loaded up the game in their browser, they will go through the opening screens and then arrive at the main menu. In the main menu, the user will decides to load his previous progress or begin a new game. The system will then present the user with the level-select screen, where the user must choose a level and progress through it. Once a level is completed, that level becomes unselectable in the level-select menu and the user must choose from the remaining levels. 
+1. The selected level will load correctly.
+2. The system will take the user to the level and the gameplay will begin. 
 
-Alternatively, the user may choose a level and decide they do not want to play it. Or, the user will attempt to select a previously beaten level. 
+**Normal Flow:** 
 
-Triggers: 
-The user selects the NEW GAME or loads a previous save.
+1. The user will use the arrow and enter keys to select the desired level within the level-select menu.
+2. The system will load into the appropriate level.
+3. The user will begin playing through the level normally.
+4. The user completes the level.
+5. The system marks the level as completed in the level-select menu, rendering it unselectable to the user. . 
 
-Preconditions:
-Saved data is loaded, or a new game is initiated. 
-
-Post-conditions: 
-The selected level will load correctly.
-The system will take the user to the level and the gameplay will begin. 
-
-Normal Flow: 
-The user will use the arrow and enter keys to select the desired level within the level-select menu.
-The system will load into the appropriate level.
-The user will begin playing through the level normally.
-The user completes the level.
-The system marks the level as completed in the level-select menu, rendering it unselectable to the user. . 
-
-Alternate Flows: 
-1A1. The user selects the wrong level.
-1A2. The system presents the chosen level..
-1A3. The user exits to the level-select menu,
-1A4. The user chooses the correct level and begins gameplay.
+**Alternate Flows:** 
+1. The user selects the wrong level.
+2. The system presents the chosen level..
+3. The user exits to the level-select menu,
+4. The user chooses the correct level and begins gameplay.
+***
