@@ -156,7 +156,7 @@ The player can register and play the game if the player prefers to save/load gam
 #### VII. Overcoming slippery tiles.
 
 **Description:** Some of the Level contain slippery tiles. When the player steps on them, he gains some extra movement speed. The player needs to move to opposite direction in order to slow down. <br />
-**Actor(s):** The game system, The Player. <br />
+**Actor(s):**  Registered Players, Non-registered Players, Game system. <br />
 **Triggers:** The player presses on "move left" button. <br />
 **Preconditions:** The player moves to the opposite direction. <br />
 **Post conditions:** The player slows down. <br />
@@ -176,7 +176,7 @@ The player can register and play the game if the player prefers to save/load gam
 #### IIX. Picking up the items.
 
 **Description:** The player is able to pick up certain objects(items) in the game. Every object has a unique property(healing, extra weapon). The player needs to collide with these objects in order to use their properties. <br />
-**Actor(s):** Game system, The Registered Player <br />
+**Actor(s):**  Registered Players, Non-registered Players, Game system <br />
 **Triggers:** The player collides with a certain item. <br />
 **Preconditions:**
 
@@ -203,7 +203,7 @@ The player can register and play the game if the player prefers to save/load gam
 #### IX. Overcoming the holes.
 
 **Description:** In each level, there will be some gaps between the tiles.The player jumps over these holes. If the player falls into them, the game restarts the Level. <br />
-**Actor(s):** The game system, The Player. <br />
+**Actor(s):**  Registered Players, Non-registered Players, Game system. <br />
 **Triggers:** The player presses "jump" button and either "move left" or " move right" button. <br />
 **Preconditions:**
 
@@ -229,17 +229,18 @@ The player can register and play the game if the player prefers to save/load gam
 #### X. Switching guns.
 
 **Description:** Using the default button, the player will switch from the Standard Rifle, to another item that was picked up earlier. <br />
+**Actors:** Registered Players, Non-registered Players, Game system. <br />
 **Triggers:** The player clicks on the assigned keyboard key. <br />
 **Preconditions:**
 
 1. The player needs to defeat the level 1 Boss.
 2. The player needs to pick up the dropped item.
 
-**Postconditions:** The player's inventory indicates what gun is currently in use. <br />
+**Post conditions:** The player's inventory indicates what gun is currently in use. <br />
 **Normal Flow:**
 
 1. The player clicks in "switch weapon" button.
-2. The currently equiped weapon is replaced by another one.
+2. The currently equipped weapon is replaced by another one.
 3. The player's inventory indicates what weapon is currently in use.
 
 **Alternative Flow:**
@@ -248,10 +249,10 @@ The player can register and play the game if the player prefers to save/load gam
 
 #### XI. Killing the enemy units
 **Description:** Using a default "Shoot" a player will shoot using a currently equiped weapon. The weapon will shoot projectiles which will deal a certain amount of damage, which is based on what type of weapon is equiped. After dealing a certain amount of damaged to the enemy unit, the enemy unit will explode/fade away, which means that it has been killed. <br />
-**Actor(s):** The game system, Enemy AI, The Registered Player <br />
+**Actor(s):**  Registered Players, Non-registered Players, Game system, Enemy AI <br />
 **Triggers:** The Enemy unit shows up. <br />
 **Preconditions:** The Enemy unit needs to be in a visible area. The user needs to deal a certain amount of damage by shooting the currently equipped weapon. The player should stay alive. <br />
-**Postconditions:** The Enemy unit fades away/explodes. The player moves forward. <br />
+**Post conditions:** The Enemy unit fades away/explodes. The player moves forward. <br />
 **Normal Flow:**
 
 1. The player detects the enemy unit. 
@@ -272,10 +273,10 @@ The player can register and play the game if the player prefers to save/load gam
 
 #### XII. Beating a Level 
 **Description:** The system saves the game progress when the player beats the Level boss. <br />
-**Actor(s):** Game system, The Registered Player <br />
+**Actor(s):** Registered Players, Non-registered Players, Game system. <br />
 **Triggers:** The Player beats the boss. <br />
 **Preconditions:** The player managed to beat the boss. <br />
-**Postconditions:** Once the player inflicts enough damage to the Boss, the Boss will explode, this will indicate that The player managed to beat a Level. The player will have an option to exit or continue to the next Level. <br />
+**Post-conditions:** Once the player inflicts enough damage to the Boss, the Boss will explode, this will indicate that The player managed to beat a Level. The player will have an option to exit or continue to the next Level. <br />
 **Normal Flow:**
 
 1. The player encounters a final boss of the current level. 
@@ -292,7 +293,7 @@ The player can register and play the game if the player prefers to save/load gam
 **Actor(s):** Registered player, Non-registered player, Game system. <br />
 **Triggers:** The Player beats the boss/ Player decides to play a different level <br />
 **Preconditions:** The Players managed to beat the boss. <br />
-**Postconditions:** The Game lets the user play the selected level. <br />
+**Post-conditions:** The Game lets the user play the selected level. <br />
 **Normal Flow:** The player starts controlling his character and progress through the level. <br />
 **Alternative Flow:** User goes to the main Menu.
 ***
@@ -309,7 +310,7 @@ The player can register and play the game if the player prefers to save/load gam
 4. The Player wants to return to the MAIN MENU.
 
 **Preconditions:** The user must be in the game menu first. <br />
-**Postconditions:** The system will display 4 items in the OPTIONS menu. <br />
+**Post-conditions:** The system will display 4 items in the OPTIONS menu. <br />
 **Normal Flow:**
 
 1. The user will move cursor over the OPTIONS and click it.
@@ -326,7 +327,7 @@ The player can register and play the game if the player prefers to save/load gam
 **Actor(s):** Registered player, Non-registered player, Game system. <br />
 **Triggers:** The user indicates that he/she wants to change the sound settings. <br />
 **Preconditions:** none <br />
-**Postconditions:** The user will toggle one of the sound menu options. <br />
+**Post-conditions:** The user will toggle one of the sound menu options. <br />
 **Normal Flow:**
 
 1. The user will indicate that he/she wants to change the sound settings by clicking the SOUNDS. 
@@ -345,7 +346,7 @@ The player can register and play the game if the player prefers to save/load gam
 **Actor(s):** Registered player, Non-registered player, Game system. <br />
 Triggers: The user indicates that he/she intends to change the difficulty. <br />
 **Preconditions:** none <br />
-**Postconditions:** 
+**Post-conditions:** 
 
 1. The system will highlight chosen level of difficulty. 
 2. The system will apply changes to the Levels. 
@@ -369,7 +370,7 @@ Triggers: The user indicates that he/she intends to change the difficulty. <br /
 **Actor(s):** Registered player, Non-registered player, Game system. <br />
 **Triggers:** The user indicates that he/she wants to change/view the Control Buttons. <br />
 **Preconditions:** none <br />
-**Postconditions:**
+**Post-conditions:**
 
 1. The system will apply changes the game.
 2. The system will present a keyboard key name assigned to each control button.
@@ -410,7 +411,7 @@ Triggers: The user indicates that he/she intends to change the difficulty. <br /
 **Actor(s):** Registered player will be able to make modifications to the level. <br />
 **Triggers:** There are options left to the registered player to choose editing an existing level or creating a new level. <br />
 **Preconditions: ** The player must have an existing account in order to enter the level editor main menu. <br />
-**Postconditions:** Creating a new level has been accomplished, now the player is ready to play in the new created level or the new edited level. <br />
+**Post-conditions:** Creating a new level has been accomplished, now the player is ready to play in the new created level or the new edited level. <br />
 **Normal Flow:**
 
 Once the player is logged into his/her account, then level editor will be accessible for the user without any issue.
@@ -429,7 +430,7 @@ The player may not be interested in editing levels, so he may want to play exist
 1. The player must have an existing account in order to enter the level editor main menu. 
 2. The player must be able to identify the level characters in order to be familiar with each of the character's role in the game for creating a new level.
  
-**Postconditions:** Creating a new level has been accomplished, now the player is ready to click on start play button to start playing the new created level. <br />
+**Post-conditions:** Creating a new level has been accomplished, now the player is ready to click on start play button to start playing the new created level. <br />
 
 **Normal Flow:**
 
@@ -450,7 +451,7 @@ The player may not be interested in creating levels, so he may want to edit an  
 1. The player must have an existing account in order to enter the level editor main menu. 
 2. The player must be able to identify the level characters in order to be familiar with each of the character's role in the game for editing a level.
 
-**Postconditions:** Editing an existing level has been accomplished, now the player is ready to click on play level button to start playing the new edited level. <br />
+**Post-conditions:** Editing an existing level has been accomplished, now the player is ready to click on play level button to start playing the new edited level. <br />
 **Normal Flow:**
 
 Once the registered player clicks on edit a level ,then the player is able to start the process of editing an existing level without any problems. 
