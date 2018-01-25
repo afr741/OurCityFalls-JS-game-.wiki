@@ -7,7 +7,7 @@
 **1.3.** The style of the game is 8-bit pixel horror-survival.
  
 ## 2. Gameplay and Mechanics
-
+***Mechanics are detailed in Game Mechanics pdf in the code section.**
 ### 2.1. Gameplay
 
 **2.1.1.** 	Similar to Mega Maker, must login to server to access the game.(Or click Offline mode button to play offline(without accessing the database)).
