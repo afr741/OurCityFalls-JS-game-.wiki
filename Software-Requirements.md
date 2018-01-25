@@ -60,6 +60,7 @@ Screen resolution: 1366x768 (since it is the most common resolution of a compute
 
 The player enters an invalid email and/or password, the system displays an error message. The actor can choose to either return to the beginning of the Normal Flow or cancel the registration, at which point the use case ends.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### II. Login(Login)
 
@@ -78,6 +79,7 @@ The player enters an invalid email and/or password, the system displays an error
 
 The player enters an invalid email and/or password, the system displays an error message. The player can choose to either return to the login screen(OK button) or go onto forgot password option.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### III. Login(Forgot password)
 
@@ -98,6 +100,7 @@ The player enters an invalid email and/or password, the system displays an error
 1. The player may forget the email used to register.
 2. The player enters wrong password to match.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### IV. Login(Offline/Guest mode)
 
@@ -115,6 +118,7 @@ The player enters an invalid email and/or password, the system displays an error
 
 The player can register and play the game if the player prefers to save/load games from his/her profile.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### V. Game menu(Start a new game)
 **Description:** A player moves the cursor of the “starts a new game” and clicks it.The system displays the progress loading bar indicating that it is loading the initial Level. <br />
@@ -130,6 +134,7 @@ The player can register and play the game if the player prefers to save/load gam
 
 **Alternative Flow:** NONE
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### VI. Playing a Level
 
@@ -152,6 +157,7 @@ The player can register and play the game if the player prefers to save/load gam
 2. The system reboots the Level.
 3. The player starts from the beginning of the Level.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### VII. Overcoming slippery tiles.
 
@@ -172,6 +178,7 @@ The player can register and play the game if the player prefers to save/load gam
 1. The player dies.
 2. the current Level restarts.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### IIX. Picking up the items.
 
@@ -199,6 +206,7 @@ The player can register and play the game if the player prefers to save/load gam
 1. The player does not collide with an item.
 2. The player will jump over the item and move away from it.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### IX. Overcoming the holes.
 
@@ -225,6 +233,7 @@ The player can register and play the game if the player prefers to save/load gam
 4. The game over message box appears.
 5. The game system restarts the current Level.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### X. Switching guns.
 
@@ -246,6 +255,7 @@ The player can register and play the game if the player prefers to save/load gam
 **Alternative Flow:**
 1. The player has not defeated Level 1 Boss.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### XI. Killing the enemy units
 **Description:** Using a default "Shoot" a player will shoot using a currently equiped weapon. The weapon will shoot projectiles which will deal a certain amount of damage, which is based on what type of weapon is equiped. After dealing a certain amount of damaged to the enemy unit, the enemy unit will explode/fade away, which means that it has been killed. <br />
@@ -270,6 +280,7 @@ The player can register and play the game if the player prefers to save/load gam
 4. The system reboots the The Level.
 5. The player starts playing from the beginning of the current level. 
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### XII. Beating a Level 
 **Description:** The system saves the game progress when the player beats the Level boss. <br />
@@ -286,6 +297,7 @@ The player can register and play the game if the player prefers to save/load gam
 
 **Alternative Flow:** none.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### XIII. Moving to the next Level
 
@@ -297,6 +309,7 @@ The player can register and play the game if the player prefers to save/load gam
 **Normal Flow:** The player starts controlling his character and progress through the level. <br />
 **Alternative Flow:** User goes to the main Menu.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### XIV. Game menu(options)
 
@@ -320,6 +333,7 @@ The player can register and play the game if the player prefers to save/load gam
 
 **Alternative Flow:** none
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### XV. Game menu(options) > Sound
 
@@ -339,6 +353,7 @@ The player can register and play the game if the player prefers to save/load gam
 
 **Alternative Flow:** none
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### XVI. Game menu(options) > Difficulty
 
@@ -363,6 +378,7 @@ Triggers: The user indicates that he/she intends to change the difficulty. <br /
 
 **Alternative Flow:** none
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### XVII. Game menu(options) > Controls
 
@@ -390,6 +406,7 @@ Triggers: The user indicates that he/she intends to change the difficulty. <br /
 1. The user selects a wrong keyboard key.
 2. The user follows the iterates through the steps in the Normal Flow until the desired keyboard key is selected
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### XVIII. Game menu(options) > Back
 
@@ -405,6 +422,7 @@ Triggers: The user indicates that he/she intends to change the difficulty. <br /
 
 **Alternative Flow:** none
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### XIX. Level Editor Menu
 **Description:** Level editor use case is to allow registered player to be able to edit an existing level, create a new level or play a level. In particular, editing or modifying a level can be accomplished by adding obstacles, replacing enemy, adding more enemy, replacing a character. <br />
@@ -420,6 +438,7 @@ Once the player is logged into his/her account, then level editor will be access
 
 The player may not be interested in editing levels, so he may want to play existing game levels.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### XX. Level Editor Menu(Create a level)
 **Description:** Create a level use case is to permit the registered player to be able to create a new level, and that includes adding obstacles, replacing enemy, adding more enemy , replacing a character. <br />
@@ -440,6 +459,7 @@ Once the registered player clicks on Create a new level ,then the player is able
 
 The player may not be interested in creating levels, so he may want to edit an  existing game level.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### XXI. Level Editor Menu(Edit an existing level)
 
@@ -460,6 +480,7 @@ Once the registered player clicks on edit a level ,then the player is able to st
 
 The player may not be interested in editing levels, so he may want to create a new game level from the scratch.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### XXII. Level Editor Menu(Play Created/ Edited level)
 
@@ -482,6 +503,7 @@ Once the registered player clicks on play a level ,then the player will be able 
 The player may not be interested in playing modified or created new levels, so he may want to play an existing level game.
 ***
 [Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
+
 #### XXIII. Load Game
 
 **Description:** <br />
