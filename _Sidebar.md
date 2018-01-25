@@ -26,7 +26,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[VI. Playing a Level](https://github.com/afr741/CS4770/wiki/Software-Requirements#vi-playing-a-level) <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[VII. Overcoming slippery tiles](https://github.com/afr741/CS4770/wiki/Software-Requirements#vii-overcoming-slippery-tiles) <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[IIX. Picking up the items](https://github.com/afr741/CS4770/wiki/Software-Requirements#iix-picking-up-the-items) <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[IX. Overcoming the holes](https://github.com/afr741/CS4770/wiki/Software-Requirements#ix-overcomes-the-holes) <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[IX. Overcoming the holes](https://github.com/afr741/CS4770/wiki/Software-Requirements#ix-overcoming-the-holes) <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[X. Switching guns](https://github.com/afr741/CS4770/wiki/Software-Requirements#x-switching-gunss) <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[XI. Killing the enemy units](https://github.com/afr741/CS4770/wiki/Software-Requirements#xi-killing-the-enemy-units) <br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[XII. Beating a Level](https://github.com/afr741/CS4770/wiki/Software-Requirements#xii-beating-a-level) <br />
