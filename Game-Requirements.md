@@ -5,7 +5,9 @@
 **1.2.** The game progresses through the player completing each level within the game. At the end of each level there is a specific boss enemy to be defeated. Upon defeating the boss, the player is gifted a new weapon and is sent back to the level-select menu, where they can decide which level to tackle next.
 
 **1.3.** The style of the game is 8-bit pixel horror-survival.
- 
+
+[Back to Top](https://github.com/afr741/CS4770/wiki/Game-Requirements#1-game-concept--genre)
+
 ## 2. Gameplay and Mechanics
 ***Mechanics are detailed [here](https://github.com/afr741/CS4770/blob/master/4770%20Game%20Mechanics%20(1).pdf).**
 ### 2.1. Gameplay
@@ -59,6 +61,7 @@ Pushing box: Push to the left/right
 **2.4.** As for cheats, there will be an invincibility option available to players who complete the game. This option will be available in the Options menu. This cheat prevents the player from taking any damage (but falling out of the level will still result in death).
 
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Game-Requirements#1-game-concept--genre)
 
 
 ## 3. Story, Setting and Character
@@ -76,12 +79,15 @@ Pushing box: Push to the left/right
 
 **3.2.3.** Characters will include: the player character, unique bosses for each level, Dr. Pandemic(the final boss). The player character and Dr. Pandemic are the main characters that the game is based around.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Game-Requirements#1-game-concept--genre)
 
 ## 4. Levels
 
 **4.1.** Levels are accessed through level menu. They are completed by the player reaching the end of the level and defeating the boss. The idea is to have a menu where the user can select which level to play in whatever order they wish, barring the final level. This may change in order to sculpt a more streamlined story.
 
 **4.2.** As an example of a level, The Cave level will have the player jumping over seemingly bottomless pits, jumping over spikes, and dodging falling stalactites. This level will be challenging mostly because of the sheer number of objects to look out for. It will incorporate more platforming than the other levels, and will be a ramp up in difficulty as it will lead to the final level where Dr. Pandemic is residing. The boss at the end of The Cave will involve platforming mechanics in the fight (platforms, pits, etc.). The Cave will also 
+
+[Back to Top](https://github.com/afr741/CS4770/wiki/Game-Requirements#1-game-concept--genre)
 
 ## 5. Interfaces
 
@@ -91,13 +97,19 @@ Pushing box: Push to the left/right
 
 **5.3.** Music plays when the game starts up in the title screen, in the main menu, in the level select menu, in the options, basically always unless the player turns music off. Sound effects will play for nearly every action, such as shooting, attacking with melee, grenades bouncing and exploding, selecting something in the menu, taking damage, jumping, etc. Individual enemies will also have their own sound effects such as zombies moaning, bosses attacking or grunting. 
 
+[Back to Top](https://github.com/afr741/CS4770/wiki/Game-Requirements#1-game-concept--genre)
+
 ## 6. Artificial Intelligence
 
 **6.1.** Enemies move toward and away from the player, shoot at the player, shoot in one direction.(Each boss will have a unique pattern and movements(jump, move toward and away from player, unique attacks and patterns). Some basic zombies move in a structured pattern (left to right). More advanced enemies will chase the player, or shoot at the player. Some enemies (parasites) will attempt to leap onto the player and take control of his actions. One example of a boss is the zombie bear. This enemy will charge back and forth across the screen as one action, and attempt to grab the player with another attack. It will charge toward the player to the other side of the screen, and then back again, and then it will charge and try to grab the player, but the number of charges before grabbing will not be the same each time so that there is some level of unpredictability. 
 
+[Back to Top](https://github.com/afr741/CS4770/wiki/Game-Requirements#1-game-concept--genre)
+
 ## 7. Game Art
 
 **7.1.** Character will be in 2D 8-bit style, developed with a pixel art program (Aseprite). Free assets will also be implemented. The style will be abandoned and destroyed objects and landscape, looted areas, corpses, etc. Overall, the style will be dark and gloomy, in color, but washed out and faded looking.
+
+[Back to Top](https://github.com/afr741/CS4770/wiki/Game-Requirements#1-game-concept--genre)
 
 ## 8. Level Editor
 
@@ -108,6 +120,8 @@ Pushing box: Push to the left/right
 **8.3.** Blank canvas with a default background. The top bar menu contains 6 menu options: backgrounds, structure, characters, minions, game object and bosses. A bottom bar menu with play(test), save, and exit buttons.
 
 **8.4.** The level editor will contain a TEST option. While a user is creating or editing a level, they may choose to test the current state of the level by clicking the TEST button. This will begin the level (and save its progress) in its current state with the most recent changes.
+
+[Back to Top](https://github.com/afr741/CS4770/wiki/Game-Requirements#1-game-concept--genre)
 
 ## 9. Player Account
 
@@ -121,3 +135,4 @@ Pushing box: Push to the left/right
 Level achievement(Highest level) 
 Achievements will include: finishing the game without a single death, finishing the game only using the starting weapon, killing 100 enemies, finishing the game entirely, and also some score-based achievements such as reaching 1000 points in the first level.
 
+[Back to Top](https://github.com/afr741/CS4770/wiki/Game-Requirements#1-game-concept--genre)
