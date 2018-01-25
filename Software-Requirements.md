@@ -481,7 +481,7 @@ Once the registered player clicks on play a level ,then the player will be able 
 
 The player may not be interested in playing modified or created new levels, so he may want to play an existing level game.
 ***
-
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 #### XXIII. Load Game
 
 **Description:** <br />
@@ -509,6 +509,7 @@ Alternatively, the user may choose to load the wrong save. In this case, the use
 3. The user exits to the main menu,
 4. The user enters LOAD GAME and selects correct data this time.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### XXIV. Selecting a Level
 
@@ -536,6 +537,7 @@ Alternatively, the user may choose a level and decide they do not want to play i
 3. The user exits to the level-select menu,
 4. The user chooses the correct level and begins gameplay.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 #### XXV. Overcoming spikes.
 
@@ -563,6 +565,7 @@ Alternatively, the user may choose a level and decide they do not want to play i
 5. The game over message box appears.
 6. The game system restarts the current Level.
 ***
+[Back to Top](https://github.com/afr741/CS4770/wiki/Software-Requirements#1-project-description)
 
 ####  XXVI. Overcoming the moving platforms.
 **Description:** Some of the Levels contain moving platforms. These platforms are used for transporting a player over wide holes. The player will jump from one moving platform to another. If the player falls into a gap between these platforms, the level restarts. <br />
