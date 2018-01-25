@@ -21,7 +21,7 @@
 * **DataBase**: This module will be created by MongoDB which is a document database with the scalability and flexibility which is needed for querying and indexing. In this game, Database module will be responsible for storing users’ credentials and users’ achievements. <br />
 **Participants:** Shreya and Tha’er  
 
-**1.3.** Project timeline is detailed [here](https://github.com/afr741/CS4770/blob/master/Project%20Timeline.pdf)
+**1.3.** **Project timeline** is detailed [here](https://github.com/afr741/CS4770/blob/master/Project%20Timeline.pdf)
 ***
 
 ## 2. Product Perspective
