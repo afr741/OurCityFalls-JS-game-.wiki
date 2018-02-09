@@ -2,7 +2,7 @@
 
 ### 1.1. Purpose – The purpose of this document is to initialize and structure fundamental thoughts about the programming part for the modules. It is meant to give a high-level overview and technical description of the system and its overall architecture. This document will also help us implement each piece of the project.
 
-### 1.2. Scope – This document consists of details which explain deeply the infrastructure of the game. It will cover the individual modules, classes, and the flow between them, showing how each one is connected to the others. 
+###1.2. Scope – This document consists of details which explain deeply the infrastructure of the game. It will cover the individual modules, classes, and the flow between them, showing how each one is connected to the others. 
 
 ### 1.3. Definitions / Abbreviations – Definitions of tech. terms: JS HTML CSS MongoDB node.js, etc.
 HTML - stands for HyperText Markup Language; It is for creating web pages and web applications. It is static.
