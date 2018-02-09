@@ -1,1 +1,162 @@
-Blank
+COMP 4770 – Architecture Document Specification
+The second milestone for COMP 4770 is to write an Architecture Document for the system you will be creating. This document is intended to give a high-level overview, as well as technical description of your system, and its underlying architecture. You will use this document as a guide when implementing your system, so make it as detailed as possible.
+For UML diagram specifications and examples use: https://www.smartdraw.com/uml-diagram/
+It is expected that your final game will deviate from this document, but try to make it as accurate as possible.
+Due Date: February 12th , 2018 (on GitHub)
+
+Architecture Document
+
+1. Introduction
+
+1.1. Purpose – The purpose of this document is to initialize and structure fundamental thoughts about the programming part for the modules. It is meant to give a high-level overview and technical description of the system and its overall architecture. This document will also help us implement each piece of the project.
+
+1.2. Scope – This document consists of details which explain deeply the infrastructure of the game. It will cover the individual modules, classes, and the flow between them, showing how each one is connected to the others. 
+
+1.3. Definitions / Abbreviations – Definitions of tech. terms: JS HTML CSS MongoDB node.js, etc.
+HTML - stands for HyperText Markup Language; It is for creating web pages and web applications. It is static.
+JavaScript - It is a high-level, dynamic, weakly typed, prototype-based, multi-paradigm, and interpreted programming language. An Object-Oriented script language.
+CSS - Cascading Style Sheets is a language used for describing the presentation of HTML web pages and documents. It allows the changing of colors, fonts, layout, etc.
+MongoDB - MongoDB is a free open-source document-oriented database software. 
+Node.js - An open-source JavaScript run-time environment meant for executing JavaScript code server-side.
+
+1.4.References – List any outside references used in the creation of the document
+References – List any outside references used in the creation of the document
+
+2. Architectural Goals / Constraints
+
+2.1. Architectural goals are successes of creating the four modules that will make the game ready for users. 
+2.2. Constraints – What are the constraints on the system?
+
+3. Logical View
+3.1. Major Logical Components – Describe the major logical components (including project modules) of the system and include a high-level UML Package Diagram showing their organization and interaction.
+
+Graphical User Interface: The graphical user interface will provide visuals to the user in order for the user to interact with the game. It will guide the user by presenting the appropriate menus and information so that the user will know, for example, how much health their character has left during gameplay. The GUI handles painting to the HTML5 canvas.
+
+Game Engine: The game engine will lay out the rules of the game system and game world. 
+
+Level Editor: The level editor will provide the user with the means to experiment and create their own levels by selecting from an inventory of game objects and entities, and then placing them onto the screen. The 
+
+Database: 
+
+    
+
+3.2. Classes – Describe the most important classes in the system, their relation to the major logical components, and their organization / interactions. Give UML Class Diagrams for each class discussed.
+
+Game Engine UML Class Diagram:
+
+
+
+
+  
+
+
+4. Use Case View
+
+4.1. UML State Diagram – Describe the major user flow within the system and give a high-level UML State Diagram. Major states for your game may include “Main Menu”, “Playing Game”, “Level Editor”, “Player Profile”, etc. The state diagram should show all possible transitions between these major system states.
+
+
+States Description
+
+Title - Shows the title/initial screen and transits to Login screen when user presses any k    ey/mouse.
+Login - Prompts user to login if registered and transits to Main Menu, otherwise choose to      play in Offline/Guest Mode.
+Registration - 
+Offline/Guest Mode - 
+Main Menu - It can transit to 6 states, Profile, Options, New Game, Load Game,L    evel Editor, and Exit(Final State).
+Profile - 
+Options - 
+New Game - 
+Load Game - 
+Level Editor - 
+Create a Level - 
+Load a Level - 
+Edit a Level - 
+Test/Save a Level - 
+
+
+4.2. Architecturally Significant Use Cases – Take the significant uses cases from your Software Requirements document, and for each of them create a software UML Sequence Diagram.
+UML sequence diagram(A.K.A. Software sequence diagram)
+
+
+Significant Use Cases List(Add anything you think it’s important):
+
+Login(Login/Create Account/Forgot PW) ← Create Account(Kyung)
+Options(Sound/Controls/Difficulty) <--Anush
+Playing a level
+Load Game
+Level Editor Menu(Create/Edit a Level)
+
+Level Editor:
+
+5. Process View
+5.1. Processes / Threads – List all processes and threads which run during normal system operation. This should address issues such as startup and shutdown, concurrently running system components, fault tolerance.
+
+5.2. Classes – Give a standard UML diagram showing the assignment of system classes to system processes.
+
+
+6. Deployment View
+
+6.1. Deployment View – Give a description of the deployment of the system, and the physical nodes required to be running / set up for the system to function properly. Give the related UML Deployment Diagram.
+
+
+
+
+
+7. Size and Performance
+
+7.1. Size 
+
+ten users.
+
+7.2. Memory 
+
+The database will have ten users accompanied with at least twenty objects for their “user name” and “password”. In addition, creating new levels will be added to the database as each user will have the choice of creating a new level or editing an existing level.
+
+7.3. Performance 
+
+
+Enemy: enemies will disappear as they collide with any bullet shot by the player. In addition, they will be generated randomly.
+
+Player: player will have [20 as health scores (hp)], and each time the player collides with any of the enemies will reduce it is health score by 1.
+
+Upgrade: items will be on the space field for the player to collect, and each collected item will be beneficiary for the player as it increases the player’s score, and the health score for the player.
+
+Bullets: bullets will be shot by the player as well as the enemy. However, the aiming angle for shooting will be different for each of the enemies and the player. The player will be able to shoot bullets by using the mouse direction, whereas,enemies will shoot bullets randomly.   
+
+
+8. Database Organization
+
+8.1. Overview – Give the high-level view of the organization of the system’s database structure.
+
+8.2. Specifics – For each major database item, give specific storage details, and database organization.
+
+
+9. Component Organization
+
+9.1. Overview – Give a high-level overview of the component architecture of the system. Describe where the files and software are stored during development and maintenance.
+
+9.2. Component Diagram – Give a detailed UML Component Diagram of the organization of the physical software components of the system. These include source code, assets, binaries, websites, configuration files, etc.
+
+Component Diagram explains the structure of the file system.
+
+ 
+
+       
+List of Entities:
+weapon
+bullet
+helmet
+body_armour
+medkit
+shield
+graple_hook
+Falling_object
+oil_slicks
+Crate
+pits
+zombie
+Infected_bird
+Lava
+slipery_Tile
+
+
+
