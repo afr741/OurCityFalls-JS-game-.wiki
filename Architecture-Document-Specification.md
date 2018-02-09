@@ -1,31 +1,25 @@
-COMP 4770 – Architecture Document Specification
-The second milestone for COMP 4770 is to write an Architecture Document for the system you will be creating. This document is intended to give a high-level overview, as well as technical description of your system, and its underlying architecture. You will use this document as a guide when implementing your system, so make it as detailed as possible.
-For UML diagram specifications and examples use: https://www.smartdraw.com/uml-diagram/
-It is expected that your final game will deviate from this document, but try to make it as accurate as possible.
-Due Date: February 12th , 2018 (on GitHub)
+## 1. Introduction
 
-Architecture Document
+### 1.1. Purpose – The purpose of this document is to initialize and structure fundamental thoughts about the programming part for the modules. It is meant to give a high-level overview and technical description of the system and its overall architecture. This document will also help us implement each piece of the project.
 
-1. Introduction
+### 1.2. Scope – This document consists of details which explain deeply the infrastructure of the game. It will cover the individual modules, classes, and the flow between them, showing how each one is connected to the others. 
 
-1.1. Purpose – The purpose of this document is to initialize and structure fundamental thoughts about the programming part for the modules. It is meant to give a high-level overview and technical description of the system and its overall architecture. This document will also help us implement each piece of the project.
-
-1.2. Scope – This document consists of details which explain deeply the infrastructure of the game. It will cover the individual modules, classes, and the flow between them, showing how each one is connected to the others. 
-
-1.3. Definitions / Abbreviations – Definitions of tech. terms: JS HTML CSS MongoDB node.js, etc.
+### 1.3. Definitions / Abbreviations – Definitions of tech. terms: JS HTML CSS MongoDB node.js, etc.
 HTML - stands for HyperText Markup Language; It is for creating web pages and web applications. It is static.
 JavaScript - It is a high-level, dynamic, weakly typed, prototype-based, multi-paradigm, and interpreted programming language. An Object-Oriented script language.
 CSS - Cascading Style Sheets is a language used for describing the presentation of HTML web pages and documents. It allows the changing of colors, fonts, layout, etc.
 MongoDB - MongoDB is a free open-source document-oriented database software. 
 Node.js - An open-source JavaScript run-time environment meant for executing JavaScript code server-side.
 
-1.4.References – List any outside references used in the creation of the document
+### 1.4.References – List any outside references used in the creation of the document
 References – List any outside references used in the creation of the document
 
-2. Architectural Goals / Constraints
+***
 
-2.1. Architectural goals are successes of creating the four modules that will make the game ready for users. 
-2.2. Constraints – What are the constraints on the system?
+## 2. Architectural Goals / Constraints
+
+### 2.1. Architectural goals are successes of creating the four modules that will make the game ready for users. 
+### 2.2. Constraints – What are the constraints on the system?
 
 3. Logical View
 3.1. Major Logical Components – Describe the major logical components (including project modules) of the system and include a high-level UML Package Diagram showing their organization and interaction.
