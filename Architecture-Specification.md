@@ -69,7 +69,8 @@ _**States Description**_
 
 * **Title** - Shows the title/initial screen and transits to Login screen when user presses any key/mouse.
 * **Login** - Prompts user to login if registered and transits to Main Menu, otherwise choose to play in Offline/Guest Mode. 
-* **Registration** - Registration screen that an unregistered player can sign-up an account
+* **Registration** - Registration screen that an unregistered player can sign-up an account.
+* **Forgot Password** - Registered users who forgot password can go to this state and find out.
 * **Offline/Guest Mode** - Unregistered player can play entire game without a registered account and brings the player to the main menu.
 * **Main Menu** - It can transit to 6 states, Profile, Options, New Game, Load Game, Level Editor, and Exit(Final State). 
 * **Profile** - Registered players can check their profiles in order to see such as achievements.
