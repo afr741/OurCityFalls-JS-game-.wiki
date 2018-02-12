@@ -90,6 +90,7 @@ _**States Description**_
 ![Login Sequence Diagram](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/Login%20sequence%20diagram.png)
 
 * Options(Sound/Controls/Difficulty)
+![](https://drive.google.com/open?id=1cpv-8CnspYy3uNrxtLOWVG-MnSUZvK2H)
 * Playing a level
 * Load Game
 * Level Editor Menu(Create/Edit a Level)
