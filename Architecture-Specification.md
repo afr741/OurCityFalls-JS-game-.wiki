@@ -30,13 +30,11 @@
 
 **Graphical User Interface:** The graphical user interface will provide visuals to the user in order for the user to interact with the game. It will guide the user by presenting the appropriate menus and information so that the user will know, for example, how much health their character has left during gameplay. The GUI handles painting to the HTML5 canvas.
 
-**Game Engine:** The game engine will lay out the rules of the game system and game world. 
+**Game Engine:** The game engine will lay out the rules of the game system and game world. - This includes the relations among the four major components for the game which are, Player, Enemies, Bullets and updates. 
 
-**Level Editor:** The level editor will provide the user with the means to experiment and create their own levels by selecting from an inventory of game objects and entities, and then placing them onto the screen. The 
+**Level Editor:** The level editor will provide the user with the means to experiment and create their own levels by selecting from an inventory of game objects and entities, and then placing them onto the screen.
 
-**Database:**
-
-    
+**Database:** Database will help the user to save and retrieve information regarding his score, status, and personal information.
 
 **3.2. Classes** – Describe the most important classes in the system, their relation to the major logical components, and their organization / interactions. Give UML Class Diagrams for each class discussed.
 
@@ -82,6 +80,15 @@ Level Editor:
 
 5. Process View
 5.1. Processes / Threads – List all processes and threads which run during normal system operation. This should address issues such as startup and shutdown, concurrently running system components, fault tolerance.
+
+The processes that will be concurrently running during normal system operation are:
+1. The game client within a browser window.
+2. A web browser to house the operation of the game.
+3. The database.
+4. The server (single thread).
+
+The game will have an offline mode, which will not require the database, otherwise the database will be running along with the browser, game client, and server. There should be no issues with startup and shutdown, unless the user has a load of browser tabs open along with the game tab, causing the browser to close down. 
+
 
 5.2. Classes – Give a standard UML diagram showing the assignment of system classes to system processes.
 
