@@ -54,7 +54,7 @@ Game Engine UML Class Diagram:
 
 UI UML Class Diagram:
 
-[Link](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/UI%20Class%20Diagram%20(2).pdf)
+![UI UML Class Diagram](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/UI%20Class%20Diagram%20(2)%20(1)-1.jpg)
 
 [Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
 ***
