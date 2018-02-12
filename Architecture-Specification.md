@@ -14,6 +14,8 @@
 
 **1.4. References** – List any outside references used in the creation of the document
 
+* https://creately.com/diagram/example/ile9ybe13/Mario%20Game%20Class%20Diagram
+
 ***
 
 ## 2. Architectural Goals/Constraints
@@ -35,6 +37,8 @@
 **Level Editor:** The level editor will provide the user with the means to experiment and create their own levels by selecting from an inventory of game objects and entities, and then placing them onto the screen.
 
 **Database:** Database will help the user to save and retrieve information regarding his score, status, and personal information.
+
+![](https://github.com/afr741/CS4770/blob/master/UML-Pack-Final-Mod.jpg)
 
 **3.2. Classes** – Describe the most important classes in the system, their relation to the major logical components, and their organization/interactions. Give UML Class Diagrams for each class discussed.
 
