@@ -63,7 +63,7 @@ UI UML Class Diagram:
 
 **4.1. UML State Diagram**
 
-![](https://github.com/afr741/CS4770/blob/master/UML-State-Diagram%20-%20Page.png)
+![](https://github.com/afr741/CS4770/blob/master/UML-State-Diagram%20-%20Page-1.png)
 
 _**States Description**_
 
