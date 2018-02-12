@@ -2,7 +2,7 @@
 
 **1.1. Purpose** – The purpose of this document is to initialize and structure fundamental thoughts about the programming part for the modules. It is meant to give a high-level overview and technical description of the system and its overall architecture. This document will also help us implement each piece of the project.
 
-**1.2. Scope** – This document consists of details which explain deeply the infrastructure of the game. It will cover the individual modules, classes, and the flow between them, showing how each one is connected to the others. 
+**1.2. Scope** – This document consists of details which explain deeply the infrastructure of the game. It will cover the individual modules, classes, and the flow between them, showing how each one is connected to the others.
 
 **1.3. Definitions/Abbreviations**
 
@@ -22,9 +22,9 @@
 
 ## 2. Architectural Goals/Constraints
 
-**2.1.** Architectural goals are successes of creating the four modules that will make the game ready for users.
+**2.1.** The architectural goal of the system is to successfully implement the four modules so that, in the end, we have a game that is enjoyable to play for the user. It is also a goal to make it a smooth experience.
  
-**2.2. Constraints** – What are the constraints on the system?
+**2.2. Constraints** – The constraints of the system are general 
 
 * 
 * Need to be connected to internet most of the time.
