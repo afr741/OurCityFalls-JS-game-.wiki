@@ -14,6 +14,7 @@
 
 **1.4. References** – List any outside references used in the creation of the document
 
+* https://www.smartdraw.com/uml-diagram/
 * https://creately.com/diagram/example/ile9ybe13/Mario%20Game%20Class%20Diagram
 
 ***
