@@ -170,6 +170,7 @@ The database will have ten users accompanied with at least twenty objects for th
 ## 9. Component Organization
 
 **9.1. Overview** – Give a high-level overview of the component architecture of the system. Describe where the files and software are stored during development and maintenance.
+- The files and software will be stored in our github repository during development and maintenance. We will have separate folders for image files, sound files, sprite files, enemy files, level files, and then game client code files, and server files.
 
 **9.2. Component Diagram** – Give a detailed UML Component Diagram of the organization of the physical software components of the system. These include source code, assets, binaries, websites, configuration files, etc.
 
