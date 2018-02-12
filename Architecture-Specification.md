@@ -133,7 +133,7 @@ Process Diagram:
 
 **7.1. Size** 
 
-ten users.
+Our system will be able to handle .
 
 **7.2. Memory** 
 
