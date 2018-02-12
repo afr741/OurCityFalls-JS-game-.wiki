@@ -139,7 +139,7 @@ ten users.
 
 The database will have ten users accompanied with at least twenty objects for their “user name” and “password”. In addition, creating new levels will be added to the database as each user will have the choice of creating a new level or editing an existing level.
 
-**7.3. Performance **
+**7.3. Performance**
 
 * Enemy: enemies will disappear as they collide with any bullet shot by the player. In addition, they will be generated randomly.
 
