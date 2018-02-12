@@ -25,6 +25,9 @@
  
 **2.2. Constraints** – What are the constraints on the system?
 
+* 
+* Need to be connected to internet most of the time.
+
 ***
 
 ## 3. Logical View
@@ -77,10 +80,7 @@ _**States Description**_
 * **Test/Save a Level** - Players can test/simulate and save a level.
 
 
-**4.2. Architecturally Significant Use Cases** – Take the significant uses cases from your Software Requirements document, and for each of them create a software UML Sequence Diagram.
-UML sequence diagram(A.K.A. Software sequence diagram)
-
-Significant Use Cases List(Add anything you think it’s important):
+**4.2. Architecturally Significant Use Cases** 
 
 * Login(Login/Forgot PW)
 
