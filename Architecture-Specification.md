@@ -16,7 +16,7 @@
 
 ***
 
-## 2. Architectural Goals / Constraints
+## 2. Architectural Goals/Constraints
 
 **2.1.** Architectural goals are successes of creating the four modules that will make the game ready for users.
  
@@ -36,7 +36,7 @@
 
 **Database:** Database will help the user to save and retrieve information regarding his score, status, and personal information.
 
-**3.2. Classes** – Describe the most important classes in the system, their relation to the major logical components, and their organization / interactions. Give UML Class Diagrams for each class discussed.
+**3.2. Classes** – Describe the most important classes in the system, their relation to the major logical components, and their organization/interactions. Give UML Class Diagrams for each class discussed.
 
 Game Engine UML Class Diagram:
 
@@ -44,15 +44,17 @@ Game Engine UML Class Diagram:
 
 ## 4. Use Case View
 
-**4.1. UML State Diagram** – Leave a link to the image file
+**4.1. UML State Diagram**
+
+![](https://github.com/afr741/CS4770/blob/master/UML-State-Diagram%20-%20Page.png)
 
 _**States Description**_
 
 * **Title** - Shows the title/initial screen and transits to Login screen when user presses any key/mouse.
-* **Login** - Prompts user to login if registered and transits to Main Menu, otherwise choose to play in Offline/Guest Mode.
+* **Login** - Prompts user to login if registered and transits to Main Menu, otherwise choose to play in Offline/Guest Mode. 
 * **Registration** - 
 * **Offline/Guest Mode** - 
-* **Main Menu** - It can transit to 6 states, Profile, Options, New Game, Load Game,L    evel Editor, and Exit(Final State).
+* **Main Menu** - It can transit to 6 states, Profile, Options, New Game, Load Game,L    evel Editor, and Exit(Final State). 
 * **Profile** - 
 * **Options** - 
 * **New Game** - 
@@ -61,25 +63,28 @@ _**States Description**_
 * **Create a Level** - 
 * **Load a Level** - 
 * **Edit a Level** - 
-* **Test/Save a Level** - 
+* **Test/Save a Level** -
 
 
-4.2. Architecturally Significant Use Cases – Take the significant uses cases from your Software Requirements document, and for each of them create a software UML Sequence Diagram.
+**4.2. Architecturally Significant Use Cases** – Take the significant uses cases from your Software Requirements document, and for each of them create a software UML Sequence Diagram.
 UML sequence diagram(A.K.A. Software sequence diagram)
-
 
 Significant Use Cases List(Add anything you think it’s important):
 
-Login(Login/Create Account/Forgot PW) ← Create Account(Kyung)
-Options(Sound/Controls/Difficulty) <--Anush
-Playing a level
-Load Game
-Level Editor Menu(Create/Edit a Level)
+* Login(Login/Forgot PW)
 
-Level Editor:
+![Login Sequence Diagram](https://github.com/afr741/CS4770/blob/master/Login%20sequence%20diagram.png)
 
-5. Process View
-5.1. Processes / Threads – List all processes and threads which run during normal system operation. This should address issues such as startup and shutdown, concurrently running system components, fault tolerance.
+* Options(Sound/Controls/Difficulty)
+* Playing a level
+* Load Game
+* Level Editor Menu(Create/Edit a Level)
+
+![Level Editor Sequence Diagram](https://github.com/afr741/CS4770/blob/master/UML-Sequence-Diagram.jpg)
+
+## 5. Process View
+
+**5.1. Processes / Threads** – List all processes and threads which run during normal system operation. This should address issues such as startup and shutdown, concurrently running system components, fault tolerance.
 
 The processes that will be concurrently running during normal system operation are:
 1. The game client within a browser window.
@@ -90,73 +95,60 @@ The processes that will be concurrently running during normal system operation a
 The game will have an offline mode, which will not require the database, otherwise the database will be running along with the browser, game client, and server. There should be no issues with startup and shutdown, unless the user has a load of browser tabs open along with the game tab, causing the browser to close down. 
 
 
-5.2. Classes – Give a standard UML diagram showing the assignment of system classes to system processes.
+**5.2. Classes**
+
+Game Engine Class Diagram
+
+![](https://github.com/afr741/CS4770/blob/master/UML-Pack-Class%20.jpg)
 
 
-6. Deployment View
+## 6. Deployment View
 
-6.1. Deployment View – Give a description of the deployment of the system, and the physical nodes required to be running / set up for the system to function properly. Give the related UML Deployment Diagram.
+**6.1.** Deployment View
+
+![UML Deployment Diagram](https://github.com/afr741/CS4770/blob/master/UML-Deployment-Diagram.png)
 
 
+## 7. Size and Performance
 
-
-
-7. Size and Performance
-
-7.1. Size 
+**7.1. Size** 
 
 ten users.
 
-7.2. Memory 
+**7.2. Memory** 
 
 The database will have ten users accompanied with at least twenty objects for their “user name” and “password”. In addition, creating new levels will be added to the database as each user will have the choice of creating a new level or editing an existing level.
 
-7.3. Performance 
+**7.3. Performance **
+
+* Enemy: enemies will disappear as they collide with any bullet shot by the player. In addition, they will be generated randomly.
+
+* Player: player will have [20 as health scores (hp)], and each time the player collides with any of the enemies will reduce it is health score by 1.
+
+* Upgrade: items will be on the space field for the player to collect, and each collected item will be beneficiary for the player as it increases the player’s score, and the health score for the player.
+
+* Bullets: bullets will be shot by the player as well as the enemy. However, the aiming angle for shooting will be different for each of the enemies and the player. The player will be able to shoot bullets by using the mouse direction, whereas,enemies will shoot bullets randomly.   
 
 
-Enemy: enemies will disappear as they collide with any bullet shot by the player. In addition, they will be generated randomly.
+## 8. Database Organization
 
-Player: player will have [20 as health scores (hp)], and each time the player collides with any of the enemies will reduce it is health score by 1.
+**8.1. Overview**
 
-Upgrade: items will be on the space field for the player to collect, and each collected item will be beneficiary for the player as it increases the player’s score, and the health score for the player.
+1. DataBaseName
+2. Collections
+3. Objects
 
-Bullets: bullets will be shot by the player as well as the enemy. However, the aiming angle for shooting will be different for each of the enemies and the player. The player will be able to shoot bullets by using the mouse direction, whereas,enemies will shoot bullets randomly.   
+**8.2. Specifics** – For each major database item, give specific storage details, and database organization.
 
+![](https://github.com/afr741/CS4770/blob/master/DB%20Diagram.jpg)
 
-8. Database Organization
+***
 
-8.1. Overview – Give the high-level view of the organization of the system’s database structure.
+## 9. Component Organization
 
-8.2. Specifics – For each major database item, give specific storage details, and database organization.
+**9.1. Overview** – Give a high-level overview of the component architecture of the system. Describe where the files and software are stored during development and maintenance.
 
-
-9. Component Organization
-
-9.1. Overview – Give a high-level overview of the component architecture of the system. Describe where the files and software are stored during development and maintenance.
-
-9.2. Component Diagram – Give a detailed UML Component Diagram of the organization of the physical software components of the system. These include source code, assets, binaries, websites, configuration files, etc.
+**9.2. Component Diagram** – Give a detailed UML Component Diagram of the organization of the physical software components of the system. These include source code, assets, binaries, websites, configuration files, etc.
 
 Component Diagram explains the structure of the file system.
-
- 
-
-       
-List of Entities:
-weapon
-bullet
-helmet
-body_armour
-medkit
-shield
-graple_hook
-Falling_object
-oil_slicks
-Crate
-pits
-zombie
-Infected_bird
-Lava
-slipery_Tile
-
-
 
