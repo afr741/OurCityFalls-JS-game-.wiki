@@ -17,6 +17,7 @@
 * https://www.smartdraw.com/uml-diagram/
 * https://creately.com/diagram/example/ile9ybe13/Mario%20Game%20Class%20Diagram
 
+[Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
 ***
 
 ## 2. Architectural Goals/Constraints
@@ -28,6 +29,7 @@
 * 
 * Need to be connected to internet most of the time.
 
+[Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
 ***
 
 ## 3. Logical View
@@ -54,6 +56,7 @@ UI UML Class Diagram:
 
 [Link](https://github.com/afr741/CS4770/blob/master/UI%20Class%20Diagram%20(2).pdf)
 
+[Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
 ***
 
 ## 4. Use Case View
@@ -79,7 +82,6 @@ _**States Description**_
 * **Edit a Level** - Players can edit a loaded level.
 * **Test/Save a Level** - Players can test/simulate and save a level.
 
-
 **4.2. Architecturally Significant Use Cases** 
 
 * Login(Login/Forgot PW)
@@ -93,6 +95,7 @@ _**States Description**_
 
 ![Level Editor Sequence Diagram](https://github.com/afr741/CS4770/blob/master/UML-Sequence-Diagram.jpg)
 
+[Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
 ***
 
 ## 5. Process View
@@ -109,7 +112,7 @@ The game will have an offline mode, which will not require the database, otherwi
 
 **5.2. Classes**
 
-
+[Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
 ***
 
 ## 6. Deployment View
@@ -118,6 +121,7 @@ The game will have an offline mode, which will not require the database, otherwi
 
 ![UML Deployment Diagram](https://github.com/afr741/CS4770/blob/master/UML-Deployment-Diagram.png)
 
+[Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
 ***
 
 ## 7. Size and Performance
@@ -140,6 +144,7 @@ The database will have ten users accompanied with at least twenty objects for th
 
 * Bullets: bullets will be shot by the player as well as the enemy. However, the aiming angle for shooting will be different for each of the enemies and the player. The player will be able to shoot bullets by using the mouse direction, whereas,enemies will shoot bullets randomly.   
 
+[Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
 ***
 
 ## 8. Database Organization
@@ -154,6 +159,7 @@ The database will have ten users accompanied with at least twenty objects for th
 
 ![](https://github.com/afr741/CS4770/blob/master/DB%20Diagram.jpg)
 
+[Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
 ***
 
 ## 9. Component Organization
@@ -164,3 +170,4 @@ The database will have ten users accompanied with at least twenty objects for th
 
 Component Diagram explains the structure of the file system.
 
+[Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
