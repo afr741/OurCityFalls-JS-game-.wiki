@@ -113,6 +113,10 @@ The game will have an offline mode, which will not require the database, otherwi
 
 **5.2. Classes**
 
+Process Diagram:
+
+![Process Diagram](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/Process%20Diagram.jpg)
+
 [Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
 ***
 
