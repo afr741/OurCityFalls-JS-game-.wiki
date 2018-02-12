@@ -24,10 +24,11 @@
 
 **2.1.** The architectural goal of the system is to successfully implement the four modules so that, in the end, we have a game that is enjoyable to play for the user. It is also a goal to make it a smooth experience.
  
-**2.2. Constraints** – The constraints of the system are general 
+**2.2. Constraints** – The constraints of the system are:
 
 * 
 * Need to be connected to internet most of the time.
+* Short-sightedness. The architecture is bound to change from what the system is in this document because we can't foresee problems that may arise, or changes we will make.
 
 [Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
 ***
