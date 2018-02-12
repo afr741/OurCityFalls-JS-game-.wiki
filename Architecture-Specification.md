@@ -26,7 +26,6 @@
  
 **2.2. Constraints** – The constraints of the system are:
 
-* 
 * Need to be connected to internet most of the time.
 * Short-sightedness. The architecture is bound to change from what the system is in this document because we can't foresee problems that may arise, or changes we will make.
 
