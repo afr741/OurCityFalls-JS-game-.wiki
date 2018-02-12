@@ -82,6 +82,8 @@ Significant Use Cases List(Add anything you think it’s important):
 
 ![Level Editor Sequence Diagram](https://github.com/afr741/CS4770/blob/master/UML-Sequence-Diagram.jpg)
 
+***
+
 ## 5. Process View
 
 **5.1. Processes / Threads** – List all processes and threads which run during normal system operation. This should address issues such as startup and shutdown, concurrently running system components, fault tolerance.
@@ -94,13 +96,13 @@ The processes that will be concurrently running during normal system operation a
 
 The game will have an offline mode, which will not require the database, otherwise the database will be running along with the browser, game client, and server. There should be no issues with startup and shutdown, unless the user has a load of browser tabs open along with the game tab, causing the browser to close down. 
 
-
 **5.2. Classes**
 
 Game Engine Class Diagram
 
 ![](https://github.com/afr741/CS4770/blob/master/UML-Pack-Class%20.jpg)
 
+***
 
 ## 6. Deployment View
 
@@ -108,6 +110,7 @@ Game Engine Class Diagram
 
 ![UML Deployment Diagram](https://github.com/afr741/CS4770/blob/master/UML-Deployment-Diagram.png)
 
+***
 
 ## 7. Size and Performance
 
@@ -129,6 +132,7 @@ The database will have ten users accompanied with at least twenty objects for th
 
 * Bullets: bullets will be shot by the player as well as the enemy. However, the aiming angle for shooting will be different for each of the enemies and the player. The player will be able to shoot bullets by using the mouse direction, whereas,enemies will shoot bullets randomly.   
 
+***
 
 ## 8. Database Organization
 
