@@ -44,17 +44,17 @@
 
 **Database:** Database will help the user to save and retrieve information regarding his score, status, and personal information.
 
-![](https://github.com/afr741/CS4770/blob/master/UML-Pack-Final-Mod.jpg)
+![](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/UML-Pack-Final-Mod.jpg)
 
 **3.2. Classes** – Describe the most important classes in the system, their relation to the major logical components, and their organization/interactions. Give UML Class Diagrams for each class discussed.
 
 Game Engine UML Class Diagram:
 
-![](https://github.com/afr741/CS4770/blob/master/UML-Pack-Class%20.jpg)
+![](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/UML-Pack-Class%20.jpg)
 
 UI UML Class Diagram:
 
-[Link](https://github.com/afr741/CS4770/blob/master/UI%20Class%20Diagram%20(2).pdf)
+[Link](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/UI%20Class%20Diagram%20(2).pdf)
 
 [Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
 ***
@@ -63,7 +63,7 @@ UI UML Class Diagram:
 
 **4.1. UML State Diagram**
 
-![](https://github.com/afr741/CS4770/blob/master/UML-State-Diagram%20-%20Page-1.png)
+![](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/UML-State-Diagram%20-%20Page-1.png)
 
 _**States Description**_
 
@@ -87,14 +87,14 @@ _**States Description**_
 
 * Login(Login/Forgot PW)
 
-![Login Sequence Diagram](https://github.com/afr741/CS4770/blob/master/Login%20sequence%20diagram.png)
+![Login Sequence Diagram](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/Login%20sequence%20diagram.png)
 
 * Options(Sound/Controls/Difficulty)
 * Playing a level
 * Load Game
 * Level Editor Menu(Create/Edit a Level)
 
-![Level Editor Sequence Diagram](https://github.com/afr741/CS4770/blob/master/UML-Sequence-Diagram.jpg)
+![Level Editor Sequence Diagram](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/UML-Sequence-Diagram.jpg)
 
 [Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
 ***
@@ -120,7 +120,7 @@ The game will have an offline mode, which will not require the database, otherwi
 
 **6.1.** Deployment View
 
-![UML Deployment Diagram](https://github.com/afr741/CS4770/blob/master/UML-Deployment-Diagram.png)
+![UML Deployment Diagram](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/UML-Deployment-Diagram.png)
 
 [Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
 ***
@@ -158,7 +158,7 @@ The database will have ten users accompanied with at least twenty objects for th
 
 **8.2. Specifics** – For each major database item, give specific storage details, and database organization.
 
-![](https://github.com/afr741/CS4770/blob/master/DB%20Diagram.jpg)
+![](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/DB%20Diagram.jpg)
 
 [Back to Top](https://github.com/afr741/CS4770/wiki/Architecture-Specification#1-introduction)
 ***
