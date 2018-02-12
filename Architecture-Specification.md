@@ -63,18 +63,18 @@ _**States Description**_
 
 * **Title** - Shows the title/initial screen and transits to Login screen when user presses any key/mouse.
 * **Login** - Prompts user to login if registered and transits to Main Menu, otherwise choose to play in Offline/Guest Mode. 
-* **Registration** - 
-* **Offline/Guest Mode** - 
-* **Main Menu** - It can transit to 6 states, Profile, Options, New Game, Load Game,L    evel Editor, and Exit(Final State). 
-* **Profile** - 
-* **Options** - 
-* **New Game** - 
-* **Load Game** - 
-* **Level Editor** - 
-* **Create a Level** - 
-* **Load a Level** - 
-* **Edit a Level** - 
-* **Test/Save a Level** -
+* **Registration** - Registration screen that an unregistered player can sign-up an account
+* **Offline/Guest Mode** - Unregistered player can play entire game without a registered account and brings the player to the main menu.
+* **Main Menu** - It can transit to 6 states, Profile, Options, New Game, Load Game, Level Editor, and Exit(Final State). 
+* **Profile** - Registered players can check their profiles in order to see such as achievements.
+* **Options** - Players can change various options within this state such as Sound, Controls, and Difficulty.
+* **New Game** - Players can play a new game.
+* **Load Game** - Players can load a game saved previously from database.
+* **Level Editor** - Players can go to create/load a customized level
+* **Create a Level** - Players can create a level.
+* **Load a Level** - Players can load a saved level.
+* **Edit a Level** - Players can edit a loaded level.
+* **Test/Save a Level** - Players can test/simulate and save a level.
 
 
 **4.2. Architecturally Significant Use Cases** – Take the significant uses cases from your Software Requirements document, and for each of them create a software UML Sequence Diagram.
