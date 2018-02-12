@@ -45,6 +45,12 @@
 
 Game Engine UML Class Diagram:
 
+![](https://github.com/afr741/CS4770/blob/master/UML-Pack-Class%20.jpg)
+
+UI UML Class Diagram:
+
+![UI Class Diagram](https://github.com/afr741/CS4770/blob/master/UI%20Class%20Diagram%20(2).pdf)
+
 ***
 
 ## 4. Use Case View
@@ -103,9 +109,6 @@ The game will have an offline mode, which will not require the database, otherwi
 
 **5.2. Classes**
 
-Game Engine Class Diagram
-
-![](https://github.com/afr741/CS4770/blob/master/UML-Pack-Class%20.jpg)
 
 ***
 
