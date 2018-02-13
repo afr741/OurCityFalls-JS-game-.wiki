@@ -134,13 +134,11 @@ Process Diagram:
 
 **7.1. Size** 
 
-Our system will be able to handle .
+The system should be able to handle at least fifty users. This is not something we can anticipate at the moment. 
 
-**7.2. Memory** 
+**7.2. Memory** - For storage of assets, we will require at least ~1mb for sound effects, ~20mb for music, ~2mb for images and sprites, not to mention the main game files. The database will hopefully store ~50 users and their data, and allow for them to create up to 2 levels each, equaling 100 levels. 
 
-The database will have ten users accompanied with at least twenty objects for their “user name” and “password”. In addition, creating new levels will be added to the database as each user will have the choice of creating a new level or editing an existing level.
-
-**7.3. Performance**
+**7.3. Performance** - The ideal fps for the game is 30 fps. As for loading times, the goal is to keep them 5 seconds or under. 
 
 * Enemy: enemies will disappear as they collide with any bullet shot by the player. In addition, they will be generated randomly.
 
