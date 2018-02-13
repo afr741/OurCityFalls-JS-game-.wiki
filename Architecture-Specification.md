@@ -91,8 +91,7 @@ _**States Description**_
 
 * Options(Sound/Controls/Difficulty)
 ![](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/Options%20Seuquence%20diagram.jpg)
-* Playing a level
-* Load Game
+
 * Level Editor Menu(Create/Edit a Level)
 
 ![Level Editor Sequence Diagram](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/UML-Sequence-Diagram.jpg)
