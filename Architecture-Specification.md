@@ -50,7 +50,7 @@
 
 Game Engine UML Class Diagram:
 
-![](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/GameEngineClassDiagram%20.jpg)
+![](https://github.com/afr741/CS4770/blob/master/Architecture-image-resources/GameEngineClassDiagram.jpg)
 
 UI UML Class Diagram:
 
