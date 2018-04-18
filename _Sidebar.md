@@ -1,5 +1,7 @@
 * [Instructions](https://github.com/afr741/CS4770/wiki/Instructions)
 
+* [System Corretions](https://github.com/afr741/CS4770/wiki/System-Corrections-Document)
+
 * [Game Requirements](https://github.com/afr741/CS4770/wiki/Game-Requirements)
 
 * [Software Requirements](https://github.com/afr741/CS4770/wiki/Software-Requirements)
