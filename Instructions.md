@@ -2,14 +2,13 @@
 User guide will provide a brief description about the program’s system environment and compiling steps.
 
 * ## System Environment:
-	Our City Falls game is created and tested on (Linux Ubuntu 16.04) 	       
-operating system, it consists mainly of: 
+
+Our City Falls game is created and tested on (Linux Ubuntu 16.04) operating system, it consists mainly of: 
 HTML(Hypertext Markup Language) which is used mostly for creating the game pages including their elements 
-JavaScript used primarily for the game’s mechanics and functionalities  
- CSS (Cascading Style Sheets) which is used to describe the presentation of the elements that are created by HTML. 
-JSON(JavaScript Object Notation) which supports different data types such as arrays.
+JavaScript used primarily for the game’s mechanics and functionalities CSS (Cascading Style Sheets) which is used to describe the presentation of the elements that are created by HTML. JSON(JavaScript Object Notation) which supports different data types such as arrays.
 
 * ## Compiling Steps:
+
 1. In order to download the game, Visit the following address https://github.com/afr741/CS4770, then click on the most right green button and then click on Download ZIP  to download the game folder Our City Falls.
 
 2. After having the download process completed, the Zipped folder will be placed in the Home/Download directory.
